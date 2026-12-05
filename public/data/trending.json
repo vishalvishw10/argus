@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:50:12.009Z",
+  "generated_at": "2026-12-05T19:20:12.253Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -19,12 +19,12 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "697 recent"
+      "detail": "693 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "581 scored"
+      "detail": "574 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "10 mentions"
+      "detail": "11 mentions"
     },
     {
       "name": "Dark Reading",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6551 mapped"
+      "detail": "6559 mapped"
     },
     {
       "name": "Reddit",
@@ -63,64 +63,6 @@
     }
   ],
   "cves": [
-    {
-      "cve_id": "CVE-2026-80325",
-      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.00697,
-      "epss_pct": 0.54434,
-      "cwe": "CWE-732",
-      "published": "2026-12-02T21:18:17.430",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 70,
-      "rising": 75,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "date": "2026-12-05T05:51:09.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-02",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-04",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-05",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 1
-    },
     {
       "cve_id": "CVE-2026-129243",
       "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
@@ -142,7 +84,7 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 70,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 2,
         "stars": 39,
@@ -178,7 +120,136 @@
           "label": "Published to NVD"
         }
       ],
+      "rank": 1
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "epss": 0.00697,
+      "epss_pct": 0.54434,
+      "cwe": "CWE-732",
+      "published": "2026-12-02T21:18:17.430",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 69,
+      "rising": 66,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "date": "2026-12-05T05:51:09.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Covered by The Hacker News"
+        }
+      ],
       "rank": 2
+    },
+    {
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.5532,
+      "epss_pct": 0.99052,
+      "cwe": "CWE-338",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-30",
+        "due_date": "2026-12-03",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 62,
+      "rising": 0,
+      "repos": {
+        "count": 4,
+        "stars": 12,
+        "top": [
+          {
+            "full_name": "al4n4n/achilles-heel",
+            "html_url": "https://github.com/al4n4n/achilles-heel",
+            "stars": 10
+          },
+          {
+            "full_name": "aramosf/CVE-2026-61500",
+            "html_url": "https://github.com/aramosf/CVE-2026-61500",
+            "stars": 1
+          },
+          {
+            "full_name": "foxcornlab/hfs-scanner",
+            "html_url": "https://github.com/foxcornlab/hfs-scanner",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+          "date": "2026-12-01T05:10:24.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-01",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 3
     },
     {
       "cve_id": "CVE-2026-132165",
@@ -241,77 +312,6 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 3
-    },
-    {
-      "cve_id": "CVE-2026-61500",
-      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.5532,
-      "epss_pct": 0.99052,
-      "cwe": "CWE-338",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-30",
-        "due_date": "2026-12-03",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 61,
-      "rising": 0,
-      "repos": {
-        "count": 3,
-        "stars": 12,
-        "top": [
-          {
-            "full_name": "al4n4n/achilles-heel",
-            "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 10
-          },
-          {
-            "full_name": "aramosf/CVE-2026-61500",
-            "html_url": "https://github.com/aramosf/CVE-2026-61500",
-            "stars": 1
-          },
-          {
-            "full_name": "foxcornlab/hfs-scanner",
-            "html_url": "https://github.com/foxcornlab/hfs-scanner",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-          "date": "2026-12-01T05:10:24.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-01",
-          "label": "Covered by The Hacker News"
-        }
-      ],
       "rank": 4
     },
     {
@@ -338,7 +338,7 @@
       "rising": 0,
       "repos": {
         "count": 103,
-        "stars": 504,
+        "stars": 505,
         "top": [
           {
             "full_name": "assetnote/node2shell-scanner",
@@ -396,13 +396,13 @@
       "hype": 60,
       "rising": 0,
       "repos": {
-        "count": 808,
-        "stars": 7194,
+        "count": 809,
+        "stars": 7197,
         "top": [
           {
             "full_name": "ikow/php2shell-poc",
             "html_url": "https://github.com/ikow/php2shell-poc",
-            "stars": 1997
+            "stars": 1998
           },
           {
             "full_name": "eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
@@ -455,13 +455,13 @@
       "hype": 60,
       "rising": 0,
       "repos": {
-        "count": 588,
-        "stars": 6354,
+        "count": 589,
+        "stars": 6356,
         "top": [
           {
             "full_name": "ikow/php2shell-poc",
             "html_url": "https://github.com/ikow/php2shell-poc",
-            "stars": 1997
+            "stars": 1998
           },
           {
             "full_name": "eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
@@ -551,6 +551,52 @@
       "rank": 8
     },
     {
+      "cve_id": "CVE-2026-80326",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00605,
+      "epss_pct": 0.5041,
+      "cwe": "CWE-281",
+      "published": "2026-12-02T21:18:17.590",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 57,
+      "rising": 34,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 9
+    },
+    {
       "cve_id": "CVE-2026-131914",
       "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
       "vendor": "Idunno",
@@ -570,7 +616,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 58,
+      "hype": 57,
       "rising": 0,
       "repos": {
         "count": 5,
@@ -607,52 +653,6 @@
         },
         {
           "date": "2026-11-24",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "cve_id": "CVE-2026-80326",
-      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.00605,
-      "epss_pct": 0.5041,
-      "cwe": "CWE-281",
-      "published": "2026-12-02T21:18:17.590",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 57,
-      "rising": 38,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-02",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-04",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -917,7 +917,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 43,
+      "rising": 36,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -995,59 +995,6 @@
       "rank": 16
     },
     {
-      "cve_id": "CVE-2026-134624",
-      "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "vendor": "N-able",
-      "product": "MailAssure",
-      "description": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "epss": 0.0186,
-      "epss_pct": 0.79957,
-      "cwe": "CWE-918",
-      "published": "2026-11-22T19:16:32.163",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-23",
-        "due_date": "2026-11-26",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 50,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "cveForge/CVE-2026-134624",
-            "html_url": "https://github.com/cveForge/CVE-2026-134624",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-22",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-11-23",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 17
-    },
-    {
       "cve_id": "CVE-2026-90436",
       "title": "Apache Axis Unsafe Reflection Vulnerability",
       "vendor": "Apache",
@@ -1104,69 +1051,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 18
-    },
-    {
-      "cve_id": "CVE-2026-114713",
-      "title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-      "vendor": "UnrealIRCd",
-      "product": "UnrealIRCd",
-      "description": "The labeled-response module in UnrealIRCd 6.0.0 before 6.2.7.1 does not escape the IRCv3 \"label\" message tag when echoing it into replies, which allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "epss": 0.10202,
-      "epss_pct": 0.95799,
-      "cwe": "CWE-140",
-      "published": "2026-11-08T03:16:33.410",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-13",
-        "due_date": "2026-11-16",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 50,
-      "rising": 0,
-      "repos": {
-        "count": 4,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "Sable-Research/CVE-2026-114713",
-            "html_url": "https://github.com/Sable-Research/CVE-2026-114713",
-            "stars": 2
-          },
-          {
-            "full_name": "fixedbyreboot/CVE-2026-114713-POC",
-            "html_url": "https://github.com/fixedbyreboot/CVE-2026-114713-POC",
-            "stars": 0
-          },
-          {
-            "full_name": "foxcornlab/unrealircd-scanner",
-            "html_url": "https://github.com/foxcornlab/unrealircd-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-08",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-11-13",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 19
+      "rank": 17
     },
     {
       "cve_id": "CVE-2026-110447",
@@ -1225,47 +1110,37 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
+      "rank": 18
     },
     {
-      "cve_id": "CVE-2026-120705",
-      "title": "OSGeo GeoServer XML Injection Vulnerability",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "cvss": 8.6,
+      "cve_id": "CVE-2026-134624",
+      "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+      "vendor": "N-able",
+      "product": "MailAssure",
+      "description": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
+      "cvss": 8.7,
       "severity": "HIGH",
-      "epss": 0.22743,
-      "epss_pct": 0.97785,
-      "cwe": "CWE-91",
-      "published": null,
+      "epss": 0.0186,
+      "epss_pct": 0.79957,
+      "cwe": "CWE-918",
+      "published": "2026-11-22T19:16:32.163",
       "kev": {
         "in_kev": true,
-        "date_added": "2026-11-27",
-        "due_date": "2026-11-30",
+        "date_added": "2026-11-23",
+        "due_date": "2026-11-26",
         "ransomware": false
       },
-      "zero_day": false,
+      "zero_day": true,
       "no_patch": true,
       "hype": 49,
       "rising": 0,
       "repos": {
-        "count": 3,
-        "stars": 39,
+        "count": 1,
+        "stars": 0,
         "top": [
           {
-            "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
-            "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-            "stars": 39
-          },
-          {
-            "full_name": "foxcornlab/geoserver-scanner",
-            "html_url": "https://github.com/foxcornlab/geoserver-scanner",
-            "stars": 0
-          },
-          {
-            "full_name": "googlesky/CVE-2026-120705",
-            "html_url": "https://github.com/googlesky/CVE-2026-120705",
+            "full_name": "cveForge/CVE-2026-134624",
+            "html_url": "https://github.com/cveForge/CVE-2026-134624",
             "stars": 0
           }
         ]
@@ -1275,60 +1150,20 @@
       "tags": [
         "kev",
         "actively-exploited",
+        "zero-day",
         "poc-available"
       ],
       "timeline": [
         {
-          "date": "2026-11-27",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 21
-    },
-    {
-      "cve_id": "CVE-2026-132224",
-      "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "vendor": "Optimizely",
-      "product": "Web Experimentation",
-      "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "epss": 0.01121,
-      "epss_pct": 0.67291,
-      "cwe": "CWE-642",
-      "published": "2026-11-18T16:18:15.627",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-24",
-        "due_date": "2026-11-27",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 49,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-18",
+          "date": "2026-11-22",
           "label": "Published to NVD"
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-23",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 22
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-129448",
@@ -1387,7 +1222,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 20
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1446,7 +1281,69 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 21
+    },
+    {
+      "cve_id": "CVE-2026-114713",
+      "title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+      "vendor": "UnrealIRCd",
+      "product": "UnrealIRCd",
+      "description": "The labeled-response module in UnrealIRCd 6.0.0 before 6.2.7.1 does not escape the IRCv3 \"label\" message tag when echoing it into replies, which allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "epss": 0.10202,
+      "epss_pct": 0.95799,
+      "cwe": "CWE-140",
+      "published": "2026-11-08T03:16:33.410",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-13",
+        "due_date": "2026-11-16",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 49,
+      "rising": 0,
+      "repos": {
+        "count": 4,
+        "stars": 2,
+        "top": [
+          {
+            "full_name": "Sable-Research/CVE-2026-114713",
+            "html_url": "https://github.com/Sable-Research/CVE-2026-114713",
+            "stars": 2
+          },
+          {
+            "full_name": "fixedbyreboot/CVE-2026-114713-POC",
+            "html_url": "https://github.com/fixedbyreboot/CVE-2026-114713-POC",
+            "stars": 0
+          },
+          {
+            "full_name": "foxcornlab/unrealircd-scanner",
+            "html_url": "https://github.com/foxcornlab/unrealircd-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-08",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-11-13",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 22
     },
     {
       "cve_id": "CVE-2026-116606",
@@ -1500,7 +1397,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 23
     },
     {
       "cve_id": "CVE-2026-46300",
@@ -1558,6 +1455,109 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 24
+    },
+    {
+      "cve_id": "CVE-2026-120705",
+      "title": "OSGeo GeoServer XML Injection Vulnerability",
+      "vendor": "OSGeo",
+      "product": "GeoServer",
+      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "epss": 0.22743,
+      "epss_pct": 0.97785,
+      "cwe": "CWE-91",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-27",
+        "due_date": "2026-11-30",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 48,
+      "rising": 0,
+      "repos": {
+        "count": 3,
+        "stars": 39,
+        "top": [
+          {
+            "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
+            "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
+            "stars": 39
+          },
+          {
+            "full_name": "foxcornlab/geoserver-scanner",
+            "html_url": "https://github.com/foxcornlab/geoserver-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "googlesky/CVE-2026-120705",
+            "html_url": "https://github.com/googlesky/CVE-2026-120705",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "cve_id": "CVE-2026-132224",
+      "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+      "vendor": "Optimizely",
+      "product": "Web Experimentation",
+      "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "epss": 0.01121,
+      "epss_pct": 0.67291,
+      "cwe": "CWE-642",
+      "published": "2026-11-18T16:18:15.627",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-24",
+        "due_date": "2026-11-27",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 48,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-18",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-11-24",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 26
     },
     {
@@ -1580,7 +1580,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 48,
+      "hype": 47,
       "rising": 0,
       "repos": {
         "count": 0,
@@ -2183,7 +2183,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2262,59 +2262,6 @@
       "rank": 39
     },
     {
-      "cve_id": "CVE-2026-103406",
-      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-      "vendor": "Hewlett Packard Enterprise (HPE)",
-      "product": "Juniper Session Smart Conductor and Session Smart Router",
-      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.01822,
-      "epss_pct": 0.79512,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-25",
-        "due_date": "2026-11-28",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 39,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Sable-Research/CVE-2026-103406-Analysis",
-            "html_url": "https://github.com/Sable-Research/CVE-2026-103406-Analysis",
-            "stars": 1
-          },
-          {
-            "full_name": "Frostmoon39206/CVE-2026-103406-PoC",
-            "html_url": "https://github.com/Frostmoon39206/CVE-2026-103406-PoC",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 40
-    },
-    {
       "cve_id": "CVE-2026-115731",
       "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
       "vendor": "Perforce",
@@ -2365,7 +2312,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "cve_id": "CVE-2026-123039",
@@ -2420,6 +2367,59 @@
       "timeline": [
         {
           "date": "2026-11-13",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 41
+    },
+    {
+      "cve_id": "CVE-2026-103406",
+      "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+      "vendor": "Hewlett Packard Enterprise (HPE)",
+      "product": "Juniper Session Smart Conductor and Session Smart Router",
+      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01822,
+      "epss_pct": 0.79512,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-25",
+        "due_date": "2026-11-28",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 38,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 1,
+        "top": [
+          {
+            "full_name": "Sable-Research/CVE-2026-103406-Analysis",
+            "html_url": "https://github.com/Sable-Research/CVE-2026-103406-Analysis",
+            "stars": 1
+          },
+          {
+            "full_name": "Frostmoon39206/CVE-2026-103406-PoC",
+            "html_url": "https://github.com/Frostmoon39206/CVE-2026-103406-PoC",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-25",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
