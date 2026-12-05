@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T01:52:31.309Z",
+  "generated_at": "2026-12-05T10:50:12.009Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
-    "media_mentions": 2,
+    "media_mentions": 3,
     "reddit_upvotes": 0,
     "kev_count": 60,
     "kev_total": 1814,
@@ -19,12 +19,12 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "710 recent"
+      "detail": "697 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "652 scored"
+      "detail": "581 scored"
     },
     {
       "name": "BleepingComputer",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6549 mapped"
+      "detail": "6551 mapped"
     },
     {
       "name": "Reddit",
@@ -63,6 +63,64 @@
     }
   ],
   "cves": [
+    {
+      "cve_id": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "epss": 0.00697,
+      "epss_pct": 0.54434,
+      "cwe": "CWE-732",
+      "published": "2026-12-02T21:18:17.430",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 70,
+      "rising": 75,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "date": "2026-12-05T05:51:09.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 1
+    },
     {
       "cve_id": "CVE-2026-129243",
       "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
@@ -84,7 +142,7 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 70,
-      "rising": 3,
+      "rising": 1,
       "repos": {
         "count": 2,
         "stars": 39,
@@ -120,7 +178,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "cve_id": "CVE-2026-132165",
@@ -142,7 +200,7 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 63,
+      "hype": 62,
       "rising": 0,
       "repos": {
         "count": 7,
@@ -183,7 +241,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "cve_id": "CVE-2026-61500",
@@ -205,7 +263,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 62,
+      "hype": 61,
       "rising": 0,
       "repos": {
         "count": 3,
@@ -254,7 +312,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "cve_id": "CVE-2026-111497",
@@ -313,7 +371,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "cve_id": "CVE-2026-109618",
@@ -339,66 +397,7 @@
       "rising": 0,
       "repos": {
         "count": 808,
-        "stars": 7193,
-        "top": [
-          {
-            "full_name": "ikow/php2shell-poc",
-            "html_url": "https://github.com/ikow/php2shell-poc",
-            "stars": 1997
-          },
-          {
-            "full_name": "eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
-            "html_url": "https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
-            "stars": 1098
-          },
-          {
-            "full_name": "assetnote/php2shell-scanner",
-            "html_url": "https://github.com/assetnote/php2shell-scanner",
-            "stars": 1025
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-10-26",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "cve_id": "CVE-2026-109619",
-      "title": "PHP Stale Internal Request-State Vulnerability",
-      "vendor": "PHP Group",
-      "product": "PHP",
-      "description": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "epss": 0.99999,
-      "epss_pct": 1,
-      "cwe": "CWE-416",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-10-26",
-        "due_date": "2026-10-29",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 60,
-      "rising": 0,
-      "repos": {
-        "count": 588,
-        "stars": 6353,
+        "stars": 7194,
         "top": [
           {
             "full_name": "ikow/php2shell-poc",
@@ -434,46 +433,59 @@
       "rank": 6
     },
     {
-      "cve_id": "CVE-2026-80325",
-      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.00697,
-      "epss_pct": 0.54434,
-      "cwe": "CWE-732",
-      "published": "2026-12-02T21:18:17.430",
+      "cve_id": "CVE-2026-109619",
+      "title": "PHP Stale Internal Request-State Vulnerability",
+      "vendor": "PHP Group",
+      "product": "PHP",
+      "description": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.99999,
+      "epss_pct": 1,
+      "cwe": "CWE-416",
+      "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
+        "date_added": "2026-10-26",
+        "due_date": "2026-10-29",
         "ransomware": false
       },
-      "zero_day": true,
+      "zero_day": false,
       "no_patch": true,
-      "hype": 59,
-      "rising": 43,
+      "hype": 60,
+      "rising": 0,
       "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
+        "count": 588,
+        "stars": 6354,
+        "top": [
+          {
+            "full_name": "ikow/php2shell-poc",
+            "html_url": "https://github.com/ikow/php2shell-poc",
+            "stars": 1997
+          },
+          {
+            "full_name": "eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
+            "html_url": "https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC",
+            "stars": 1098
+          },
+          {
+            "full_name": "assetnote/php2shell-scanner",
+            "html_url": "https://github.com/assetnote/php2shell-scanner",
+            "stars": 1025
+          }
+        ]
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
         "actively-exploited",
-        "zero-day"
+        "high-epss",
+        "poc-available"
       ],
       "timeline": [
         {
-          "date": "2026-12-02",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-04",
+          "date": "2026-10-26",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -539,52 +551,6 @@
       "rank": 8
     },
     {
-      "cve_id": "CVE-2026-80326",
-      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.00605,
-      "epss_pct": 0.5041,
-      "cwe": "CWE-281",
-      "published": "2026-12-02T21:18:17.590",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 58,
-      "rising": 43,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-02",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-04",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 9
-    },
-    {
       "cve_id": "CVE-2026-131914",
       "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
       "vendor": "Idunno",
@@ -641,6 +607,52 @@
         },
         {
           "date": "2026-11-24",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00605,
+      "epss_pct": 0.5041,
+      "cwe": "CWE-281",
+      "published": "2026-12-02T21:18:17.590",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 57,
+      "rising": 38,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-04",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -827,59 +839,6 @@
       "rank": 13
     },
     {
-      "cve_id": "CVE-2026-87887",
-      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.01841,
-      "epss_pct": 0.79733,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-03",
-        "due_date": "2026-12-17",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 52,
-      "rising": 51,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-          "date": "2026-12-04T04:19:14.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-03",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-04",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 14
-    },
-    {
       "cve_id": "CVE-2026-116779",
       "title": "SignalWire FreeSwitch Code Injection Vulnerability",
       "vendor": "SignalWire",
@@ -933,6 +892,59 @@
         {
           "date": "2026-11-09",
           "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "cve_id": "CVE-2026-87887",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01841,
+      "epss_pct": 0.79733,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-03",
+        "due_date": "2026-12-17",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 51,
+      "rising": 43,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+          "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+          "date": "2026-12-04T04:19:14.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Covered by The Hacker News"
         }
       ],
       "rank": 15
@@ -1789,12 +1801,12 @@
       "rising": 0,
       "repos": {
         "count": 9,
-        "stars": 32,
+        "stars": 33,
         "top": [
           {
             "full_name": "dinosn/CVE-2026-123890",
             "html_url": "https://github.com/dinosn/CVE-2026-123890",
-            "stars": 30
+            "stars": 31
           },
           {
             "full_name": "Sable-Research/CVE-2026-123890-Research",
@@ -2051,47 +2063,6 @@
       "rank": 35
     },
     {
-      "cve_id": "CVE-2026-139934",
-      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.01499,
-      "epss_pct": 0.75151,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 42,
-      "rising": 31,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-04",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 36
-    },
-    {
       "cve_id": "CVE-2024-10441",
       "title": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
       "vendor": "Synology",
@@ -2131,7 +2102,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 37
+      "rank": 36
     },
     {
       "cve_id": "CVE-2026-125350",
@@ -2186,6 +2157,47 @@
       "timeline": [
         {
           "date": "2026-11-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 37
+    },
+    {
+      "cve_id": "CVE-2026-139934",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01499,
+      "epss_pct": 0.75151,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 41,
+      "rising": 28,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2508,88 +2520,6 @@
       "rank": 44
     },
     {
-      "cve_id": "CVE-2023-25914",
-      "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.02184,
-      "epss_pct": 0.82999,
-      "cwe": "CWE-22",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-25",
-        "due_date": "2026-11-28",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 45
-    },
-    {
-      "cve_id": "CVE-2023-25915",
-      "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.0294,
-      "epss_pct": 0.87558,
-      "cwe": "CWE-20",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-25",
-        "due_date": "2026-11-28",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 46
-    },
-    {
       "cve_id": "CVE-2026-114625",
       "title": "Arista VeloCloud Orchestrator SQL Injection Vulnerability",
       "vendor": "Arista",
@@ -2632,6 +2562,88 @@
       "timeline": [
         {
           "date": "2026-10-23",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 45
+    },
+    {
+      "cve_id": "CVE-2023-25914",
+      "title": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.02184,
+      "epss_pct": 0.82999,
+      "cwe": "CWE-22",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-25",
+        "due_date": "2026-11-28",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 36,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 46
+    },
+    {
+      "cve_id": "CVE-2023-25915",
+      "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+      "vendor": "Danfoss",
+      "product": "AK-SM 800A Series",
+      "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.0294,
+      "epss_pct": 0.87558,
+      "cwe": "CWE-20",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-25",
+        "due_date": "2026-11-28",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 36,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-25",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
