@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:54:51.823Z",
+  "generated_at": "2026-12-14T07:59:29.490Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -19,12 +19,12 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "880 recent"
+      "detail": "929 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "898 scored"
+      "detail": "867 scored"
     },
     {
       "name": "BleepingComputer",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6776 mapped"
+      "detail": "6794 mapped"
     },
     {
       "name": "Reddit",
@@ -84,25 +84,25 @@
       "zero_day": false,
       "no_patch": false,
       "hype": 100,
-      "rising": 2,
+      "rising": 0,
       "repos": {
-        "count": 204,
-        "stars": 1467,
+        "count": 213,
+        "stars": 1507,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
             "html_url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-            "stars": 296
+            "stars": 299
           },
           {
             "full_name": "dinosn/CVE-2026-142748",
             "html_url": "https://github.com/dinosn/CVE-2026-142748",
-            "stars": 205
+            "stars": 207
           },
           {
             "full_name": "ynsmroztas/IISniper",
             "html_url": "https://github.com/ynsmroztas/IISniper",
-            "stars": 178
+            "stars": 181
           }
         ]
       },
@@ -173,8 +173,8 @@
       },
       "zero_day": true,
       "no_patch": false,
-      "hype": 76,
-      "rising": 24,
+      "hype": 75,
+      "rising": 9,
       "repos": {
         "count": 2,
         "stars": 1,
@@ -250,15 +250,15 @@
       "zero_day": false,
       "no_patch": false,
       "hype": 69,
-      "rising": 16,
+      "rising": 5,
       "repos": {
-        "count": 28,
-        "stars": 134,
+        "count": 30,
+        "stars": 142,
         "top": [
           {
             "full_name": "axoncs/IIS2heal",
             "html_url": "https://github.com/axoncs/IIS2heal",
-            "stars": 47
+            "stars": 55
           },
           {
             "full_name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
@@ -268,7 +268,7 @@
           {
             "full_name": "mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
             "html_url": "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
-            "stars": 26
+            "stars": 25
           }
         ]
       },
@@ -320,7 +320,7 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 61,
+      "hype": 60,
       "rising": 0,
       "repos": {
         "count": 2,
@@ -378,7 +378,7 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 60,
+      "hype": 59,
       "rising": 0,
       "repos": {
         "count": 7,
@@ -481,6 +481,76 @@
       "rank": 6
     },
     {
+      "cve_id": "CVE-2026-140097",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "vendor": "Vite",
+      "product": "Vite",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.04264,
+      "epss_pct": 0.91567,
+      "cwe": "CWE-116",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-11",
+        "due_date": "2026-12-14",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 56,
+      "rising": 18,
+      "repos": {
+        "count": 3,
+        "stars": 9,
+        "top": [
+          {
+            "full_name": "radvansec/CVE-2026-140097",
+            "html_url": "https://github.com/radvansec/CVE-2026-140097",
+            "stars": 8
+          },
+          {
+            "full_name": "foxcornlab/vite-scanner",
+            "html_url": "https://github.com/foxcornlab/vite-scanner",
+            "stars": 1
+          },
+          {
+            "full_name": "hashgraph-online/cve-2026-140097-vite-dev-server-rce",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+          "date": "2026-12-11T16:41:37.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 7
+    },
+    {
       "cve_id": "CVE-2026-80325",
       "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
       "vendor": "Ping Identity",
@@ -500,7 +570,7 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 57,
+      "hype": 56,
       "rising": 0,
       "repos": {
         "count": 0,
@@ -524,7 +594,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "cve_id": "CVE-2026-131914",
@@ -586,7 +656,77 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 8
+      "rank": 9
+    },
+    {
+      "cve_id": "CVE-2026-147577",
+      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.04002,
+      "epss_pct": 0.91066,
+      "cwe": "CWE-287",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-10",
+        "due_date": "2026-12-13",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 53,
+      "rising": 5,
+      "repos": {
+        "count": 4,
+        "stars": 1,
+        "top": [
+          {
+            "full_name": "Sable-Research/CVE-2026-147577-Private-Module",
+            "html_url": "https://github.com/Sable-Research/CVE-2026-147577-Private-Module",
+            "stars": 1
+          },
+          {
+            "full_name": "dexteon/CVE-2026-147577-poc",
+            "html_url": "https://github.com/dexteon/CVE-2026-147577-poc",
+            "stars": 0
+          },
+          {
+            "full_name": "hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+          "date": "2026-12-10T18:44:25.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-145693",
@@ -608,7 +748,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 54,
+      "hype": 53,
       "rising": 0,
       "repos": {
         "count": 6,
@@ -653,141 +793,6 @@
         },
         {
           "date": "2026-12-08",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "cve_id": "CVE-2026-140097",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "vendor": "Vite",
-      "product": "Vite",
-      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "cvss": null,
-      "severity": "UNKNOWN",
-      "epss": 0.04264,
-      "epss_pct": 0.91567,
-      "cwe": "CWE-116",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-11",
-        "due_date": "2026-12-14",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 31,
-      "repos": {
-        "count": 2,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "foxcornlab/vite-scanner",
-            "html_url": "https://github.com/foxcornlab/vite-scanner",
-            "stars": 1
-          },
-          {
-            "full_name": "hashgraph-online/cve-2026-140097-vite-dev-server-rce",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-          "date": "2026-12-11T16:41:37.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-11",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-11",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 10
-    },
-    {
-      "cve_id": "CVE-2026-147577",
-      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.04002,
-      "epss_pct": 0.91066,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-10",
-        "due_date": "2026-12-13",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 10,
-      "repos": {
-        "count": 4,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Sable-Research/CVE-2026-147577-Private-Module",
-            "html_url": "https://github.com/Sable-Research/CVE-2026-147577-Private-Module",
-            "stars": 1
-          },
-          {
-            "full_name": "dexteon/CVE-2026-147577-poc",
-            "html_url": "https://github.com/dexteon/CVE-2026-147577-poc",
-            "stars": 0
-          },
-          {
-            "full_name": "hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-          "date": "2026-12-10T18:44:25.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-10",
           "label": "Covered by The Hacker News"
         }
       ],
@@ -1038,7 +1043,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 50,
-      "rising": 2,
+      "rising": 0,
       "repos": {
         "count": 6,
         "stars": 64,
@@ -1096,7 +1101,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 50,
-      "rising": 2,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -1195,59 +1200,6 @@
       "rank": 18
     },
     {
-      "cve_id": "CVE-2026-144435",
-      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "epss": 0.0249,
-      "epss_pct": 0.85453,
-      "cwe": "CWE-918",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-23",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 49,
-      "rising": 2,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-          "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-          "date": "2026-12-10T06:25:53.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-09",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-10",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 19
-    },
-    {
       "cve_id": "CVE-2026-61500",
       "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
       "vendor": "Rejetto",
@@ -1271,12 +1223,12 @@
       "rising": 0,
       "repos": {
         "count": 4,
-        "stars": 14,
+        "stars": 15,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 11
+            "stars": 12
           },
           {
             "full_name": "foxcornlab/hfs-scanner",
@@ -1304,7 +1256,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-129448",
@@ -1363,7 +1315,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1422,7 +1374,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "cve_id": "CVE-2026-116606",
@@ -1474,6 +1426,59 @@
         {
           "date": "2026-11-10",
           "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "cve_id": "CVE-2026-144435",
+      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.0249,
+      "epss_pct": 0.85453,
+      "cwe": "CWE-918",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-23",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 48,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+          "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+          "date": "2026-12-10T06:25:53.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-10",
+          "label": "Covered by The Hacker News"
         }
       ],
       "rank": 23
@@ -1560,12 +1565,12 @@
       "rising": 0,
       "repos": {
         "count": 3,
-        "stars": 12,
+        "stars": 13,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 11
+            "stars": 12
           },
           {
             "full_name": "googlesky/CVE-2026-136716",
@@ -1865,51 +1870,6 @@
       "rank": 30
     },
     {
-      "cve_id": "CVE-2026-132224",
-      "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "vendor": "Optimizely",
-      "product": "Web Experimentation",
-      "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "epss": 0.01121,
-      "epss_pct": 0.67752,
-      "cwe": "CWE-642",
-      "published": "2026-11-18T16:18:15.627",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-24",
-        "due_date": "2026-11-27",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 46,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-18",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-11-24",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 31
-    },
-    {
       "cve_id": "CVE-2026-90817",
       "title": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
       "vendor": "Vanderbilt University",
@@ -1965,55 +1925,52 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 32
+      "rank": 31
     },
     {
-      "cve_id": "CVE-2026-145717",
-      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.1246,
-      "epss_pct": 0.96451,
-      "cwe": "CWE-95",
-      "published": null,
+      "cve_id": "CVE-2026-132224",
+      "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+      "vendor": "Optimizely",
+      "product": "Web Experimentation",
+      "description": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "epss": 0.01121,
+      "epss_pct": 0.67752,
+      "cwe": "CWE-642",
+      "published": "2026-11-18T16:18:15.627",
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-12",
+        "date_added": "2026-11-24",
+        "due_date": "2026-11-27",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 44,
-      "rising": 2,
+      "hype": 45,
+      "rising": 0,
       "repos": {
-        "count": 1,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "Sable-Research/CVE-2026-145717",
-            "html_url": "https://github.com/Sable-Research/CVE-2026-145717",
-            "stars": 2
-          }
-        ]
+        "count": 0,
+        "stars": 0,
+        "top": []
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
-        "actively-exploited",
-        "poc-available"
+        "actively-exploited"
       ],
       "timeline": [
         {
-          "date": "2026-12-09",
+          "date": "2026-11-18",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-11-24",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 33
+      "rank": 32
     },
     {
       "cve_id": "CVE-2026-136858",
@@ -2036,7 +1993,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 43,
-      "rising": 10,
+      "rising": 5,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2058,6 +2015,54 @@
       "timeline": [
         {
           "date": "2026-12-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 33
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.1246,
+      "epss_pct": 0.96451,
+      "cwe": "CWE-95",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 2,
+        "top": [
+          {
+            "full_name": "Sable-Research/CVE-2026-145717",
+            "html_url": "https://github.com/Sable-Research/CVE-2026-145717",
+            "stars": 2
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2398,7 +2403,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 2,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -2595,47 +2600,6 @@
       "rank": 44
     },
     {
-      "cve_id": "CVE-2026-139934",
-      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.09728,
-      "epss_pct": 0.95772,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-04",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 45
-    },
-    {
       "cve_id": "CVE-2023-25915",
       "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
       "vendor": "Danfoss",
@@ -2674,7 +2638,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 46
+      "rank": 45
     },
     {
       "cve_id": "CVE-2026-102895",
@@ -2727,24 +2691,24 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 46
     },
     {
-      "cve_id": "CVE-2026-87887",
-      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.04833,
-      "epss_pct": 0.92435,
+      "cve_id": "CVE-2026-139934",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.09728,
+      "epss_pct": 0.95772,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-03",
-        "due_date": "2026-12-17",
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
         "ransomware": false
       },
       "zero_day": false,
@@ -2764,11 +2728,11 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 48
+      "rank": 47
     },
     {
       "cve_id": "CVE-2026-103406",
@@ -2821,7 +2785,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 49
+      "rank": 48
     },
     {
       "cve_id": "CVE-2023-25914",
@@ -2859,6 +2823,47 @@
       "timeline": [
         {
           "date": "2026-11-25",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 49
+    },
+    {
+      "cve_id": "CVE-2026-87887",
+      "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.04833,
+      "epss_pct": 0.92435,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-03",
+        "due_date": "2026-12-17",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 36,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2918,54 +2923,6 @@
       "rank": 51
     },
     {
-      "cve_id": "CVE-2026-118527",
-      "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-      "vendor": "Ivanti",
-      "product": "Connect Secure",
-      "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-      "cvss": 4.3,
-      "severity": "MEDIUM",
-      "epss": 0.07772,
-      "epss_pct": 0.94944,
-      "cwe": "CWE-340",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-10-30",
-        "due_date": "2026-11-13",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 36,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "cveForge/CVE-2026-118527",
-            "html_url": "https://github.com/cveForge/CVE-2026-118527",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-10-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 52
-    },
-    {
       "cve_id": "CVE-2025-41450",
       "title": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
       "vendor": "Danfoss",
@@ -3004,7 +2961,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 53
+      "rank": 52
     },
     {
       "cve_id": "CVE-2026-111793",
@@ -3052,7 +3009,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 54
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-20320",
@@ -3100,7 +3057,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 55
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-123218",
@@ -3148,55 +3105,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
-    },
-    {
-      "cve_id": "CVE-2026-111357",
-      "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-      "vendor": "Ivanti",
-      "product": "Connect Secure",
-      "description": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-      "cvss": 7,
-      "severity": "HIGH",
-      "epss": 0.00997,
-      "epss_pct": 0.64324,
-      "cwe": "CWE-829",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-10-30",
-        "due_date": "2026-11-02",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 35,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "cveForge/CVE-2026-111357",
-            "html_url": "https://github.com/cveForge/CVE-2026-111357",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-10-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 57
+      "rank": 55
     },
     {
       "cve_id": "CVE-2026-133324",
@@ -3237,7 +3146,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 58
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-133275",
@@ -3278,7 +3187,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 59
+      "rank": 57
     },
     {
       "cve_id": "CVE-2026-133311",
@@ -3316,6 +3225,88 @@
       "timeline": [
         {
           "date": "2026-11-25",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 58
+    },
+    {
+      "cve_id": "CVE-2025-42884",
+      "title": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+      "vendor": "SAP",
+      "product": "NetWeaver",
+      "description": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup operations.",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.01102,
+      "epss_pct": 0.67273,
+      "cwe": "CWE-943",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-20",
+        "due_date": "2026-11-23",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 34,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 59
+    },
+    {
+      "cve_id": "CVE-2024-27834",
+      "title": "Apple Multiple Products Improper Authentication Vulnerability",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "description": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.01032,
+      "epss_pct": 0.65325,
+      "cwe": "CWE-287",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-04",
+        "due_date": "2026-11-18",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 34,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-04",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
