@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:58:42.552Z",
+  "generated_at": "2026-12-17T16:39:15.058Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -19,12 +19,12 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "880 recent"
+      "detail": "947 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "858 scored"
+      "detail": "965 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "13 mentions"
+      "detail": "12 mentions"
     },
     {
       "name": "Dark Reading",
@@ -44,7 +44,7 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "detail": "2 mentions"
+      "detail": "3 mentions"
     },
     {
       "name": "The Record",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6887 mapped"
+      "detail": "6908 mapped"
     },
     {
       "name": "Reddit",
@@ -71,8 +71,8 @@
       "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.99986,
-      "epss_pct": 0.99983,
+      "epss": 0.99797,
+      "epss_pct": 0.99957,
       "cwe": "CWE-94",
       "published": null,
       "kev": {
@@ -84,20 +84,20 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 97,
-      "rising": 13,
+      "rising": 9,
       "repos": {
-        "count": 262,
-        "stars": 1776,
+        "count": 268,
+        "stars": 1788,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
             "html_url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-            "stars": 322
+            "stars": 325
           },
           {
             "full_name": "dinosn/CVE-2026-142748",
             "html_url": "https://github.com/dinosn/CVE-2026-142748",
-            "stars": 235
+            "stars": 236
           },
           {
             "full_name": "ynsmroztas/IISniper",
@@ -155,8 +155,8 @@
       "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.56382,
-      "epss_pct": 0.99093,
+      "epss": 0.59478,
+      "epss_pct": 0.9916,
       "cwe": "CWE-116",
       "published": "2026-11-30T23:17:24.230",
       "kev": {
@@ -171,7 +171,7 @@
       "rising": 0,
       "repos": {
         "count": 8,
-        "stars": 31,
+        "stars": 32,
         "top": [
           {
             "full_name": "radvansec/CVE-2026-140097",
@@ -181,11 +181,11 @@
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 13
+            "stars": 14
           },
           {
-            "full_name": "elmatador27/cve-2026-140097-vite-check",
-            "html_url": "https://github.com/elmatador27/cve-2026-140097-vite-check",
+            "full_name": "hashgraph-online/cve-2026-140097-vite-dev-server-rce",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce",
             "stars": 0
           }
         ]
@@ -236,8 +236,8 @@
       "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
       "cvss": 7.5,
       "severity": "HIGH",
-      "epss": 0.76908,
-      "epss_pct": 0.99562,
+      "epss": 0.74583,
+      "epss_pct": 0.99513,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -246,12 +246,12 @@
         "due_date": "2026-12-19",
         "ransomware": false
       },
-      "zero_day": false,
+      "zero_day": true,
       "no_patch": true,
-      "hype": 81,
-      "rising": 29,
+      "hype": 83,
+      "rising": 64,
       "repos": {
-        "count": 40,
+        "count": 41,
         "stars": 235,
         "top": [
           {
@@ -273,22 +273,23 @@
       },
       "media": [
         {
+          "source": "SecurityWeek",
+          "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+          "date": "2026-12-17T11:53:15.000Z"
+        },
+        {
           "source": "The Hacker News",
           "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
           "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
           "date": "2026-12-14T10:03:00.000Z"
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-          "date": "2026-12-11T13:37:18.000Z"
         }
       ],
       "reddit": null,
       "tags": [
         "kev",
         "actively-exploited",
+        "zero-day",
         "in-the-news",
         "high-epss",
         "poc-available"
@@ -296,7 +297,7 @@
       "timeline": [
         {
           "date": "2026-12-14",
-          "label": "Covered by The Hacker News"
+          "label": "Covered by The Hacker News, SecurityWeek"
         },
         {
           "date": "2026-12-16",
@@ -313,8 +314,8 @@
       "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.02469,
-      "epss_pct": 0.85287,
+      "epss": 0.04795,
+      "epss_pct": 0.92347,
       "cwe": "CWE-22",
       "published": null,
       "kev": {
@@ -326,7 +327,7 @@
       "zero_day": false,
       "no_patch": false,
       "hype": 72,
-      "rising": 95,
+      "rising": 86,
       "repos": {
         "count": 6,
         "stars": 23,
@@ -337,13 +338,13 @@
             "stars": 20
           },
           {
-            "full_name": "achrafzaryouh/CVE-2026-142383",
-            "html_url": "https://github.com/achrafzaryouh/CVE-2026-142383",
+            "full_name": "I3IT/CVE-2026-142383_FG-IR-26-280",
+            "html_url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
             "stars": 1
           },
           {
-            "full_name": "Hika-sec/Forti-Kill",
-            "html_url": "https://github.com/Hika-sec/Forti-Kill",
+            "full_name": "achrafzaryouh/CVE-2026-142383",
+            "html_url": "https://github.com/achrafzaryouh/CVE-2026-142383",
             "stars": 1
           }
         ]
@@ -389,8 +390,8 @@
       "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.8524,
-      "epss_pct": 0.9972,
+      "epss": 0.85561,
+      "epss_pct": 0.99727,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -402,7 +403,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 71,
-      "rising": 45,
+      "rising": 39,
       "repos": {
         "count": 3,
         "stars": 39,
@@ -453,6 +454,77 @@
       "rank": 5
     },
     {
+      "cve_id": "CVE-2026-131524",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.09441,
+      "epss_pct": 0.95638,
+      "cwe": "CWE-122",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 68,
+      "rising": 91,
+      "repos": {
+        "count": 2,
+        "stars": 5,
+        "top": [
+          {
+            "full_name": "Sable-Research/CVE-2026-131524-Exploit",
+            "html_url": "https://github.com/Sable-Research/CVE-2026-131524-Exploit",
+            "stars": 3
+          },
+          {
+            "full_name": "pjcampbe11/asaftd-vpn-detection",
+            "html_url": "https://github.com/pjcampbe11/asaftd-vpn-detection",
+            "stars": 2
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "SecurityWeek",
+          "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+          "date": "2026-12-17T10:37:49.000Z"
+        },
+        {
+          "source": "The Hacker News",
+          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "date": "2026-12-16T18:49:03.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Covered by The Hacker News, SecurityWeek"
+        }
+      ],
+      "rank": 6
+    },
+    {
       "cve_id": "CVE-2025-29927",
       "title": "Vercel Next.js Improper Authorization Vulnerability",
       "vendor": "Vercel",
@@ -460,8 +532,8 @@
       "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.99225,
-      "epss_pct": 0.99937,
+      "epss": 0.99208,
+      "epss_pct": 0.99936,
       "cwe": "CWE-285",
       "published": null,
       "kev": {
@@ -473,7 +545,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 67,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 108,
         "stars": 410,
@@ -509,7 +581,71 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "cve_id": "CVE-2026-132165",
+      "title": "Drupal Core Remote Code Execution Vulnerability",
+      "vendor": "Drupal",
+      "product": "Core",
+      "description": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.77298,
+      "epss_pct": 0.9957,
+      "cwe": "CWE-306",
+      "published": "2026-11-26T01:17:10.290",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-24",
+        "due_date": "2026-11-27",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 67,
+      "rising": 0,
+      "repos": {
+        "count": 7,
+        "stars": 15,
+        "top": [
+          {
+            "full_name": "abraxas/drupal-install-takeover",
+            "html_url": "https://github.com/abraxas/drupal-install-takeover",
+            "stars": 9
+          },
+          {
+            "full_name": "lxdwnpiper/CVE-2026-132165-Drupal",
+            "html_url": "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal",
+            "stars": 6
+          },
+          {
+            "full_name": "achrafzaryouh/CVE-2026-132165",
+            "html_url": "https://github.com/achrafzaryouh/CVE-2026-132165",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-11-26",
+          "label": "Published to NVD"
+        }
+      ],
+      "rank": 8
     },
     {
       "cve_id": "CVE-2025-4123",
@@ -519,8 +655,8 @@
       "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
       "cvss": 6.1,
       "severity": "MEDIUM",
-      "epss": 0.97396,
-      "epss_pct": 0.99898,
+      "epss": 0.98807,
+      "epss_pct": 0.99927,
       "cwe": "CWE-79",
       "published": null,
       "kev": {
@@ -532,7 +668,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 66,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 6,
         "stars": 93,
@@ -568,73 +704,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 7
-    },
-    {
-      "cve_id": "CVE-2026-120017",
-      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.0044,
-      "epss_pct": 0.39881,
-      "cwe": "CWE-347",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 65,
-      "rising": 83,
-      "repos": {
-        "count": 1,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "foxcornlab/sap-patchday-scanner",
-            "html_url": "https://github.com/foxcornlab/sap-patchday-scanner",
-            "stars": 2
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "SecurityWeek",
-          "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-          "date": "2026-12-16T11:18:31.000Z"
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-          "date": "2026-12-16T10:24:02.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-16",
-          "label": "Covered by The Hacker News, SecurityWeek"
-        }
-      ],
-      "rank": 8
+      "rank": 9
     },
     {
       "cve_id": "CVE-2026-105519",
@@ -644,8 +714,8 @@
       "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
       "cvss": 8.1,
       "severity": "HIGH",
-      "epss": 0.95761,
-      "epss_pct": 0.99871,
+      "epss": 0.98573,
+      "epss_pct": 0.99922,
       "cwe": "CWE-41",
       "published": null,
       "kev": {
@@ -659,7 +729,7 @@
       "hype": 63,
       "rising": 0,
       "repos": {
-        "count": 41,
+        "count": 42,
         "stars": 181,
         "top": [
           {
@@ -693,7 +763,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -704,7 +774,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.39579,
-      "epss_pct": 0.98676,
+      "epss_pct": 0.98679,
       "cwe": "CWE-863",
       "published": "2026-11-30T18:18:30.483",
       "kev": {
@@ -719,12 +789,12 @@
       "rising": 0,
       "repos": {
         "count": 2,
-        "stars": 41,
+        "stars": 42,
         "top": [
           {
             "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
             "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-            "stars": 41
+            "stars": 42
           },
           {
             "full_name": "foxcornlab/geoserver-scanner",
@@ -748,69 +818,6 @@
         },
         {
           "date": "2026-11-30",
-          "label": "Published to NVD"
-        }
-      ],
-      "rank": 10
-    },
-    {
-      "cve_id": "CVE-2026-132165",
-      "title": "Drupal Core Remote Code Execution Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "description": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.16849,
-      "epss_pct": 0.97186,
-      "cwe": "CWE-306",
-      "published": "2026-11-26T01:17:10.290",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-24",
-        "due_date": "2026-11-27",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 59,
-      "rising": 0,
-      "repos": {
-        "count": 7,
-        "stars": 15,
-        "top": [
-          {
-            "full_name": "abraxas/drupal-install-takeover",
-            "html_url": "https://github.com/abraxas/drupal-install-takeover",
-            "stars": 9
-          },
-          {
-            "full_name": "lxdwnpiper/CVE-2026-132165-Drupal",
-            "html_url": "https://github.com/lxdwnpiper/CVE-2026-132165-Drupal",
-            "stars": 6
-          },
-          {
-            "full_name": "foxcornlab/drupal-installer-scanner",
-            "html_url": "https://github.com/foxcornlab/drupal-installer-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-24",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-11-26",
           "label": "Published to NVD"
         }
       ],
@@ -839,7 +846,7 @@
       "hype": 59,
       "rising": 0,
       "repos": {
-        "count": 60,
+        "count": 61,
         "stars": 57,
         "top": [
           {
@@ -876,16 +883,16 @@
       "rank": 12
     },
     {
-      "cve_id": "CVE-2026-131524",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "vendor": "Cisco",
-      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "cvss": 10,
+      "cve_id": "CVE-2022-0342",
+      "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "vendor": "Zyxel",
+      "product": "Multiple Firewalls",
+      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+      "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": null,
-      "epss_pct": null,
-      "cwe": "CWE-122",
+      "epss": 0.99931,
+      "epss_pct": 0.9997,
+      "cwe": "CWE-287",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -895,20 +902,57 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 56,
-      "rising": 60,
+      "hype": 55,
+      "rising": 26,
       "repos": {
-        "count": 2,
-        "stars": 5,
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "cve_id": "CVE-2026-120017",
+      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.00968,
+      "epss_pct": 0.63557,
+      "cwe": "CWE-347",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 54,
+      "rising": 50,
+      "repos": {
+        "count": 1,
+        "stars": 2,
         "top": [
           {
-            "full_name": "Sable-Research/CVE-2026-131524-Exploit",
-            "html_url": "https://github.com/Sable-Research/CVE-2026-131524-Exploit",
-            "stars": 3
-          },
-          {
-            "full_name": "pjcampbe11/asaftd-vpn-detection",
-            "html_url": "https://github.com/pjcampbe11/asaftd-vpn-detection",
+            "full_name": "foxcornlab/sap-patchday-scanner",
+            "html_url": "https://github.com/foxcornlab/sap-patchday-scanner",
             "stars": 2
           }
         ]
@@ -916,9 +960,9 @@
       "media": [
         {
           "source": "The Hacker News",
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-          "date": "2026-12-16T18:49:03.000Z"
+          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+          "date": "2026-12-16T10:24:02.000Z"
         }
       ],
       "reddit": null,
@@ -938,95 +982,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 13
-    },
-    {
-      "cve_id": "CVE-2026-80325",
-      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.37149,
-      "epss_pct": 0.98584,
-      "cwe": "CWE-732",
-      "published": "2026-12-02T21:18:17.430",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-04",
-        "due_date": "2026-12-07",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 55,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-02",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-04",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 14
-    },
-    {
-      "cve_id": "CVE-2022-0342",
-      "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "vendor": "Zyxel",
-      "product": "Multiple Firewalls",
-      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.94874,
-      "epss_pct": 0.99861,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 54,
-      "rising": 29,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 15
     },
     {
       "cve_id": "CVE-2026-0342",
@@ -1037,7 +993,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.04324,
-      "epss_pct": 0.91605,
+      "epss_pct": 0.91624,
       "cwe": "CWE-347",
       "published": "2026-12-09T23:17:06.500",
       "kev": {
@@ -1084,6 +1040,52 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 15
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "epss": 0.37149,
+      "epss_pct": 0.98587,
+      "cwe": "CWE-732",
+      "published": "2026-12-02T21:18:17.430",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-04",
+        "due_date": "2026-12-07",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 54,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-04",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 16
     },
     {
@@ -1095,7 +1097,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.04238,
-      "epss_pct": 0.91467,
+      "epss_pct": 0.91486,
       "cwe": "CWE-502",
       "published": "2026-11-19T02:17:20.360",
       "kev": {
@@ -1157,7 +1159,7 @@
       "cvss": 8.1,
       "severity": "HIGH",
       "epss": 0.57072,
-      "epss_pct": 0.99106,
+      "epss_pct": 0.99107,
       "cwe": "CWE-367",
       "published": null,
       "kev": {
@@ -1216,7 +1218,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.12422,
-      "epss_pct": 0.96393,
+      "epss_pct": 0.964,
       "cwe": "CWE-78",
       "published": "2026-11-19T17:18:52.880",
       "kev": {
@@ -1278,7 +1280,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.43693,
-      "epss_pct": 0.98798,
+      "epss_pct": 0.988,
       "cwe": "CWE-77",
       "published": null,
       "kev": {
@@ -1335,8 +1337,8 @@
       "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.02456,
-      "epss_pct": 0.85204,
+      "epss": 0.04115,
+      "epss_pct": 0.91256,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -1348,7 +1350,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 1,
         "stars": 131,
@@ -1384,7 +1386,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.71864,
-      "epss_pct": 0.99445,
+      "epss_pct": 0.99446,
       "cwe": "CWE-470",
       "published": null,
       "kev": {
@@ -1435,6 +1437,65 @@
       "rank": 22
     },
     {
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.55588,
+      "epss_pct": 0.99077,
+      "cwe": "CWE-338",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-30",
+        "due_date": "2026-12-03",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 49,
+      "rising": 0,
+      "repos": {
+        "count": 3,
+        "stars": 16,
+        "top": [
+          {
+            "full_name": "al4n4n/achilles-heel",
+            "html_url": "https://github.com/al4n4n/achilles-heel",
+            "stars": 14
+          },
+          {
+            "full_name": "aramosf/CVE-2026-61500",
+            "html_url": "https://github.com/aramosf/CVE-2026-61500",
+            "stars": 1
+          },
+          {
+            "full_name": "foxcornlab/hfs-scanner",
+            "html_url": "https://github.com/foxcornlab/hfs-scanner",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 23
+    },
+    {
       "cve_id": "CVE-2026-129448",
       "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
       "vendor": "Apache",
@@ -1443,7 +1504,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.51769,
-      "epss_pct": 0.98995,
+      "epss_pct": 0.98997,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -1491,7 +1552,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1502,7 +1563,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.84032,
-      "epss_pct": 0.99698,
+      "epss_pct": 0.99699,
       "cwe": "CWE-420",
       "published": null,
       "kev": {
@@ -1550,7 +1611,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "cve_id": "CVE-2026-116606",
@@ -1561,7 +1622,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.77091,
-      "epss_pct": 0.99564,
+      "epss_pct": 0.99565,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -1604,7 +1665,60 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 26
+    },
+    {
+      "cve_id": "CVE-2026-142119",
+      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.28413,
+      "epss_pct": 0.98208,
+      "cwe": "CWE-345",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-15",
+        "due_date": "2026-12-18",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 48,
+      "rising": 18,
+      "repos": {
+        "count": 2,
+        "stars": 2,
+        "top": [
+          {
+            "full_name": "himfatihoner/CVE-2026-142119",
+            "html_url": "https://github.com/himfatihoner/CVE-2026-142119",
+            "stars": 2
+          },
+          {
+            "full_name": "foxcornlab/onlyoffice-workspace-scanner",
+            "html_url": "https://github.com/foxcornlab/onlyoffice-workspace-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 27
     },
     {
       "cve_id": "CVE-2026-136858",
@@ -1653,7 +1767,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "cve_id": "CVE-2026-52910",
@@ -1664,7 +1778,7 @@
       "cvss": 7.8,
       "severity": "HIGH",
       "epss": 0.00668,
-      "epss_pct": 0.53552,
+      "epss_pct": 0.53568,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -1711,7 +1825,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "cve_id": "CVE-2026-80326",
@@ -1722,7 +1836,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.0253,
-      "epss_pct": 0.85684,
+      "epss_pct": 0.85714,
       "cwe": "CWE-281",
       "published": "2026-12-02T21:18:17.590",
       "kev": {
@@ -1757,66 +1871,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 28
-    },
-    {
-      "cve_id": "CVE-2026-61500",
-      "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.55588,
-      "epss_pct": 0.99076,
-      "cwe": "CWE-338",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-30",
-        "due_date": "2026-12-03",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 48,
-      "rising": 0,
-      "repos": {
-        "count": 3,
-        "stars": 15,
-        "top": [
-          {
-            "full_name": "al4n4n/achilles-heel",
-            "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 13
-          },
-          {
-            "full_name": "aramosf/CVE-2026-61500",
-            "html_url": "https://github.com/aramosf/CVE-2026-61500",
-            "stars": 1
-          },
-          {
-            "full_name": "foxcornlab/hfs-scanner",
-            "html_url": "https://github.com/foxcornlab/hfs-scanner",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 29
+      "rank": 30
     },
     {
       "cve_id": "CVE-2026-120705",
@@ -1827,7 +1882,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.39686,
-      "epss_pct": 0.98681,
+      "epss_pct": 0.98684,
       "cwe": "CWE-91",
       "published": null,
       "kev": {
@@ -1842,12 +1897,12 @@
       "rising": 0,
       "repos": {
         "count": 3,
-        "stars": 42,
+        "stars": 43,
         "top": [
           {
             "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
             "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-            "stars": 41
+            "stars": 42
           },
           {
             "full_name": "googlesky/CVE-2026-120705",
@@ -1874,7 +1929,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 30
+      "rank": 31
     },
     {
       "cve_id": "CVE-2026-136716",
@@ -1885,7 +1940,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.55343,
-      "epss_pct": 0.99072,
+      "epss_pct": 0.99073,
       "cwe": "CWE-754",
       "published": null,
       "kev": {
@@ -1900,12 +1955,12 @@
       "rising": 0,
       "repos": {
         "count": 3,
-        "stars": 14,
+        "stars": 15,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 13
+            "stars": 14
           },
           {
             "full_name": "googlesky/CVE-2026-136716",
@@ -1933,7 +1988,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 31
+      "rank": 32
     },
     {
       "cve_id": "CVE-2026-133968",
@@ -1944,7 +1999,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.78206,
-      "epss_pct": 0.99591,
+      "epss_pct": 0.99592,
       "cwe": "CWE-24",
       "published": null,
       "kev": {
@@ -1992,7 +2047,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 32
+      "rank": 33
     },
     {
       "cve_id": "CVE-2026-123890",
@@ -2003,7 +2058,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.13788,
-      "epss_pct": 0.96679,
+      "epss_pct": 0.96686,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -2050,7 +2105,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 33
+      "rank": 34
     },
     {
       "cve_id": "CVE-2026-111560",
@@ -2104,42 +2159,47 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 34
+      "rank": 35
     },
     {
-      "cve_id": "CVE-2026-142119",
-      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-      "cvss": 9.8,
+      "cve_id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "cvss": 9.3,
       "severity": "CRITICAL",
-      "epss": 0.26456,
-      "epss_pct": 0.9809,
-      "cwe": "CWE-345",
+      "epss": 0.30282,
+      "epss_pct": 0.983,
+      "cwe": "CWE-79",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-15",
-        "due_date": "2026-12-18",
+        "date_added": "2026-12-07",
+        "due_date": "2026-12-10",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 47,
-      "rising": 21,
+      "hype": 46,
+      "rising": 0,
       "repos": {
-        "count": 2,
+        "count": 7,
         "stars": 1,
         "top": [
           {
-            "full_name": "himfatihoner/CVE-2026-142119",
-            "html_url": "https://github.com/himfatihoner/CVE-2026-142119",
+            "full_name": "slabbdev/exchange-owa-cve-2026-145693",
+            "html_url": "https://github.com/slabbdev/exchange-owa-cve-2026-145693",
             "stars": 1
           },
           {
-            "full_name": "foxcornlab/onlyoffice-workspace-scanner",
-            "html_url": "https://github.com/foxcornlab/onlyoffice-workspace-scanner",
+            "full_name": "ubitquity/cve-2026-145693-exchange-virtual-patch",
+            "html_url": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch",
+            "stars": 0
+          },
+          {
+            "full_name": "CVEs-Labs/CVE-2026-145693",
+            "html_url": "https://github.com/CVEs-Labs/CVE-2026-145693",
             "stars": 0
           }
         ]
@@ -2153,11 +2213,11 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-07",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 35
+      "rank": 36
     },
     {
       "cve_id": "CVE-2026-133303",
@@ -2168,7 +2228,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.01551,
-      "epss_pct": 0.76356,
+      "epss_pct": 0.76404,
       "cwe": "CWE-91",
       "published": "2026-11-19T17:18:51.670",
       "kev": {
@@ -2202,7 +2262,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 36
+      "rank": 37
     },
     {
       "cve_id": "CVE-2026-134624",
@@ -2213,7 +2273,7 @@
       "cvss": 8.7,
       "severity": "HIGH",
       "epss": 0.0186,
-      "epss_pct": 0.80292,
+      "epss_pct": 0.80335,
       "cwe": "CWE-918",
       "published": "2026-11-22T19:16:32.163",
       "kev": {
@@ -2255,7 +2315,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 37
+      "rank": 38
     },
     {
       "cve_id": "CVE-2026-90817",
@@ -2266,7 +2326,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.37584,
-      "epss_pct": 0.98599,
+      "epss_pct": 0.98602,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -2313,65 +2373,48 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 38
+      "rank": 39
     },
     {
-      "cve_id": "CVE-2026-145693",
-      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "epss": 0.30282,
-      "epss_pct": 0.98296,
-      "cwe": "CWE-79",
+      "cve_id": "CVE-2023-45648",
+      "title": "Apache Tomcat Improper Input Validation Vulnerability",
+      "vendor": "Apache",
+      "product": "Tomcat",
+      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.25193,
+      "epss_pct": 0.98023,
+      "cwe": "CWE-20",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-07",
-        "due_date": "2026-12-10",
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
       "hype": 45,
-      "rising": 0,
+      "rising": 26,
       "repos": {
-        "count": 6,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "slabbdev/exchange-owa-cve-2026-145693",
-            "html_url": "https://github.com/slabbdev/exchange-owa-cve-2026-145693",
-            "stars": 1
-          },
-          {
-            "full_name": "fazilbaig1/CVE-2026-145693-PROD_PATCH",
-            "html_url": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH",
-            "stars": 0
-          },
-          {
-            "full_name": "hashgraph-online/cve-2026-145693-exchange-owa",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-145693-exchange-owa",
-            "stars": 0
-          }
-        ]
+        "count": 0,
+        "stars": 0,
+        "top": []
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
-        "actively-exploited",
-        "poc-available"
+        "actively-exploited"
       ],
       "timeline": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-16",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 39
+      "rank": 40
     },
     {
       "cve_id": "CVE-2026-132224",
@@ -2382,7 +2425,7 @@
       "cvss": 8.7,
       "severity": "HIGH",
       "epss": 0.01121,
-      "epss_pct": 0.67775,
+      "epss_pct": 0.67838,
       "cwe": "CWE-642",
       "published": "2026-11-18T16:18:15.627",
       "kev": {
@@ -2416,7 +2459,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 40
+      "rank": 41
     },
     {
       "cve_id": "CVE-2026-58073",
@@ -2426,8 +2469,8 @@
       "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.00317,
-      "epss_pct": 0.26279,
+      "epss": 0.01531,
+      "epss_pct": 0.76098,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -2439,7 +2482,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 44,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 1,
         "stars": 2,
@@ -2464,7 +2507,130 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 41
+      "rank": 42
+    },
+    {
+      "cve_id": "CVE-2025-54249",
+      "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.24631,
+      "epss_pct": 0.97979,
+      "cwe": "CWE-918",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-30",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 44,
+      "rising": 26,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 43
+    },
+    {
+      "cve_id": "CVE-2024-37152",
+      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "vendor": "Argo Project",
+      "product": "Argo CD",
+      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.18624,
+      "epss_pct": 0.97397,
+      "cwe": "CWE-287",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 44,
+      "rising": 26,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 44
+    },
+    {
+      "cve_id": "CVE-2025-4388",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.16557,
+      "epss_pct": 0.97152,
+      "cwe": "CWE-79",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 26,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 45
     },
     {
       "cve_id": "CVE-2026-133469",
@@ -2475,7 +2641,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.33324,
-      "epss_pct": 0.9844,
+      "epss_pct": 0.98444,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2517,7 +2683,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 42
+      "rank": 46
     },
     {
       "cve_id": "CVE-2026-125350",
@@ -2528,7 +2694,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.06834,
-      "epss_pct": 0.943,
+      "epss_pct": 0.94312,
       "cwe": "CWE-416",
       "published": null,
       "kev": {
@@ -2575,142 +2741,19 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 43
+      "rank": 47
     },
     {
-      "cve_id": "CVE-2025-54249",
-      "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "epss": 0.02248,
-      "epss_pct": 0.83772,
-      "cwe": "CWE-918",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-30",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 42,
-      "rising": 29,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 44
-    },
-    {
-      "cve_id": "CVE-2025-4388",
+      "cve_id": "CVE-2025-4576",
       "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
       "vendor": "Liferay",
       "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "cvss": null,
-      "severity": "UNKNOWN",
-      "epss": 0.03895,
-      "epss_pct": 0.90748,
-      "cwe": null,
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 42,
-      "rising": 29,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 45
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
-      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.02348,
-      "epss_pct": 0.84501,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 42,
-      "rising": 29,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 46
-    },
-    {
-      "cve_id": "CVE-2023-45648",
-      "title": "Apache Tomcat Improper Input Validation Vulnerability",
-      "vendor": "Apache",
-      "product": "Tomcat",
-      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
-      "cvss": 5.3,
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+      "cvss": 6.1,
       "severity": "MEDIUM",
-      "epss": 0.05883,
-      "epss_pct": 0.93535,
-      "cwe": "CWE-20",
+      "epss": 0.03507,
+      "epss_pct": 0.89762,
+      "cwe": "CWE-79",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -2721,7 +2764,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2739,7 +2782,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 48
     },
     {
       "cve_id": "CVE-2026-147577",
@@ -2750,7 +2793,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.04002,
-      "epss_pct": 0.91012,
+      "epss_pct": 0.91034,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2764,7 +2807,7 @@
       "hype": 42,
       "rising": 0,
       "repos": {
-        "count": 4,
+        "count": 5,
         "stars": 1,
         "top": [
           {
@@ -2773,8 +2816,8 @@
             "stars": 1
           },
           {
-            "full_name": "dexteon/CVE-2026-147577-poc",
-            "html_url": "https://github.com/dexteon/CVE-2026-147577-poc",
+            "full_name": "ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
+            "html_url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
             "stars": 0
           },
           {
@@ -2797,7 +2840,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 48
+      "rank": 49
     },
     {
       "cve_id": "CVE-2026-145717",
@@ -2808,7 +2851,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.1246,
-      "epss_pct": 0.96399,
+      "epss_pct": 0.96406,
       "cwe": "CWE-95",
       "published": null,
       "kev": {
@@ -2845,7 +2888,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 49
+      "rank": 50
     },
     {
       "cve_id": "CVE-2026-76466",
@@ -2856,7 +2899,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.02697,
-      "epss_pct": 0.86654,
+      "epss_pct": 0.86684,
       "cwe": "CWE-798",
       "published": null,
       "kev": {
@@ -2903,7 +2946,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 50
+      "rank": 51
     },
     {
       "cve_id": "CVE-2024-10441",
@@ -2914,7 +2957,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.0309,
-      "epss_pct": 0.88347,
+      "epss_pct": 0.88373,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2945,7 +2988,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 51
+      "rank": 52
     },
     {
       "cve_id": "CVE-2022-32793",
@@ -2955,8 +2998,8 @@
       "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
       "cvss": 7.5,
       "severity": "HIGH",
-      "epss": 0.0119,
-      "epss_pct": 0.69458,
+      "epss": 0.01897,
+      "epss_pct": 0.80724,
       "cwe": "CWE-787",
       "published": null,
       "kev": {
@@ -2968,48 +3011,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 52
-    },
-    {
-      "cve_id": "CVE-2022-26771",
-      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "epss": 0.01104,
-      "epss_pct": 0.6736,
-      "cwe": "CWE-787",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3030,27 +3032,27 @@
       "rank": 53
     },
     {
-      "cve_id": "CVE-2024-3157",
-      "title": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "vendor": "Google",
-      "product": "Chromium",
-      "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "epss": 0.00857,
-      "epss_pct": 0.60125,
+      "cve_id": "CVE-2022-26771",
+      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "epss": 0.02339,
+      "epss_pct": 0.84462,
       "cwe": "CWE-787",
       "published": null,
       "kev": {
         "in_kev": true,
         "date_added": "2026-12-16",
-        "due_date": "2026-12-30",
+        "due_date": "2026-12-19",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3071,27 +3073,27 @@
       "rank": 54
     },
     {
-      "cve_id": "CVE-2026-86934",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "cvss": 9.1,
+      "cve_id": "CVE-2024-3157",
+      "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+      "vendor": "Google",
+      "product": "Chromium",
+      "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+      "cvss": 9.6,
       "severity": "CRITICAL",
-      "epss": 0.00315,
-      "epss_pct": 0.261,
-      "cwe": "CWE-639",
+      "epss": 0.01638,
+      "epss_pct": 0.77614,
+      "cwe": "CWE-787",
       "published": null,
       "kev": {
         "in_kev": true,
         "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
+        "due_date": "2026-12-30",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3112,16 +3114,16 @@
       "rank": 55
     },
     {
-      "cve_id": "CVE-2026-58072",
-      "title": "Veeam Service Provider Console Path Traversal Vulnerability",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "cvss": 9.9,
+      "cve_id": "CVE-2026-86934",
+      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.00474,
-      "epss_pct": 0.42537,
-      "cwe": "CWE-22",
+      "epss": 0.0081,
+      "epss_pct": 0.5869,
+      "cwe": "CWE-639",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3132,7 +3134,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3153,16 +3155,16 @@
       "rank": 56
     },
     {
-      "cve_id": "CVE-2026-41225",
-      "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-      "cvss": 9.1,
+      "cve_id": "CVE-2026-58072",
+      "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+      "cvss": 9.9,
       "severity": "CRITICAL",
-      "epss": 0.00367,
-      "epss_pct": 0.32401,
-      "cwe": "CWE-648",
+      "epss": 0.01285,
+      "epss_pct": 0.7163,
+      "cwe": "CWE-22",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3173,7 +3175,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3194,16 +3196,16 @@
       "rank": 57
     },
     {
-      "cve_id": "CVE-2025-4576",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.00648,
-      "epss_pct": 0.52672,
-      "cwe": "CWE-79",
+      "cve_id": "CVE-2026-41225",
+      "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.00788,
+      "epss_pct": 0.57987,
+      "cwe": "CWE-648",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3214,7 +3216,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3242,8 +3244,8 @@
       "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
       "cvss": 10,
       "severity": "CRITICAL",
-      "epss": 0.00771,
-      "epss_pct": 0.57396,
+      "epss": 0.01365,
+      "epss_pct": 0.73252,
       "cwe": "CWE-89",
       "published": null,
       "kev": {
@@ -3255,7 +3257,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3283,8 +3285,8 @@
       "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
       "cvss": 6.1,
       "severity": "MEDIUM",
-      "epss": 0.00968,
-      "epss_pct": 0.635,
+      "epss": 0.01961,
+      "epss_pct": 0.814,
       "cwe": "CWE-601",
       "published": null,
       "kev": {
@@ -3296,7 +3298,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
