@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:03:04.077Z",
+  "generated_at": "2026-12-20T06:29:08.982Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6956 mapped"
+      "detail": "6959 mapped"
     },
     {
       "name": "Reddit",
@@ -87,7 +87,7 @@
       "rising": 0,
       "repos": {
         "count": 281,
-        "stars": 1866,
+        "stars": 1868,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -225,7 +225,7 @@
       "zero_day": false,
       "no_patch": false,
       "hype": 70,
-      "rising": 10,
+      "rising": 6,
       "repos": {
         "count": 8,
         "stars": 27,
@@ -276,6 +276,122 @@
       "rank": 3
     },
     {
+      "cve_id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02784,
+      "epss_pct": 0.87144,
+      "cwe": "CWE-78",
+      "published": "2026-12-16T21:22:07.210",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 68,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "SecurityWeek",
+          "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+          "date": "2026-12-18T09:12:30.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by SecurityWeek"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02388,
+      "epss_pct": 0.84836,
+      "cwe": "CWE-184",
+      "published": "2026-12-17T16:18:20.400",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 68,
+      "rising": 38,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "date": "2026-12-18T08:56:08.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 5
+    },
+    {
       "cve_id": "CVE-2026-123903",
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "vendor": "Broadcom",
@@ -295,7 +411,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 69,
+      "hype": 68,
       "rising": 0,
       "repos": {
         "count": 4,
@@ -341,122 +457,6 @@
         },
         {
           "date": "2026-12-16",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "cve_id": "CVE-2026-151754",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02784,
-      "epss_pct": 0.87144,
-      "cwe": "CWE-78",
-      "published": "2026-12-16T21:22:07.210",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 68,
-      "rising": 41,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "SecurityWeek",
-          "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-          "date": "2026-12-18T09:12:30.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by SecurityWeek"
-        }
-      ],
-      "rank": 5
-    },
-    {
-      "cve_id": "CVE-2026-133146",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02388,
-      "epss_pct": 0.84836,
-      "cwe": "CWE-184",
-      "published": "2026-12-17T16:18:20.400",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 68,
-      "rising": 44,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-          "date": "2026-12-18T08:56:08.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
           "label": "Covered by The Hacker News"
         }
       ],
@@ -527,6 +527,61 @@
       "rank": 7
     },
     {
+      "cve_id": "CVE-2017-10271",
+      "title": "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability",
+      "vendor": "Oracle",
+      "product": "WebLogic Server",
+      "description": "Oracle Corporation WebLogic Server contains a vulnerability that allows for remote code execution.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.99994,
+      "epss_pct": 0.99986,
+      "cwe": "CWE-306",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2022-02-10",
+        "due_date": "2022-08-10",
+        "ransomware": true
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 66,
+      "rising": 18,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Record",
+          "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "date": "2026-12-18T15:22:00.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "ransomware",
+        "in-the-news",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2022-02-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Record"
+        }
+      ],
+      "rank": 8
+    },
+    {
       "cve_id": "CVE-2025-29927",
       "title": "Vercel Next.js Improper Authorization Vulnerability",
       "vendor": "Vercel",
@@ -546,8 +601,8 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 66,
-      "rising": 8,
+      "hype": 65,
+      "rising": 6,
       "repos": {
         "count": 108,
         "stars": 410,
@@ -583,61 +638,6 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 8
-    },
-    {
-      "cve_id": "CVE-2017-10271",
-      "title": "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability",
-      "vendor": "Oracle",
-      "product": "WebLogic Server",
-      "description": "Oracle Corporation WebLogic Server contains a vulnerability that allows for remote code execution.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.99994,
-      "epss_pct": 0.99986,
-      "cwe": "CWE-306",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2022-02-10",
-        "due_date": "2022-08-10",
-        "ransomware": true
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 66,
-      "rising": 21,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Record",
-          "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "date": "2026-12-18T15:22:00.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "ransomware",
-        "in-the-news",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2022-02-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Record"
-        }
-      ],
       "rank": 9
     },
     {
@@ -661,7 +661,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 65,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 6,
         "stars": 93,
@@ -720,7 +720,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 63,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 44,
         "stars": 241,
@@ -781,7 +781,7 @@
       "hype": 62,
       "rising": 0,
       "repos": {
-        "count": 45,
+        "count": 46,
         "stars": 187,
         "top": [
           {
@@ -954,8 +954,8 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 56,
-      "rising": 35,
+      "hype": 55,
+      "rising": 30,
       "repos": {
         "count": 2,
         "stars": 8,
@@ -1020,7 +1020,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 55,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 4,
         "stars": 3,
@@ -1090,7 +1090,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 54,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1110,59 +1110,6 @@
         }
       ],
       "rank": 17
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "cvss": 9,
-      "severity": "CRITICAL",
-      "epss": 0.03068,
-      "epss_pct": 0.88329,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 52,
-      "rising": 46,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-          "date": "2026-12-18T17:44:35.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 18
     },
     {
       "cve_id": "CVE-2026-0342",
@@ -1220,7 +1167,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "cve_id": "CVE-2026-90436",
@@ -1279,7 +1226,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-116779",
@@ -1337,6 +1284,59 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 20
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.03068,
+      "epss_pct": 0.88329,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 51,
+      "rising": 41,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "date": "2026-12-18T17:44:35.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        }
+      ],
       "rank": 21
     },
     {
@@ -1360,7 +1360,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 1,
         "stars": 2,
@@ -1420,7 +1420,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 49,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 1,
         "stars": 131,
@@ -2238,47 +2238,6 @@
       "rank": 37
     },
     {
-      "cve_id": "CVE-2023-45648",
-      "title": "Apache Tomcat Improper Input Validation Vulnerability",
-      "vendor": "Apache",
-      "product": "Tomcat",
-      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
-      "cvss": 5.3,
-      "severity": "MEDIUM",
-      "epss": 0.27812,
-      "epss_pct": 0.98181,
-      "cwe": "CWE-20",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 44,
-      "rising": 8,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 38
-    },
-    {
       "cve_id": "CVE-2026-145693",
       "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "vendor": "Microsoft",
@@ -2334,7 +2293,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 39
+      "rank": 38
     },
     {
       "cve_id": "CVE-2025-54249",
@@ -2357,7 +2316,48 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 43,
-      "rising": 8,
+      "rising": 6,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 39
+    },
+    {
+      "cve_id": "CVE-2023-45648",
+      "title": "Apache Tomcat Improper Input Validation Vulnerability",
+      "vendor": "Apache",
+      "product": "Tomcat",
+      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.27812,
+      "epss_pct": 0.98181,
+      "cwe": "CWE-20",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 6,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2451,7 +2451,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 1,
         "stars": 2,
@@ -2499,7 +2499,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2540,7 +2540,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2797,7 +2797,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2838,7 +2838,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2879,7 +2879,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2920,7 +2920,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2961,7 +2961,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3002,7 +3002,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3043,7 +3043,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3084,7 +3084,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3125,7 +3125,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 24,
+      "rising": 22,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3166,7 +3166,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 8,
+      "rising": 6,
       "repos": {
         "count": 0,
         "stars": 0,
