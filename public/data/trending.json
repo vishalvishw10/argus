@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:29:08.982Z",
+  "generated_at": "2026-12-20T13:27:54.788Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6959 mapped"
+      "detail": "6963 mapped"
     },
     {
       "name": "Reddit",
@@ -83,11 +83,11 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 85,
+      "hype": 84,
       "rising": 0,
       "repos": {
-        "count": 281,
-        "stars": 1868,
+        "count": 284,
+        "stars": 1870,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -142,69 +142,6 @@
       "rank": 1
     },
     {
-      "cve_id": "CVE-2026-140097",
-      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "vendor": "Vite",
-      "product": "Vite",
-      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.59478,
-      "epss_pct": 0.99162,
-      "cwe": "CWE-116",
-      "published": "2026-11-30T23:17:24.230",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-11",
-        "due_date": "2026-12-14",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 71,
-      "rising": 0,
-      "repos": {
-        "count": 9,
-        "stars": 35,
-        "top": [
-          {
-            "full_name": "radvansec/CVE-2026-140097",
-            "html_url": "https://github.com/radvansec/CVE-2026-140097",
-            "stars": 18
-          },
-          {
-            "full_name": "al4n4n/achilles-heel",
-            "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 17
-          },
-          {
-            "full_name": "hashgraph-online/cve-2026-140097-vite-dev-server-rce",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-30",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-11",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 2
-    },
-    {
       "cve_id": "CVE-2026-142383",
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
       "vendor": "Fortinet",
@@ -225,7 +162,7 @@
       "zero_day": false,
       "no_patch": false,
       "hype": 70,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 8,
         "stars": 27,
@@ -273,6 +210,69 @@
           "label": "Covered by The Hacker News"
         }
       ],
+      "rank": 2
+    },
+    {
+      "cve_id": "CVE-2026-140097",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "vendor": "Vite",
+      "product": "Vite",
+      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.59478,
+      "epss_pct": 0.99162,
+      "cwe": "CWE-116",
+      "published": "2026-11-30T23:17:24.230",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-11",
+        "due_date": "2026-12-14",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 70,
+      "rising": 0,
+      "repos": {
+        "count": 9,
+        "stars": 36,
+        "top": [
+          {
+            "full_name": "radvansec/CVE-2026-140097",
+            "html_url": "https://github.com/radvansec/CVE-2026-140097",
+            "stars": 19
+          },
+          {
+            "full_name": "al4n4n/achilles-heel",
+            "html_url": "https://github.com/al4n4n/achilles-heel",
+            "stars": 17
+          },
+          {
+            "full_name": "hashgraph-online/cve-2026-140097-vite-dev-server-rce",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-11",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 3
     },
     {
@@ -296,11 +296,17 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 68,
-      "rising": 35,
+      "rising": 28,
       "repos": {
-        "count": 0,
+        "count": 1,
         "stars": 0,
-        "top": []
+        "top": [
+          {
+            "full_name": "Orideum-Inc/VULDEC202026SCAN",
+            "html_url": "https://github.com/Orideum-Inc/VULDEC202026SCAN",
+            "stars": 0
+          }
+        ]
       },
       "media": [
         {
@@ -315,7 +321,8 @@
         "kev",
         "actively-exploited",
         "zero-day",
-        "in-the-news"
+        "in-the-news",
+        "poc-available"
       ],
       "timeline": [
         {
@@ -354,11 +361,17 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 68,
-      "rising": 38,
+      "rising": 31,
       "repos": {
-        "count": 0,
+        "count": 1,
         "stars": 0,
-        "top": []
+        "top": [
+          {
+            "full_name": "foxcornlab/pingam-scanner",
+            "html_url": "https://github.com/foxcornlab/pingam-scanner",
+            "stars": 0
+          }
+        ]
       },
       "media": [
         {
@@ -373,7 +386,8 @@
         "kev",
         "actively-exploited",
         "zero-day",
-        "in-the-news"
+        "in-the-news",
+        "poc-available"
       ],
       "timeline": [
         {
@@ -547,7 +561,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 66,
-      "rising": 18,
+      "rising": 14,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -602,7 +616,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 65,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 108,
         "stars": 410,
@@ -661,7 +675,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 65,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 6,
         "stars": 93,
@@ -720,7 +734,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 63,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 44,
         "stars": 241,
@@ -781,7 +795,7 @@
       "hype": 62,
       "rising": 0,
       "repos": {
-        "count": 46,
+        "count": 47,
         "stars": 187,
         "top": [
           {
@@ -955,7 +969,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 55,
-      "rising": 30,
+      "rising": 24,
       "repos": {
         "count": 2,
         "stars": 8,
@@ -1019,8 +1033,8 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 55,
-      "rising": 6,
+      "hype": 54,
+      "rising": 4,
       "repos": {
         "count": 4,
         "stars": 3,
@@ -1089,8 +1103,8 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 54,
-      "rising": 6,
+      "hype": 53,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1307,7 +1321,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 41,
+      "rising": 35,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1360,7 +1374,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 1,
         "stars": 2,
@@ -1420,7 +1434,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 49,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 1,
         "stars": 131,
@@ -1986,7 +2000,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 47,
+      "hype": 46,
       "rising": 0,
       "repos": {
         "count": 2,
@@ -2018,64 +2032,6 @@
         }
       ],
       "rank": 33
-    },
-    {
-      "cve_id": "CVE-2026-52910",
-      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "epss": 0.00668,
-      "epss_pct": 0.53555,
-      "cwe": "CWE-125",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-12",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 47,
-      "rising": 0,
-      "repos": {
-        "count": 6,
-        "stars": 65,
-        "top": [
-          {
-            "full_name": "Markakd/Container_escape",
-            "html_url": "https://github.com/Markakd/Container_escape",
-            "stars": 53
-          },
-          {
-            "full_name": "Dere3046/ScreenOff",
-            "html_url": "https://github.com/Dere3046/ScreenOff",
-            "stars": 11
-          },
-          {
-            "full_name": "yolkfull/cve-2026-52910-poc",
-            "html_url": "https://github.com/yolkfull/cve-2026-52910-poc",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-09",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 34
     },
     {
       "cve_id": "CVE-2026-136858",
@@ -2121,6 +2077,64 @@
       "timeline": [
         {
           "date": "2026-12-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 34
+    },
+    {
+      "cve_id": "CVE-2026-52910",
+      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "epss": 0.00668,
+      "epss_pct": 0.53555,
+      "cwe": "CWE-125",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 46,
+      "rising": 0,
+      "repos": {
+        "count": 6,
+        "stars": 65,
+        "top": [
+          {
+            "full_name": "Markakd/Container_escape",
+            "html_url": "https://github.com/Markakd/Container_escape",
+            "stars": 53
+          },
+          {
+            "full_name": "Dere3046/ScreenOff",
+            "html_url": "https://github.com/Dere3046/ScreenOff",
+            "stars": 11
+          },
+          {
+            "full_name": "yolkfull/cve-2026-52910-poc",
+            "html_url": "https://github.com/yolkfull/cve-2026-52910-poc",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2316,7 +2330,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 43,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2357,7 +2371,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 43,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2451,7 +2465,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 1,
         "stars": 2,
@@ -2499,7 +2513,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2540,7 +2554,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2797,7 +2811,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2838,7 +2852,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2879,7 +2893,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2920,7 +2934,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2961,7 +2975,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3002,7 +3016,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3043,7 +3057,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3084,7 +3098,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3125,7 +3139,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 22,
+      "rising": 20,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3166,7 +3180,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 6,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
