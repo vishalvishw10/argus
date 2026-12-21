@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T02:14:54.128Z",
+  "generated_at": "2026-12-21T09:02:29.711Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
-    "media_mentions": 11,
+    "media_mentions": 9,
     "reddit_upvotes": 0,
     "kev_count": 60,
     "kev_total": 1861,
@@ -44,7 +44,7 @@
     {
       "name": "SecurityWeek",
       "status": "ok",
-      "detail": "2 mentions"
+      "detail": "0 mentions"
     },
     {
       "name": "The Record",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "6974 mapped"
+      "detail": "6976 mapped"
     },
     {
       "name": "Reddit",
@@ -83,11 +83,11 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 84,
+      "hype": 83,
       "rising": 0,
       "repos": {
         "count": 288,
-        "stars": 1910,
+        "stars": 2014,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -97,7 +97,7 @@
           {
             "full_name": "dinosn/CVE-2026-142748",
             "html_url": "https://github.com/dinosn/CVE-2026-142748",
-            "stars": 245
+            "stars": 248
           },
           {
             "full_name": "ynsmroztas/IISniper",
@@ -276,6 +276,71 @@
       "rank": 3
     },
     {
+      "cve_id": "CVE-2026-133146",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02714,
+      "epss_pct": 0.86804,
+      "cwe": "CWE-184",
+      "published": "2026-12-17T16:18:20.400",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 67,
+      "rising": 10,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/pingam-scanner",
+            "html_url": "https://github.com/foxcornlab/pingam-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "date": "2026-12-18T08:56:08.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "cve_id": "CVE-2026-123903",
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "vendor": "Broadcom",
@@ -295,7 +360,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 68,
+      "hype": 67,
       "rising": 0,
       "repos": {
         "count": 4,
@@ -344,137 +409,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 4
-    },
-    {
-      "cve_id": "CVE-2026-151754",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02784,
-      "epss_pct": 0.87151,
-      "cwe": "CWE-78",
-      "published": "2026-12-16T21:22:07.210",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 67,
-      "rising": 14,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "Orideum-Inc/VULDEC202026SCAN",
-            "html_url": "https://github.com/Orideum-Inc/VULDEC202026SCAN",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "SecurityWeek",
-          "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-          "date": "2026-12-18T09:12:30.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by SecurityWeek"
-        }
-      ],
       "rank": 5
-    },
-    {
-      "cve_id": "CVE-2026-133146",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02714,
-      "epss_pct": 0.86804,
-      "cwe": "CWE-184",
-      "published": "2026-12-17T16:18:20.400",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 67,
-      "rising": 17,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/pingam-scanner",
-            "html_url": "https://github.com/foxcornlab/pingam-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-          "date": "2026-12-18T08:56:08.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 6
     },
     {
       "cve_id": "CVE-2026-132165",
@@ -538,62 +473,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 7
-    },
-    {
-      "cve_id": "CVE-2017-10271",
-      "title": "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability",
-      "vendor": "Oracle",
-      "product": "WebLogic Server",
-      "description": "Oracle Corporation WebLogic Server contains a vulnerability that allows for remote code execution.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.99994,
-      "epss_pct": 0.99986,
-      "cwe": "CWE-306",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2022-02-10",
-        "due_date": "2022-08-10",
-        "ransomware": true
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 66,
-      "rising": 7,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Record",
-          "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "date": "2026-12-18T15:22:00.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "ransomware",
-        "in-the-news",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2022-02-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Record"
-        }
-      ],
-      "rank": 8
+      "rank": 6
     },
     {
       "cve_id": "CVE-2025-29927",
@@ -652,7 +532,62 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 9
+      "rank": 7
+    },
+    {
+      "cve_id": "CVE-2017-10271",
+      "title": "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability",
+      "vendor": "Oracle",
+      "product": "WebLogic Server",
+      "description": "Oracle Corporation WebLogic Server contains a vulnerability that allows for remote code execution.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.99994,
+      "epss_pct": 0.99986,
+      "cwe": "CWE-306",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2022-02-10",
+        "due_date": "2022-08-10",
+        "ransomware": true
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 65,
+      "rising": 4,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Record",
+          "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "date": "2026-12-18T15:22:00.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "ransomware",
+        "in-the-news",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2022-02-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Record"
+        }
+      ],
+      "rank": 8
     },
     {
       "cve_id": "CVE-2025-4123",
@@ -711,7 +646,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "cve_id": "CVE-2026-145705",
@@ -770,7 +705,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-105519",
@@ -792,21 +727,21 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 62,
+      "hype": 61,
       "rising": 0,
       "repos": {
         "count": 48,
-        "stars": 220,
+        "stars": 319,
         "top": [
+          {
+            "full_name": "cicinauramaya/NemesIIS-Mitigation",
+            "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+            "stars": 131
+          },
           {
             "full_name": "axoncs/IIS2heal",
             "html_url": "https://github.com/axoncs/IIS2heal",
             "stars": 75
-          },
-          {
-            "full_name": "cicinauramaya/NemesIIS-Mitigation",
-            "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 32
           },
           {
             "full_name": "dinosn/CVE-2026-105519",
@@ -829,7 +764,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -887,7 +822,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "cve_id": "CVE-2026-123158",
@@ -946,52 +881,100 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 14
+      "rank": 13
     },
     {
-      "cve_id": "CVE-2026-154269",
-      "title": "Drupal Core Missing Authorization Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "cvss": 5.3,
-      "severity": "MEDIUM",
-      "epss": 0.01687,
-      "epss_pct": 0.78298,
-      "cwe": "CWE-863",
-      "published": null,
+      "cve_id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02784,
+      "epss_pct": 0.87151,
+      "cwe": "CWE-78",
+      "published": "2026-12-16T21:22:07.210",
       "kev": {
         "in_kev": true,
         "date_added": "2026-12-17",
         "due_date": "2026-12-20",
         "ransomware": false
       },
-      "zero_day": false,
+      "zero_day": true,
       "no_patch": true,
-      "hype": 55,
-      "rising": 12,
+      "hype": 57,
+      "rising": 7,
       "repos": {
-        "count": 2,
-        "stars": 9,
+        "count": 1,
+        "stars": 0,
         "top": [
           {
-            "full_name": "dinosn/CVE-2026-154269",
-            "html_url": "https://github.com/dinosn/CVE-2026-154269",
-            "stars": 9
-          },
-          {
-            "full_name": "tkocon95/CVE-2026-154269",
-            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
+            "full_name": "Orideum-Inc/VULDEC202026SCAN",
+            "html_url": "https://github.com/Orideum-Inc/VULDEC202026SCAN",
             "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.03068,
+      "epss_pct": 0.88337,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 53,
+      "rising": 18,
+      "repos": {
+        "count": 1,
+        "stars": 3,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-146888",
+            "html_url": "https://github.com/dinosn/CVE-2026-146888",
+            "stars": 3
           }
         ]
       },
       "media": [
         {
-          "source": "SecurityWeek",
-          "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-          "date": "2026-12-18T11:04:15.000Z"
+          "source": "The Hacker News",
+          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "date": "2026-12-18T17:44:35.000Z"
         }
       ],
       "reddit": null,
@@ -1003,15 +986,57 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "label": "Added to CISA KEV — confirmed exploitation"
         },
         {
           "date": "2026-12-18",
-          "label": "Covered by SecurityWeek"
+          "label": "Covered by The Hacker News"
         }
       ],
       "rank": 15
+    },
+    {
+      "cve_id": "CVE-2022-0342",
+      "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "vendor": "Zyxel",
+      "product": "Multiple Firewalls",
+      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.99844,
+      "epss_pct": 0.99961,
+      "cwe": "CWE-287",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 53,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 16
     },
     {
       "cve_id": "CVE-2026-131524",
@@ -1033,7 +1058,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 54,
+      "hype": 53,
       "rising": 0,
       "repos": {
         "count": 4,
@@ -1081,109 +1106,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 16
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "cvss": 9,
-      "severity": "CRITICAL",
-      "epss": 0.03068,
-      "epss_pct": 0.88337,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 24,
-      "repos": {
-        "count": 1,
-        "stars": 3,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-146888",
-            "html_url": "https://github.com/dinosn/CVE-2026-146888",
-            "stars": 3
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-          "date": "2026-12-18T17:44:35.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        }
-      ],
       "rank": 17
-    },
-    {
-      "cve_id": "CVE-2022-0342",
-      "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "vendor": "Zyxel",
-      "product": "Multiple Firewalls",
-      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.99844,
-      "epss_pct": 0.99961,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 18
     },
     {
       "cve_id": "CVE-2026-90436",
@@ -1242,7 +1165,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 19
+      "rank": 18
     },
     {
       "cve_id": "CVE-2026-116779",
@@ -1300,72 +1223,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
-    },
-    {
-      "cve_id": "CVE-2026-120017",
-      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.01303,
-      "epss_pct": 0.72066,
-      "cwe": "CWE-347",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 51,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "foxcornlab/sap-patchday-scanner",
-            "html_url": "https://github.com/foxcornlab/sap-patchday-scanner",
-            "stars": 2
-          },
-          {
-            "full_name": "helixml/sap-saml-ebpf-shield",
-            "html_url": "https://github.com/helixml/sap-saml-ebpf-shield",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-          "date": "2026-12-16T10:24:02.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-16",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 21
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-0342",
@@ -1423,7 +1281,72 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 22
+      "rank": 20
+    },
+    {
+      "cve_id": "CVE-2026-120017",
+      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.01303,
+      "epss_pct": 0.72066,
+      "cwe": "CWE-347",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 50,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 2,
+        "top": [
+          {
+            "full_name": "foxcornlab/sap-patchday-scanner",
+            "html_url": "https://github.com/foxcornlab/sap-patchday-scanner",
+            "stars": 2
+          },
+          {
+            "full_name": "helixml/sap-saml-ebpf-shield",
+            "html_url": "https://github.com/helixml/sap-saml-ebpf-shield",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+          "date": "2026-12-16T10:24:02.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-16",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 21
     },
     {
       "cve_id": "CVE-2024-38474",
@@ -1471,7 +1394,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 22
     },
     {
       "cve_id": "CVE-2026-61500",
@@ -1530,7 +1453,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 23
     },
     {
       "cve_id": "CVE-2026-136716",
@@ -1589,7 +1512,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 24
     },
     {
       "cve_id": "CVE-2026-129448",
@@ -1648,7 +1571,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 26
+      "rank": 25
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1707,7 +1630,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 27
+      "rank": 26
     },
     {
       "cve_id": "CVE-2026-116606",
@@ -1761,7 +1684,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 28
+      "rank": 27
     },
     {
       "cve_id": "CVE-2026-120705",
@@ -1819,7 +1742,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 29
+      "rank": 28
     },
     {
       "cve_id": "CVE-2026-133968",
@@ -1878,7 +1801,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 30
+      "rank": 29
     },
     {
       "cve_id": "CVE-2026-123890",
@@ -1936,7 +1859,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 31
+      "rank": 30
     },
     {
       "cve_id": "CVE-2026-111560",
@@ -1990,7 +1913,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 32
+      "rank": 31
     },
     {
       "cve_id": "CVE-2026-142119",
@@ -2043,7 +1966,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 33
+      "rank": 32
     },
     {
       "cve_id": "CVE-2026-136858",
@@ -2097,7 +2020,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 34
+      "rank": 33
     },
     {
       "cve_id": "CVE-2026-52910",
@@ -2155,7 +2078,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 35
+      "rank": 34
     },
     {
       "cve_id": "CVE-2026-134624",
@@ -2208,7 +2131,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 36
+      "rank": 35
     },
     {
       "cve_id": "CVE-2026-90817",
@@ -2263,6 +2186,59 @@
       "timeline": [
         {
           "date": "2026-11-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 36
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "vendor": "Drupal",
+      "product": "Core",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.01687,
+      "epss_pct": 0.78298,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 45,
+      "rising": 5,
+      "repos": {
+        "count": 2,
+        "stars": 9,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-154269",
+            "html_url": "https://github.com/dinosn/CVE-2026-154269",
+            "stars": 9
+          },
+          {
+            "full_name": "tkocon95/CVE-2026-154269",
+            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2462,6 +2438,54 @@
       "rank": 41
     },
     {
+      "cve_id": "CVE-2026-146868",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "epss": 0.02095,
+      "epss_pct": 0.82679,
+      "cwe": "CWE-434",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 13,
+      "repos": {
+        "count": 1,
+        "stars": 1,
+        "top": [
+          {
+            "full_name": "foxcornlab/mitel-micollab-scanner",
+            "html_url": "https://github.com/foxcornlab/mitel-micollab-scanner",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 42
+    },
+    {
       "cve_id": "CVE-2026-58073",
       "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "vendor": "Veeam",
@@ -2507,7 +2531,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 42
+      "rank": 43
     },
     {
       "cve_id": "CVE-2024-37152",
@@ -2548,7 +2572,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 43
+      "rank": 44
     },
     {
       "cve_id": "CVE-2026-131914",
@@ -2606,7 +2630,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 44
+      "rank": 45
     },
     {
       "cve_id": "CVE-2026-76466",
@@ -2664,7 +2688,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 45
+      "rank": 46
     },
     {
       "cve_id": "CVE-2024-10441",
@@ -2706,7 +2730,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 46
+      "rank": 47
     },
     {
       "cve_id": "CVE-2026-125350",
@@ -2764,7 +2788,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 48
     },
     {
       "cve_id": "CVE-2026-152070",
@@ -2787,55 +2811,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 15,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
-            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 48
-    },
-    {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.03502,
-      "epss_pct": 0.89781,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 41,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -2863,37 +2839,44 @@
       "rank": 49
     },
     {
-      "cve_id": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.02095,
-      "epss_pct": 0.82679,
-      "cwe": "CWE-434",
+      "cve_id": "CVE-2026-152079",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.03502,
+      "epss_pct": 0.89781,
+      "cwe": "CWE-78",
       "published": null,
       "kev": {
         "in_kev": true,
         "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
+        "due_date": "2027-01-01",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 15,
+      "rising": 13,
       "repos": {
-        "count": 0,
+        "count": 1,
         "stars": 0,
-        "top": []
+        "top": [
+          {
+            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
+            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
+            "stars": 0
+          }
+        ]
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
-        "actively-exploited"
+        "actively-exploited",
+        "poc-available"
       ],
       "timeline": [
         {
@@ -2924,7 +2907,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2965,7 +2948,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2984,47 +2967,6 @@
         }
       ],
       "rank": 52
-    },
-    {
-      "cve_id": "CVE-2026-86934",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "epss": 0.10487,
-      "epss_pct": 0.95983,
-      "cwe": "CWE-639",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 41,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 53
     },
     {
       "cve_id": "CVE-2025-4388",
@@ -3065,7 +3007,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 54
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-124194",
@@ -3123,7 +3065,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 55
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-146879",
@@ -3146,7 +3088,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3164,7 +3106,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
+      "rank": 55
     },
     {
       "cve_id": "CVE-2026-146857",
@@ -3187,7 +3129,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3205,7 +3147,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 57
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-155117",
@@ -3228,7 +3170,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3246,7 +3188,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 58
+      "rank": 57
     },
     {
       "cve_id": "CVE-2026-155111",
@@ -3269,7 +3211,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 15,
+      "rising": 13,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3287,19 +3229,19 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 59
+      "rank": 58
     },
     {
-      "cve_id": "CVE-2025-4576",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.03507,
-      "epss_pct": 0.89796,
-      "cwe": "CWE-79",
+      "cve_id": "CVE-2026-86934",
+      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.10487,
+      "epss_pct": 0.95983,
+      "cwe": "CWE-639",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3325,6 +3267,54 @@
       "timeline": [
         {
           "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 59
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.13865,
+      "epss_pct": 0.96712,
+      "cwe": "CWE-95",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 40,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 4,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-145717",
+            "html_url": "https://github.com/dinosn/CVE-2026-145717",
+            "stars": 4
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
