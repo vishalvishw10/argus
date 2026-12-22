@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T16:53:36.227Z",
+  "generated_at": "2026-12-22T22:04:19.261Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
-    "media_mentions": 5,
+    "media_mentions": 7,
     "reddit_upvotes": 0,
     "kev_count": 60,
-    "kev_total": 1861,
+    "kev_total": 1863,
     "sources_live": 9,
     "window_days": 30
   },
@@ -14,17 +14,17 @@
     {
       "name": "CISA KEV",
       "status": "ok",
-      "detail": "1861 entries"
+      "detail": "1863 entries"
     },
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "1043 recent"
+      "detail": "991 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "1041 scored"
+      "detail": "969 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "9 mentions"
+      "detail": "7 mentions"
     },
     {
       "name": "Dark Reading",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7015 mapped"
+      "detail": "7019 mapped"
     },
     {
       "name": "Reddit",
@@ -86,13 +86,13 @@
       "hype": 75,
       "rising": 0,
       "repos": {
-        "count": 288,
-        "stars": 2368,
+        "count": 289,
+        "stars": 2395,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 461
+            "stars": 483
           },
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -270,6 +270,63 @@
       "rank": 3
     },
     {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.01582,
+      "epss_pct": 0.7693,
+      "cwe": "CWE-470",
+      "published": "2026-12-17T20:18:10.357",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 67,
+      "rising": 33,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "date": "2026-12-18T05:21:43.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "cve_id": "CVE-2026-132165",
       "title": "Drupal Core Remote Code Execution Vulnerability",
       "vendor": "Drupal",
@@ -331,7 +388,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "cve_id": "CVE-2026-133146",
@@ -396,7 +453,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "cve_id": "CVE-2025-29927",
@@ -455,7 +512,67 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 6
+      "rank": 7
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "cvss": 7,
+      "severity": "HIGH",
+      "epss": 0.00355,
+      "epss_pct": 0.30893,
+      "cwe": "CWE-89",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": false,
+      "hype": 63,
+      "rising": 94,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "SecurityWeek",
+          "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+          "date": "2026-12-22T07:06:58.000Z"
+        },
+        {
+          "source": "The Hacker News",
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "date": "2026-12-22T02:39:40.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Covered by The Hacker News, SecurityWeek"
+        }
+      ],
+      "rank": 8
     },
     {
       "cve_id": "CVE-2025-4123",
@@ -514,7 +631,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "cve_id": "CVE-2026-145705",
@@ -539,8 +656,8 @@
       "hype": 61,
       "rising": 0,
       "repos": {
-        "count": 45,
-        "stars": 243,
+        "count": 47,
+        "stars": 240,
         "top": [
           {
             "full_name": "axoncs/IIS2heal",
@@ -573,7 +690,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-105519",
@@ -598,13 +715,13 @@
       "hype": 61,
       "rising": 0,
       "repos": {
-        "count": 50,
-        "stars": 654,
+        "count": 51,
+        "stars": 673,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 461
+            "stars": 483
           },
           {
             "full_name": "axoncs/IIS2heal",
@@ -632,7 +749,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -690,7 +807,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "cve_id": "CVE-2026-123158",
@@ -715,8 +832,8 @@
       "hype": 59,
       "rising": 0,
       "repos": {
-        "count": 61,
-        "stars": 57,
+        "count": 62,
+        "stars": 58,
         "top": [
           {
             "full_name": "gabrielunknown/CVE-2026-123158_SSHole",
@@ -749,7 +866,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "cve_id": "CVE-2026-123903",
@@ -808,7 +925,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "cve_id": "CVE-2026-155111",
@@ -830,8 +947,8 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 57,
-      "rising": 6,
+      "hype": 56,
+      "rising": 4,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -854,7 +971,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "cve_id": "CVE-2026-151754",
@@ -905,136 +1022,6 @@
         {
           "date": "2026-12-17",
           "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 14
-    },
-    {
-      "cve_id": "CVE-2026-131524",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "vendor": "Cisco",
-      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.09849,
-      "epss_pct": 0.95796,
-      "cwe": "CWE-122",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 0,
-      "repos": {
-        "count": 5,
-        "stars": 3,
-        "top": [
-          {
-            "full_name": "pjcampbe11/asaftd-vpn-detection",
-            "html_url": "https://github.com/pjcampbe11/asaftd-vpn-detection",
-            "stars": 3
-          },
-          {
-            "full_name": "MrMusaaa/cve-2026-131524-recon",
-            "html_url": "https://github.com/MrMusaaa/cve-2026-131524-recon",
-            "stars": 0
-          },
-          {
-            "full_name": "raikoit/CVE-2026-131524-cisco-asa-check",
-            "html_url": "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-          "date": "2026-12-16T18:49:03.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-16",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 15
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "cvss": 9,
-      "severity": "CRITICAL",
-      "epss": 0.03843,
-      "epss_pct": 0.90697,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 52,
-      "rising": 2,
-      "repos": {
-        "count": 1,
-        "stars": 3,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-146888",
-            "html_url": "https://github.com/dinosn/CVE-2026-146888",
-            "stars": 3
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-          "date": "2026-12-18T17:44:35.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
         }
       ],
       "rank": 16
@@ -1258,6 +1245,66 @@
       "rank": 20
     },
     {
+      "cve_id": "CVE-2026-146888",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.03843,
+      "epss_pct": 0.90697,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 51,
+      "rising": 1,
+      "repos": {
+        "count": 1,
+        "stars": 3,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-146888",
+            "html_url": "https://github.com/dinosn/CVE-2026-146888",
+            "stars": 3
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "date": "2026-12-18T17:44:35.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 21
+    },
+    {
       "cve_id": "CVE-2026-0342",
       "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
       "vendor": "Palo Alto Networks",
@@ -1313,7 +1360,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 21
+      "rank": 22
     },
     {
       "cve_id": "CVE-2026-61500",
@@ -1372,7 +1419,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 22
+      "rank": 23
     },
     {
       "cve_id": "CVE-2026-136716",
@@ -1431,7 +1478,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "cve_id": "CVE-2026-129448",
@@ -1490,7 +1537,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1515,7 +1562,7 @@
       "hype": 49,
       "rising": 0,
       "repos": {
-        "count": 3,
+        "count": 4,
         "stars": 1,
         "top": [
           {
@@ -1549,7 +1596,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 26
     },
     {
       "cve_id": "CVE-2026-116606",
@@ -1603,7 +1650,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 26
+      "rank": 27
     },
     {
       "cve_id": "CVE-2024-38474",
@@ -1651,7 +1698,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 27
+      "rank": 28
     },
     {
       "cve_id": "CVE-2026-133968",
@@ -1710,7 +1757,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 28
+      "rank": 29
     },
     {
       "cve_id": "CVE-2026-123890",
@@ -1768,7 +1815,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 29
+      "rank": 30
     },
     {
       "cve_id": "CVE-2026-111560",
@@ -1819,60 +1866,6 @@
       "timeline": [
         {
           "date": "2026-11-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 30
-    },
-    {
-      "cve_id": "CVE-2026-136858",
-      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "epss": 0.685,
-      "epss_pct": 0.99362,
-      "cwe": "CWE-639",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-10",
-        "due_date": "2026-12-13",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 46,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/teamcity-scanner",
-            "html_url": "https://github.com/foxcornlab/teamcity-scanner",
-            "stars": 0
-          },
-          {
-            "full_name": "pr0metheusunbound/teamcity-agent-check",
-            "html_url": "https://github.com/pr0metheusunbound/teamcity-agent-check",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -1937,6 +1930,64 @@
       "rank": 32
     },
     {
+      "cve_id": "CVE-2026-131524",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.09849,
+      "epss_pct": 0.95796,
+      "cwe": "CWE-122",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 45,
+      "rising": 0,
+      "repos": {
+        "count": 5,
+        "stars": 3,
+        "top": [
+          {
+            "full_name": "pjcampbe11/asaftd-vpn-detection",
+            "html_url": "https://github.com/pjcampbe11/asaftd-vpn-detection",
+            "stars": 3
+          },
+          {
+            "full_name": "MrMusaaa/cve-2026-131524-recon",
+            "html_url": "https://github.com/MrMusaaa/cve-2026-131524-recon",
+            "stars": 0
+          },
+          {
+            "full_name": "raikoit/CVE-2026-131524-cisco-asa-check",
+            "html_url": "https://github.com/raikoit/CVE-2026-131524-cisco-asa-check",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 33
+    },
+    {
       "cve_id": "CVE-2026-142119",
       "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
       "vendor": "ONLYOFFICE",
@@ -1987,7 +2038,61 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 33
+      "rank": 34
+    },
+    {
+      "cve_id": "CVE-2026-136858",
+      "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.685,
+      "epss_pct": 0.99362,
+      "cwe": "CWE-639",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-10",
+        "due_date": "2026-12-13",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 45,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/teamcity-scanner",
+            "html_url": "https://github.com/foxcornlab/teamcity-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "pr0metheusunbound/teamcity-agent-check",
+            "html_url": "https://github.com/pr0metheusunbound/teamcity-agent-check",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 35
     },
     {
       "cve_id": "CVE-2026-52910",
@@ -2045,60 +2150,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 34
-    },
-    {
-      "cve_id": "CVE-2026-134624",
-      "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "vendor": "N-able",
-      "product": "MailAssure",
-      "description": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "epss": 0.0186,
-      "epss_pct": 0.80429,
-      "cwe": "CWE-918",
-      "published": "2026-11-22T19:16:32.163",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-23",
-        "due_date": "2026-11-26",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 45,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "cveForge/CVE-2026-134624",
-            "html_url": "https://github.com/cveForge/CVE-2026-134624",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-22",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-11-23",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 35
+      "rank": 36
     },
     {
       "cve_id": "CVE-2026-154269",
@@ -2151,7 +2203,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 36
+      "rank": 37
     },
     {
       "cve_id": "CVE-2026-145693",
@@ -2209,7 +2261,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 37
+      "rank": 38
     },
     {
       "cve_id": "CVE-2026-133469",
@@ -2259,54 +2311,6 @@
       "timeline": [
         {
           "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 38
-    },
-    {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.03462,
-      "epss_pct": 0.89681,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 42,
-      "rising": 2,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
-            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -2631,7 +2635,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 2,
+      "rising": 1,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2659,6 +2663,54 @@
       "rank": 46
     },
     {
+      "cve_id": "CVE-2026-152079",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.03462,
+      "epss_pct": 0.89681,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 41,
+      "rising": 1,
+      "repos": {
+        "count": 1,
+        "stars": 1,
+        "top": [
+          {
+            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
+            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 47
+    },
+    {
       "cve_id": "CVE-2026-146868",
       "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
       "vendor": "Mitel",
@@ -2679,7 +2731,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 2,
+      "rising": 1,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2704,7 +2756,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 48
     },
     {
       "cve_id": "CVE-2026-120017",
@@ -2757,7 +2809,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 48
+      "rank": 49
     },
     {
       "cve_id": "CVE-2026-58073",
@@ -2798,47 +2850,6 @@
         "kev",
         "actively-exploited",
         "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 49
-    },
-    {
-      "cve_id": "CVE-2025-4388",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.17143,
-      "epss_pct": 0.97243,
-      "cwe": "CWE-79",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 41,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
       ],
       "timeline": [
         {
@@ -2948,47 +2959,6 @@
       "rank": 52
     },
     {
-      "cve_id": "CVE-2026-146879",
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "epss": 0.01376,
-      "epss_pct": 0.7359,
-      "cwe": "CWE-798",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 40,
-      "rising": 2,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 53
-    },
-    {
       "cve_id": "CVE-2026-146859",
       "title": "Mitel MiCollab OS Command Injection Vulnerability",
       "vendor": "Mitel",
@@ -3009,7 +2979,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 2,
+      "rising": 1,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3027,48 +2997,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 54
-    },
-    {
-      "cve_id": "CVE-2026-146857",
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "epss": 0.01488,
-      "epss_pct": 0.75506,
-      "cwe": "CWE-89",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 40,
-      "rising": 2,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 55
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-155112",
@@ -3091,7 +3020,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 2,
+      "rising": 1,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3109,7 +3038,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-86934",
@@ -3150,24 +3079,24 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 57
+      "rank": 55
     },
     {
-      "cve_id": "CVE-2026-145717",
-      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.13865,
-      "epss_pct": 0.96717,
-      "cwe": "CWE-95",
+      "cve_id": "CVE-2025-4388",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.17143,
+      "epss_pct": 0.97243,
+      "cwe": "CWE-79",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-12",
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
         "ransomware": false
       },
       "zero_day": false,
@@ -3175,26 +3104,101 @@
       "hype": 40,
       "rising": 0,
       "repos": {
-        "count": 1,
-        "stars": 4,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-145717",
-            "html_url": "https://github.com/dinosn/CVE-2026-145717",
-            "stars": 4
-          }
-        ]
+        "count": 0,
+        "stars": 0,
+        "top": []
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
-        "actively-exploited",
-        "poc-available"
+        "actively-exploited"
       ],
       "timeline": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 56
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.01376,
+      "epss_pct": 0.7359,
+      "cwe": "CWE-798",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 39,
+      "rising": 1,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 57
+    },
+    {
+      "cve_id": "CVE-2026-146857",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "epss": 0.01488,
+      "epss_pct": 0.75506,
+      "cwe": "CWE-89",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 39,
+      "rising": 1,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -3221,7 +3225,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 39,
-      "rising": 2,
+      "rising": 1,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3242,16 +3246,16 @@
       "rank": 59
     },
     {
-      "cve_id": "CVE-2022-26771",
-      "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "epss": 0.028,
-      "epss_pct": 0.87246,
-      "cwe": "CWE-787",
+      "cve_id": "CVE-2025-4576",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.03507,
+      "epss_pct": 0.89814,
+      "cwe": "CWE-79",
       "published": null,
       "kev": {
         "in_kev": true,
