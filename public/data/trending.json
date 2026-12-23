@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:04:19.261Z",
+  "generated_at": "2026-12-23T02:29:32.105Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
@@ -19,7 +19,7 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "991 recent"
+      "detail": "1088 recent"
     },
     {
       "name": "FIRST EPSS",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7019 mapped"
+      "detail": "7022 mapped"
     },
     {
       "name": "Reddit",
@@ -86,13 +86,13 @@
       "hype": 75,
       "rising": 0,
       "repos": {
-        "count": 289,
-        "stars": 2395,
+        "count": 288,
+        "stars": 2402,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 483
+            "stars": 489
           },
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -155,7 +155,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 69,
+      "hype": 68,
       "rising": 0,
       "repos": {
         "count": 9,
@@ -199,6 +199,63 @@
       "rank": 2
     },
     {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.01582,
+      "epss_pct": 0.7693,
+      "cwe": "CWE-470",
+      "published": "2026-12-17T20:18:10.357",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 67,
+      "rising": 31,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "date": "2026-12-18T05:21:43.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "cve_id": "CVE-2026-142383",
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
       "vendor": "Fortinet",
@@ -218,16 +275,16 @@
       },
       "zero_day": false,
       "no_patch": false,
-      "hype": 68,
+      "hype": 67,
       "rising": 0,
       "repos": {
         "count": 9,
-        "stars": 27,
+        "stars": 28,
         "top": [
           {
             "full_name": "pouyadarabi/CVE-2026-142383",
             "html_url": "https://github.com/pouyadarabi/CVE-2026-142383",
-            "stars": 23
+            "stars": 24
           },
           {
             "full_name": "I3IT/CVE-2026-142383_FG-IR-26-280",
@@ -265,63 +322,6 @@
         {
           "date": "2026-12-17",
           "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.01582,
-      "epss_pct": 0.7693,
-      "cwe": "CWE-470",
-      "published": "2026-12-17T20:18:10.357",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-22",
-        "due_date": "2026-12-25",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 67,
-      "rising": 33,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "date": "2026-12-18T05:21:43.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        },
-        {
-          "date": "2026-12-22",
-          "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
       "rank": 4
@@ -410,7 +410,7 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 65,
+      "hype": 64,
       "rising": 0,
       "repos": {
         "count": 1,
@@ -515,66 +515,6 @@
       "rank": 7
     },
     {
-      "cve_id": "CVE-2026-145459",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "cvss": 7,
-      "severity": "HIGH",
-      "epss": 0.00355,
-      "epss_pct": 0.30893,
-      "cwe": "CWE-89",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-22",
-        "due_date": "2026-12-25",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": false,
-      "hype": 63,
-      "rising": 94,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "SecurityWeek",
-          "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-          "date": "2026-12-22T07:06:58.000Z"
-        },
-        {
-          "source": "The Hacker News",
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-          "date": "2026-12-22T02:39:40.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-22",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-22",
-          "label": "Covered by The Hacker News, SecurityWeek"
-        }
-      ],
-      "rank": 8
-    },
-    {
       "cve_id": "CVE-2025-4123",
       "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
       "vendor": "Grafana",
@@ -629,6 +569,66 @@
         {
           "date": "2026-12-16",
           "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "cvss": 7,
+      "severity": "HIGH",
+      "epss": 0.00355,
+      "epss_pct": 0.30893,
+      "cwe": "CWE-89",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": false,
+      "hype": 62,
+      "rising": 87,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "SecurityWeek",
+          "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+          "date": "2026-12-22T07:06:58.000Z"
+        },
+        {
+          "source": "The Hacker News",
+          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+          "date": "2026-12-22T02:39:40.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Covered by The Hacker News, SecurityWeek"
         }
       ],
       "rank": 9
@@ -712,16 +712,16 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 61,
+      "hype": 60,
       "rising": 0,
       "repos": {
-        "count": 51,
-        "stars": 673,
+        "count": 50,
+        "stars": 679,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 483
+            "stars": 489
           },
           {
             "full_name": "axoncs/IIS2heal",
@@ -948,7 +948,7 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 56,
-      "rising": 4,
+      "rising": 2,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1265,7 +1265,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 51,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 3,
@@ -2635,7 +2635,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2683,7 +2683,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2731,7 +2731,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 1,
         "stars": 1,
@@ -2979,7 +2979,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3020,7 +3020,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3039,47 +3039,6 @@
         }
       ],
       "rank": 54
-    },
-    {
-      "cve_id": "CVE-2026-86934",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "epss": 0.10487,
-      "epss_pct": 0.95992,
-      "cwe": "CWE-639",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 40,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 55
     },
     {
       "cve_id": "CVE-2025-4388",
@@ -3120,7 +3079,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
+      "rank": 55
     },
     {
       "cve_id": "CVE-2026-146879",
@@ -3143,7 +3102,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 39,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3161,7 +3120,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 57
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-146857",
@@ -3184,7 +3143,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 39,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3202,7 +3161,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 58
+      "rank": 57
     },
     {
       "cve_id": "CVE-2026-155117",
@@ -3225,7 +3184,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 39,
-      "rising": 1,
+      "rising": 0,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3243,19 +3202,19 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 59
+      "rank": 58
     },
     {
-      "cve_id": "CVE-2025-4576",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.03507,
-      "epss_pct": 0.89814,
-      "cwe": "CWE-79",
+      "cve_id": "CVE-2026-86934",
+      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.10487,
+      "epss_pct": 0.95992,
+      "cwe": "CWE-639",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3281,6 +3240,54 @@
       "timeline": [
         {
           "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 59
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.13865,
+      "epss_pct": 0.96717,
+      "cwe": "CWE-95",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 39,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 4,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-145717",
+            "html_url": "https://github.com/dinosn/CVE-2026-145717",
+            "stars": 4
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
