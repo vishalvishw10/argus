@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T11:37:07.375Z",
+  "generated_at": "2026-12-24T18:50:54.092Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
-    "media_mentions": 6,
+    "media_mentions": 5,
     "reddit_upvotes": 0,
     "kev_count": 60,
     "kev_total": 1867,
@@ -19,12 +19,12 @@
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "1163 recent"
+      "detail": "1227 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "1045 scored"
+      "detail": "1248 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "7 mentions"
+      "detail": "6 mentions"
     },
     {
       "name": "Dark Reading",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7058 mapped"
+      "detail": "7066 mapped"
     },
     {
       "name": "Reddit",
@@ -87,22 +87,22 @@
       "rising": 0,
       "repos": {
         "count": 291,
-        "stars": 3431,
+        "stars": 3597,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 559
-          },
-          {
-            "full_name": "owencherry/CVE-2026-142748-Defender",
-            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-            "stars": 346
+            "stars": 574
           },
           {
             "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
             "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "stars": 340
+            "stars": 412
+          },
+          {
+            "full_name": "owencherry/CVE-2026-142748-Defender",
+            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+            "stars": 410
           }
         ]
       },
@@ -144,7 +144,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.59478,
-      "epss_pct": 0.99167,
+      "epss_pct": 0.99168,
       "cwe": "CWE-116",
       "published": "2026-11-30T23:17:24.230",
       "kev": {
@@ -207,7 +207,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.77298,
-      "epss_pct": 0.99573,
+      "epss_pct": 0.99574,
       "cwe": "CWE-306",
       "published": "2026-11-26T01:17:10.290",
       "kev": {
@@ -261,128 +261,6 @@
         }
       ],
       "rank": 3
-    },
-    {
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.02836,
-      "epss_pct": 0.87443,
-      "cwe": "CWE-470",
-      "published": "2026-12-17T20:18:10.357",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-22",
-        "due_date": "2026-12-25",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 65,
-      "rising": 20,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "date": "2026-12-18T05:21:43.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        },
-        {
-          "date": "2026-12-22",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "cve_id": "CVE-2026-133146",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02874,
-      "epss_pct": 0.87618,
-      "cwe": "CWE-184",
-      "published": "2026-12-17T16:18:20.400",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 63,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/pingam-scanner",
-            "html_url": "https://github.com/foxcornlab/pingam-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-          "date": "2026-12-18T08:56:08.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "in-the-news",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 5
     },
     {
       "cve_id": "CVE-2025-29927",
@@ -441,7 +319,72 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 6
+      "rank": 4
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02874,
+      "epss_pct": 0.87632,
+      "cwe": "CWE-184",
+      "published": "2026-12-17T16:18:20.400",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 62,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/pingam-scanner",
+            "html_url": "https://github.com/foxcornlab/pingam-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "date": "2026-12-18T08:56:08.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "in-the-news",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 5
     },
     {
       "cve_id": "CVE-2025-4123",
@@ -500,7 +443,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "cve_id": "CVE-2026-145705",
@@ -526,7 +469,7 @@
       "rising": 0,
       "repos": {
         "count": 48,
-        "stars": 244,
+        "stars": 245,
         "top": [
           {
             "full_name": "axoncs/IIS2heal",
@@ -536,7 +479,7 @@
           {
             "full_name": "YOLOP0wn/iis2bleed-exploit",
             "html_url": "https://github.com/YOLOP0wn/iis2bleed-exploit",
-            "stars": 49
+            "stars": 50
           },
           {
             "full_name": "caveeroo/IIS2BLEED",
@@ -559,7 +502,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "cve_id": "CVE-2026-105519",
@@ -585,22 +528,22 @@
       "rising": 0,
       "repos": {
         "count": 53,
-        "stars": 1690,
+        "stars": 1850,
         "top": [
           {
             "full_name": "cicinauramaya/NemesIIS-Mitigation",
             "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-            "stars": 559
-          },
-          {
-            "full_name": "owencherry/CVE-2026-142748-Defender",
-            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-            "stars": 346
+            "stars": 574
           },
           {
             "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
             "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "stars": 340
+            "stars": 412
+          },
+          {
+            "full_name": "owencherry/CVE-2026-142748-Defender",
+            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+            "stars": 410
           }
         ]
       },
@@ -618,66 +561,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 9
-    },
-    {
-      "cve_id": "CVE-2026-142383",
-      "title": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "vendor": "Fortinet",
-      "product": "FortiWeb",
-      "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.75921,
-      "epss_pct": 0.99544,
-      "cwe": "CWE-22",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 59,
-      "rising": 0,
-      "repos": {
-        "count": 9,
-        "stars": 28,
-        "top": [
-          {
-            "full_name": "pouyadarabi/CVE-2026-142383",
-            "html_url": "https://github.com/pouyadarabi/CVE-2026-142383",
-            "stars": 24
-          },
-          {
-            "full_name": "I3IT/CVE-2026-142383_FG-IR-26-280",
-            "html_url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
-            "stars": 2
-          },
-          {
-            "full_name": "ashrafzaryouh/CVE-2026-142383",
-            "html_url": "https://github.com/ashrafzaryouh/CVE-2026-142383",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 10
+      "rank": 8
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -735,7 +619,66 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 11
+      "rank": 9
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.74634,
+      "epss_pct": 0.99518,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-23",
+        "due_date": "2026-12-26",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 58,
+      "rising": 26,
+      "repos": {
+        "count": 3,
+        "stars": 18,
+        "top": [
+          {
+            "full_name": "al4n4n/achilles-heel",
+            "html_url": "https://github.com/al4n4n/achilles-heel",
+            "stars": 18
+          },
+          {
+            "full_name": "foxcornlab/movabletype-scanner",
+            "html_url": "https://github.com/foxcornlab/movabletype-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "Augmaster/POC-CVE-2026-125615",
+            "html_url": "https://github.com/Augmaster/POC-CVE-2026-125615",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-145459",
@@ -746,7 +689,7 @@
       "cvss": 7,
       "severity": "HIGH",
       "epss": 0.00574,
-      "epss_pct": 0.48994,
+      "epss_pct": 0.49023,
       "cwe": "CWE-89",
       "published": null,
       "kev": {
@@ -758,20 +701,20 @@
       "zero_day": true,
       "no_patch": false,
       "hype": 58,
-      "rising": 28,
+      "rising": 22,
       "repos": {
         "count": 3,
-        "stars": 27,
+        "stars": 35,
         "top": [
-          {
-            "full_name": "acheong08/CVE-2026-145459",
-            "html_url": "https://github.com/acheong08/CVE-2026-145459",
-            "stars": 12
-          },
           {
             "full_name": "iCrazeiOS/MobileBackupFix",
             "html_url": "https://github.com/iCrazeiOS/MobileBackupFix",
-            "stars": 11
+            "stars": 18
+          },
+          {
+            "full_name": "acheong08/CVE-2026-145459",
+            "html_url": "https://github.com/acheong08/CVE-2026-145459",
+            "stars": 13
           },
           {
             "full_name": "tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
@@ -806,6 +749,65 @@
           "label": "Covered by The Hacker News"
         }
       ],
+      "rank": 11
+    },
+    {
+      "cve_id": "CVE-2026-142383",
+      "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.71915,
+      "epss_pct": 0.99451,
+      "cwe": "CWE-22",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 58,
+      "rising": 0,
+      "repos": {
+        "count": 9,
+        "stars": 28,
+        "top": [
+          {
+            "full_name": "pouyadarabi/CVE-2026-142383",
+            "html_url": "https://github.com/pouyadarabi/CVE-2026-142383",
+            "stars": 24
+          },
+          {
+            "full_name": "I3IT/CVE-2026-142383_FG-IR-26-280",
+            "html_url": "https://github.com/I3IT/CVE-2026-142383_FG-IR-26-280",
+            "stars": 2
+          },
+          {
+            "full_name": "ashrafzaryouh/CVE-2026-142383",
+            "html_url": "https://github.com/ashrafzaryouh/CVE-2026-142383",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 12
     },
     {
@@ -816,8 +818,8 @@
       "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
       "cvss": 8.1,
       "severity": "HIGH",
-      "epss": 0.00457,
-      "epss_pct": 0.41259,
+      "epss": 0.00868,
+      "epss_pct": 0.60734,
       "cwe": "CWE-89",
       "published": "2026-12-21T15:38:27.427",
       "kev": {
@@ -829,7 +831,7 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 57,
-      "rising": 37,
+      "rising": 33,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -862,6 +864,51 @@
       "rank": 13
     },
     {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.02836,
+      "epss_pct": 0.87455,
+      "cwe": "CWE-470",
+      "published": "2026-12-17T20:18:10.357",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 57,
+      "rising": 18,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 14
+    },
+    {
       "cve_id": "CVE-2026-123903",
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "vendor": "Broadcom",
@@ -869,8 +916,8 @@
       "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.86046,
-      "epss_pct": 0.99737,
+      "epss": 0.83586,
+      "epss_pct": 0.99694,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -918,7 +965,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "cve_id": "CVE-2026-155111",
@@ -929,7 +976,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.01739,
-      "epss_pct": 0.79053,
+      "epss_pct": 0.79076,
       "cwe": "CWE-1188",
       "published": "2026-12-18T16:18:15.587",
       "kev": {
@@ -964,7 +1011,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "cve_id": "CVE-2026-151754",
@@ -975,7 +1022,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.02784,
-      "epss_pct": 0.87209,
+      "epss_pct": 0.87222,
       "cwe": "CWE-78",
       "published": "2026-12-16T21:22:07.210",
       "kev": {
@@ -1017,7 +1064,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "cve_id": "CVE-2026-156441",
@@ -1027,8 +1074,8 @@
       "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.00817,
-      "epss_pct": 0.59096,
+      "epss": 0.01404,
+      "epss_pct": 0.74183,
       "cwe": "CWE-306",
       "published": null,
       "kev": {
@@ -1039,8 +1086,8 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 53,
-      "rising": 65,
+      "hype": 52,
+      "rising": 58,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -1078,64 +1125,6 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 17
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.26413,
-      "epss_pct": 0.98109,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-23",
-        "due_date": "2026-12-26",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 52,
-      "rising": 28,
-      "repos": {
-        "count": 3,
-        "stars": 18,
-        "top": [
-          {
-            "full_name": "al4n4n/achilles-heel",
-            "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 18
-          },
-          {
-            "full_name": "foxcornlab/movabletype-scanner",
-            "html_url": "https://github.com/foxcornlab/movabletype-scanner",
-            "stars": 0
-          },
-          {
-            "full_name": "Augmaster/POC-CVE-2026-125615",
-            "html_url": "https://github.com/Augmaster/POC-CVE-2026-125615",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-23",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 18
     },
     {
@@ -1147,7 +1136,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.71814,
-      "epss_pct": 0.99449,
+      "epss_pct": 0.9945,
       "cwe": "CWE-91",
       "published": null,
       "kev": {
@@ -1206,7 +1195,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.71864,
-      "epss_pct": 0.9945,
+      "epss_pct": 0.99451,
       "cwe": "CWE-470",
       "published": null,
       "kev": {
@@ -1307,7 +1296,7 @@
       "cvss": 9,
       "severity": "CRITICAL",
       "epss": 0.03843,
-      "epss_pct": 0.90722,
+      "epss_pct": 0.90735,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -1318,7 +1307,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 50,
+      "hype": 49,
       "rising": 0,
       "repos": {
         "count": 1,
@@ -1367,7 +1356,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.04342,
-      "epss_pct": 0.91726,
+      "epss_pct": 0.91738,
       "cwe": "CWE-347",
       "published": "2026-12-09T23:17:06.500",
       "kev": {
@@ -1425,7 +1414,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.55343,
-      "epss_pct": 0.99081,
+      "epss_pct": 0.99082,
       "cwe": "CWE-754",
       "published": null,
       "kev": {
@@ -1484,7 +1473,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.51769,
-      "epss_pct": 0.99004,
+      "epss_pct": 0.99006,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -1498,7 +1487,7 @@
       "hype": 49,
       "rising": 0,
       "repos": {
-        "count": 4,
+        "count": 5,
         "stars": 17,
         "top": [
           {
@@ -1715,7 +1704,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.13788,
-      "epss_pct": 0.96712,
+      "epss_pct": 0.96717,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -1773,7 +1762,7 @@
       "cvss": 7.2,
       "severity": "HIGH",
       "epss": 0.66465,
-      "epss_pct": 0.99318,
+      "epss_pct": 0.99319,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -1827,7 +1816,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.04449,
-      "epss_pct": 0.91917,
+      "epss_pct": 0.91928,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -1875,7 +1864,7 @@
       "cvss": 7.8,
       "severity": "HIGH",
       "epss": 0.00668,
-      "epss_pct": 0.53686,
+      "epss_pct": 0.53728,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -1933,7 +1922,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.37584,
-      "epss_pct": 0.98614,
+      "epss_pct": 0.98615,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -1991,7 +1980,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.09849,
-      "epss_pct": 0.95806,
+      "epss_pct": 0.95811,
       "cwe": "CWE-122",
       "published": null,
       "kev": {
@@ -2049,7 +2038,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.685,
-      "epss_pct": 0.99363,
+      "epss_pct": 0.99364,
       "cwe": "CWE-639",
       "published": null,
       "kev": {
@@ -2108,7 +2097,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.55588,
-      "epss_pct": 0.99085,
+      "epss_pct": 0.99086,
       "cwe": "CWE-338",
       "published": null,
       "kev": {
@@ -2154,6 +2143,59 @@
       "rank": 36
     },
     {
+      "cve_id": "CVE-2026-154269",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "vendor": "Drupal",
+      "product": "Core",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.11303,
+      "epss_pct": 0.9621,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 44,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 9,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-154269",
+            "html_url": "https://github.com/dinosn/CVE-2026-154269",
+            "stars": 9
+          },
+          {
+            "full_name": "tkocon95/CVE-2026-154269",
+            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 37
+    },
+    {
       "cve_id": "CVE-2026-142119",
       "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
       "vendor": "ONLYOFFICE",
@@ -2162,7 +2204,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.34091,
-      "epss_pct": 0.98484,
+      "epss_pct": 0.98485,
       "cwe": "CWE-345",
       "published": null,
       "kev": {
@@ -2204,7 +2246,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 37
+      "rank": 38
     },
     {
       "cve_id": "CVE-2026-145693",
@@ -2215,7 +2257,7 @@
       "cvss": 9.3,
       "severity": "CRITICAL",
       "epss": 0.30282,
-      "epss_pct": 0.98315,
+      "epss_pct": 0.98317,
       "cwe": "CWE-79",
       "published": null,
       "kev": {
@@ -2262,59 +2304,6 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 38
-    },
-    {
-      "cve_id": "CVE-2026-154269",
-      "title": "Drupal Core Missing Authorization Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "cvss": 5.3,
-      "severity": "MEDIUM",
-      "epss": 0.01687,
-      "epss_pct": 0.78389,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 43,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 9,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-154269",
-            "html_url": "https://github.com/dinosn/CVE-2026-154269",
-            "stars": 9
-          },
-          {
-            "full_name": "tkocon95/CVE-2026-154269",
-            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 39
     },
     {
@@ -2326,7 +2315,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.33324,
-      "epss_pct": 0.98455,
+      "epss_pct": 0.98457,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2378,8 +2367,8 @@
       "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
       "cvss": 7.5,
       "severity": "HIGH",
-      "epss": 0.00759,
-      "epss_pct": 0.5719,
+      "epss": 0.01172,
+      "epss_pct": 0.69279,
       "cwe": "CWE-203",
       "published": null,
       "kev": {
@@ -2391,7 +2380,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -2427,7 +2416,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.04238,
-      "epss_pct": 0.91556,
+      "epss_pct": 0.91567,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -2485,7 +2474,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.02697,
-      "epss_pct": 0.86783,
+      "epss_pct": 0.86795,
       "cwe": "CWE-798",
       "published": null,
       "kev": {
@@ -2542,8 +2531,8 @@
       "description": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.0309,
-      "epss_pct": 0.88467,
+      "epss": 0.03069,
+      "epss_pct": 0.88409,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2585,7 +2574,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.06511,
-      "epss_pct": 0.94121,
+      "epss_pct": 0.94128,
       "cwe": "CWE-416",
       "published": null,
       "kev": {
@@ -2635,54 +2624,6 @@
       "rank": 45
     },
     {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.03462,
-      "epss_pct": 0.89708,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 41,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
-            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 46
-    },
-    {
       "cve_id": "CVE-2025-54249",
       "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
       "vendor": "Adobe",
@@ -2691,7 +2632,7 @@
       "cvss": 6.5,
       "severity": "MEDIUM",
       "epss": 0.25785,
-      "epss_pct": 0.98075,
+      "epss_pct": 0.98078,
       "cwe": "CWE-918",
       "published": null,
       "kev": {
@@ -2721,7 +2662,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 46
     },
     {
       "cve_id": "CVE-2023-45648",
@@ -2732,7 +2673,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.27812,
-      "epss_pct": 0.9819,
+      "epss_pct": 0.98192,
       "cwe": "CWE-20",
       "published": null,
       "kev": {
@@ -2762,6 +2703,59 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 47
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.13865,
+      "epss_pct": 0.96731,
+      "cwe": "CWE-95",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-09",
+        "due_date": "2026-12-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 41,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 9,
+        "top": [
+          {
+            "full_name": "CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
+            "html_url": "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
+            "stars": 5
+          },
+          {
+            "full_name": "dinosn/CVE-2026-145717",
+            "html_url": "https://github.com/dinosn/CVE-2026-145717",
+            "stars": 4
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 48
     },
     {
@@ -2773,7 +2767,7 @@
       "cvss": 6.5,
       "severity": "MEDIUM",
       "epss": 0.24894,
-      "epss_pct": 0.98019,
+      "epss_pct": 0.98022,
       "cwe": "CWE-356",
       "published": null,
       "kev": {
@@ -2831,7 +2825,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.01,
-      "epss_pct": 0.64712,
+      "epss_pct": 0.64747,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
@@ -2871,6 +2865,54 @@
       "rank": 50
     },
     {
+      "cve_id": "CVE-2026-152079",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.03462,
+      "epss_pct": 0.89722,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 40,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 1,
+        "top": [
+          {
+            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
+            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
+            "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 51
+    },
+    {
       "cve_id": "CVE-2026-146868",
       "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
       "vendor": "Mitel",
@@ -2879,7 +2921,7 @@
       "cvss": 9.9,
       "severity": "CRITICAL",
       "epss": 0.02451,
-      "epss_pct": 0.85316,
+      "epss_pct": 0.85332,
       "cwe": "CWE-434",
       "published": null,
       "kev": {
@@ -2916,7 +2958,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 51
+      "rank": 52
     },
     {
       "cve_id": "CVE-2026-120017",
@@ -2927,7 +2969,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.01303,
-      "epss_pct": 0.72177,
+      "epss_pct": 0.72205,
       "cwe": "CWE-347",
       "published": null,
       "kev": {
@@ -2969,7 +3011,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 52
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-58073",
@@ -2980,7 +3022,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.0163,
-      "epss_pct": 0.77648,
+      "epss_pct": 0.77673,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -3017,47 +3059,6 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 53
-    },
-    {
-      "cve_id": "CVE-2025-4388",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.17143,
-      "epss_pct": 0.97251,
-      "cwe": "CWE-79",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 40,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 54
     },
     {
@@ -3069,7 +3070,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.20011,
-      "epss_pct": 0.97581,
+      "epss_pct": 0.97585,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -3110,7 +3111,7 @@
       "cvss": 7.2,
       "severity": "HIGH",
       "epss": 0.03163,
-      "epss_pct": 0.88735,
+      "epss_pct": 0.88748,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -3143,16 +3144,16 @@
       "rank": 56
     },
     {
-      "cve_id": "CVE-2026-146857",
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "cve_id": "CVE-2026-155112",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
       "vendor": "Mitel",
       "product": "MiCollab",
-      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "cvss": 7.2,
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "cvss": 8.8,
       "severity": "HIGH",
-      "epss": 0.01488,
-      "epss_pct": 0.75567,
-      "cwe": "CWE-89",
+      "epss": 0.03128,
+      "epss_pct": 0.88621,
+      "cwe": "CWE-78",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3184,57 +3185,16 @@
       "rank": 57
     },
     {
-      "cve_id": "CVE-2026-155112",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.03128,
-      "epss_pct": 0.88607,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 39,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 58
-    },
-    {
-      "cve_id": "CVE-2026-86934",
-      "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "epss": 0.10487,
-      "epss_pct": 0.96002,
-      "cwe": "CWE-639",
+      "cve_id": "CVE-2025-4388",
+      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "vendor": "Liferay",
+      "product": "Portal and DXP",
+      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.17143,
+      "epss_pct": 0.97254,
+      "cwe": "CWE-79",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3263,24 +3223,24 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 59
+      "rank": 58
     },
     {
-      "cve_id": "CVE-2026-145717",
-      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "cve_id": "CVE-2026-133323",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.13865,
-      "epss_pct": 0.96726,
-      "cwe": "CWE-95",
+      "epss": 0.12422,
+      "epss_pct": 0.96437,
+      "cwe": "CWE-78",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-12",
+        "date_added": "2026-11-25",
+        "due_date": "2026-11-28",
         "ransomware": false
       },
       "zero_day": false,
@@ -3288,13 +3248,18 @@
       "hype": 39,
       "rising": 0,
       "repos": {
-        "count": 1,
-        "stars": 4,
+        "count": 2,
+        "stars": 2,
         "top": [
           {
-            "full_name": "dinosn/CVE-2026-145717",
-            "html_url": "https://github.com/dinosn/CVE-2026-145717",
-            "stars": 4
+            "full_name": "cveForge/CVE-2026-133323",
+            "html_url": "https://github.com/cveForge/CVE-2026-133323",
+            "stars": 2
+          },
+          {
+            "full_name": "mehmet-emir-eroglu/CVE-2026-133323",
+            "html_url": "https://github.com/mehmet-emir-eroglu/CVE-2026-133323",
+            "stars": 0
           }
         ]
       },
@@ -3307,7 +3272,60 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-09",
+          "date": "2026-11-25",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 59
+    },
+    {
+      "cve_id": "CVE-2026-115731",
+      "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+      "vendor": "Perforce",
+      "product": "Puppet Enterprise",
+      "description": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "epss": 0.12274,
+      "epss_pct": 0.96406,
+      "cwe": "CWE-94",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-17",
+        "due_date": "2026-12-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 39,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 3,
+        "top": [
+          {
+            "full_name": "foxcornlab/puppet-enterprise-scanner",
+            "html_url": "https://github.com/foxcornlab/puppet-enterprise-scanner",
+            "stars": 3
+          },
+          {
+            "full_name": "cveForge/CVE-2026-115731",
+            "html_url": "https://github.com/cveForge/CVE-2026-115731",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-17",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
