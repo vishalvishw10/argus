@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T11:12:09.920Z",
+  "generated_at": "2026-12-29T18:54:32.858Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
     "media_mentions": 1,
     "reddit_upvotes": 0,
     "kev_count": 60,
-    "kev_total": 1870,
+    "kev_total": 1874,
     "sources_live": 9,
     "window_days": 30
   },
@@ -14,17 +14,17 @@
     {
       "name": "CISA KEV",
       "status": "ok",
-      "detail": "1870 entries"
+      "detail": "1874 entries"
     },
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "863 recent"
+      "detail": "792 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "888 scored"
+      "detail": "858 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "6 mentions"
+      "detail": "7 mentions"
     },
     {
       "name": "Dark Reading",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7181 mapped"
+      "detail": "7184 mapped"
     },
     {
       "name": "Reddit",
@@ -86,23 +86,23 @@
       "hype": 68,
       "rising": 0,
       "repos": {
-        "count": 290,
-        "stars": 4493,
+        "count": 285,
+        "stars": 1971,
         "top": [
           {
-            "full_name": "IroncladSec/NemesIIS-Mitigation",
-            "html_url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
-            "stars": 736
+            "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
+            "html_url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
+            "stars": 348
           },
           {
-            "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "stars": 625
+            "full_name": "dinosn/CVE-2026-142748",
+            "html_url": "https://github.com/dinosn/CVE-2026-142748",
+            "stars": 262
           },
           {
-            "full_name": "owencherry/CVE-2026-142748-Defender",
-            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-            "stars": 619
+            "full_name": "ynsmroztas/IISniper",
+            "html_url": "https://github.com/ynsmroztas/IISniper",
+            "stars": 207
           }
         ]
       },
@@ -132,7 +132,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.59478,
-      "epss_pct": 0.99168,
+      "epss_pct": 0.99169,
       "cwe": "CWE-116",
       "published": "2026-11-30T23:17:24.230",
       "kev": {
@@ -246,6 +246,65 @@
       "rank": 3
     },
     {
+      "cve_id": "CVE-2026-105519",
+      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.98558,
+      "epss_pct": 0.99922,
+      "cwe": "CWE-41",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-10",
+        "due_date": "2026-12-13",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 60,
+      "rising": 0,
+      "repos": {
+        "count": 49,
+        "stars": 194,
+        "top": [
+          {
+            "full_name": "axoncs/IIS2heal",
+            "html_url": "https://github.com/axoncs/IIS2heal",
+            "stars": 77
+          },
+          {
+            "full_name": "dinosn/CVE-2026-105519",
+            "html_url": "https://github.com/dinosn/CVE-2026-105519",
+            "stars": 33
+          },
+          {
+            "full_name": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+            "html_url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+            "stars": 29
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "cve_id": "CVE-2025-4123",
       "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
       "vendor": "Grafana",
@@ -265,7 +324,7 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 60,
+      "hype": 59,
       "rising": 0,
       "repos": {
         "count": 6,
@@ -302,125 +361,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 4
-    },
-    {
-      "cve_id": "CVE-2026-105519",
-      "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "epss": 0.99906,
-      "epss_pct": 0.99967,
-      "cwe": "CWE-41",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-10",
-        "due_date": "2026-12-13",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 60,
-      "rising": 0,
-      "repos": {
-        "count": 53,
-        "stars": 2719,
-        "top": [
-          {
-            "full_name": "IroncladSec/NemesIIS-Mitigation",
-            "html_url": "https://github.com/IroncladSec/NemesIIS-Mitigation",
-            "stars": 736
-          },
-          {
-            "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-            "stars": 625
-          },
-          {
-            "full_name": "owencherry/CVE-2026-142748-Defender",
-            "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
-            "stars": 619
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 5
-    },
-    {
-      "cve_id": "CVE-2026-145705",
-      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.80786,
-      "epss_pct": 0.99639,
-      "cwe": "CWE-125",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 58,
-      "rising": 0,
-      "repos": {
-        "count": 48,
-        "stars": 246,
-        "top": [
-          {
-            "full_name": "axoncs/IIS2heal",
-            "html_url": "https://github.com/axoncs/IIS2heal",
-            "stars": 77
-          },
-          {
-            "full_name": "YOLOP0wn/iis2bleed-exploit",
-            "html_url": "https://github.com/YOLOP0wn/iis2bleed-exploit",
-            "stars": 50
-          },
-          {
-            "full_name": "caveeroo/IIS2BLEED",
-            "html_url": "https://github.com/caveeroo/IIS2BLEED",
-            "stars": 43
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 6
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -431,7 +372,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.39579,
-      "epss_pct": 0.9869,
+      "epss_pct": 0.98692,
       "cwe": "CWE-863",
       "published": "2026-11-30T18:18:30.483",
       "kev": {
@@ -478,7 +419,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "cve_id": "CVE-2026-142383",
@@ -503,8 +444,8 @@
       "hype": 57,
       "rising": 0,
       "repos": {
-        "count": 9,
-        "stars": 29,
+        "count": 10,
+        "stars": 30,
         "top": [
           {
             "full_name": "pouyadarabi/CVE-2026-142383",
@@ -520,6 +461,65 @@
             "full_name": "ashrafzaryouh/CVE-2026-142383",
             "html_url": "https://github.com/ashrafzaryouh/CVE-2026-142383",
             "stars": 1
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "cve_id": "CVE-2026-145705",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.80786,
+      "epss_pct": 0.9964,
+      "cwe": "CWE-125",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 57,
+      "rising": 0,
+      "repos": {
+        "count": 48,
+        "stars": 247,
+        "top": [
+          {
+            "full_name": "axoncs/IIS2heal",
+            "html_url": "https://github.com/axoncs/IIS2heal",
+            "stars": 77
+          },
+          {
+            "full_name": "YOLOP0wn/iis2bleed-exploit",
+            "html_url": "https://github.com/YOLOP0wn/iis2bleed-exploit",
+            "stars": 50
+          },
+          {
+            "full_name": "caveeroo/IIS2BLEED",
+            "html_url": "https://github.com/caveeroo/IIS2BLEED",
+            "stars": 44
           }
         ]
       },
@@ -658,6 +658,65 @@
       "rank": 10
     },
     {
+      "cve_id": "CVE-2026-90436",
+      "title": "Apache Axis Unsafe Reflection Vulnerability",
+      "vendor": "Apache",
+      "product": "Axis",
+      "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.99476,
+      "epss_pct": 0.99943,
+      "cwe": "CWE-470",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-11-18",
+        "due_date": "2026-11-21",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 56,
+      "rising": 0,
+      "repos": {
+        "count": 7,
+        "stars": 7,
+        "top": [
+          {
+            "full_name": "dinosn/axis-cve-2026-90436-lab-poc",
+            "html_url": "https://github.com/dinosn/axis-cve-2026-90436-lab-poc",
+            "stars": 5
+          },
+          {
+            "full_name": "fixedbyreboot/CVE-2026-90436-POC",
+            "html_url": "https://github.com/fixedbyreboot/CVE-2026-90436-POC",
+            "stars": 2
+          },
+          {
+            "full_name": "foxcornlab/confluence-axis-scanner",
+            "html_url": "https://github.com/foxcornlab/confluence-axis-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 11
+    },
+    {
       "cve_id": "CVE-2026-138442",
       "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
       "vendor": "ServiceNow",
@@ -666,7 +725,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.03327,
-      "epss_pct": 0.89314,
+      "epss_pct": 0.89325,
       "cwe": "CWE-470",
       "published": "2026-12-17T20:18:10.357",
       "kev": {
@@ -707,7 +766,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "cve_id": "CVE-2026-123903",
@@ -766,7 +825,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "cve_id": "CVE-2026-156442",
@@ -777,7 +836,7 @@
       "cvss": 8.1,
       "severity": "HIGH",
       "epss": 0.02174,
-      "epss_pct": 0.83397,
+      "epss_pct": 0.83412,
       "cwe": "CWE-89",
       "published": "2026-12-21T15:38:27.427",
       "kev": {
@@ -819,7 +878,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "cve_id": "CVE-2026-125615",
@@ -845,12 +904,12 @@
       "rising": 0,
       "repos": {
         "count": 3,
-        "stars": 1,
+        "stars": 2,
         "top": [
           {
             "full_name": "Christbowel/movabletype2shell",
             "html_url": "https://github.com/Christbowel/movabletype2shell",
-            "stars": 1
+            "stars": 2
           },
           {
             "full_name": "foxcornlab/movabletype-scanner",
@@ -875,59 +934,6 @@
       "timeline": [
         {
           "date": "2026-12-23",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 14
-    },
-    {
-      "cve_id": "CVE-2026-151754",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.07256,
-      "epss_pct": 0.94662,
-      "cwe": "CWE-78",
-      "published": "2026-12-16T21:22:07.210",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 52,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "Orideum-Inc/VULDEC202026SCAN",
-            "html_url": "https://github.com/Orideum-Inc/VULDEC202026SCAN",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -1001,7 +1007,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.96992,
-      "epss_pct": 0.9989,
+      "epss_pct": 0.99889,
       "cwe": "CWE-420",
       "published": null,
       "kev": {
@@ -1052,59 +1058,42 @@
       "rank": 17
     },
     {
-      "cve_id": "CVE-2026-90436",
-      "title": "Apache Axis Unsafe Reflection Vulnerability",
-      "vendor": "Apache",
-      "product": "Axis",
-      "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-      "cvss": 9.8,
+      "cve_id": "CVE-2020-15175",
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.71864,
-      "epss_pct": 0.99451,
-      "cwe": "CWE-470",
+      "epss": 0.69859,
+      "epss_pct": 0.99401,
+      "cwe": "CWE-552",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-11-18",
-        "due_date": "2026-11-21",
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 52,
-      "rising": 0,
+      "hype": 51,
+      "rising": 34,
       "repos": {
-        "count": 7,
-        "stars": 7,
-        "top": [
-          {
-            "full_name": "dinosn/axis-cve-2026-90436-lab-poc",
-            "html_url": "https://github.com/dinosn/axis-cve-2026-90436-lab-poc",
-            "stars": 5
-          },
-          {
-            "full_name": "fixedbyreboot/CVE-2026-90436-POC",
-            "html_url": "https://github.com/fixedbyreboot/CVE-2026-90436-POC",
-            "stars": 2
-          },
-          {
-            "full_name": "foxcornlab/confluence-axis-scanner",
-            "html_url": "https://github.com/foxcornlab/confluence-axis-scanner",
-            "stars": 0
-          }
-        ]
+        "count": 0,
+        "stars": 0,
+        "top": []
       },
       "media": [],
       "reddit": null,
       "tags": [
         "kev",
         "actively-exploited",
-        "high-epss",
-        "poc-available"
+        "high-epss"
       ],
       "timeline": [
         {
-          "date": "2026-11-18",
+          "date": "2026-12-29",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -1119,7 +1108,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.01739,
-      "epss_pct": 0.79088,
+      "epss_pct": 0.79109,
       "cwe": "CWE-1188",
       "published": "2026-12-18T16:18:15.587",
       "kev": {
@@ -1157,6 +1146,59 @@
       "rank": 19
     },
     {
+      "cve_id": "CVE-2026-151754",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "description": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.07256,
+      "epss_pct": 0.94667,
+      "cwe": "CWE-78",
+      "published": "2026-12-16T21:22:07.210",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 51,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "Orideum-Inc/VULDEC202026SCAN",
+            "html_url": "https://github.com/Orideum-Inc/VULDEC202026SCAN",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 20
+    },
+    {
       "cve_id": "CVE-2026-133146",
       "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
       "vendor": "Ping Identity",
@@ -1165,7 +1207,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.02874,
-      "epss_pct": 0.87633,
+      "epss_pct": 0.87644,
       "cwe": "CWE-184",
       "published": "2026-12-17T16:18:20.400",
       "kev": {
@@ -1207,7 +1249,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
+      "rank": 21
     },
     {
       "cve_id": "CVE-2026-129448",
@@ -1266,7 +1308,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 21
+      "rank": 22
     },
     {
       "cve_id": "CVE-2026-139968",
@@ -1276,8 +1318,8 @@
       "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.02231,
-      "epss_pct": 0.83826,
+      "epss": 0.08812,
+      "epss_pct": 0.95464,
       "cwe": "CWE-94",
       "published": null,
       "kev": {
@@ -1288,11 +1330,11 @@
       },
       "zero_day": false,
       "no_patch": true,
-      "hype": 49,
-      "rising": 28,
+      "hype": 50,
+      "rising": 26,
       "repos": {
         "count": 3,
-        "stars": 22,
+        "stars": 23,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
@@ -1302,7 +1344,7 @@
           {
             "full_name": "Christbowel/movabletype2shell",
             "html_url": "https://github.com/Christbowel/movabletype2shell",
-            "stars": 1
+            "stars": 2
           },
           {
             "full_name": "foxcornlab/movabletype-scanner",
@@ -1324,7 +1366,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 22
+      "rank": 23
     },
     {
       "cve_id": "CVE-2026-145459",
@@ -1335,7 +1377,7 @@
       "cvss": 7,
       "severity": "HIGH",
       "epss": 0.01835,
-      "epss_pct": 0.80218,
+      "epss_pct": 0.80235,
       "cwe": "CWE-89",
       "published": null,
       "kev": {
@@ -1350,12 +1392,12 @@
       "rising": 0,
       "repos": {
         "count": 4,
-        "stars": 66,
+        "stars": 68,
         "top": [
           {
             "full_name": "iCrazeiOS/MobileBackupFix",
             "html_url": "https://github.com/iCrazeiOS/MobileBackupFix",
-            "stars": 40
+            "stars": 42
           },
           {
             "full_name": "acheong08/CVE-2026-145459",
@@ -1382,7 +1424,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 24
     },
     {
       "cve_id": "CVE-2022-0342",
@@ -1424,7 +1466,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 25
     },
     {
       "cve_id": "CVE-2026-0342",
@@ -1435,7 +1477,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.05104,
-      "epss_pct": 0.92825,
+      "epss_pct": 0.92833,
       "cwe": "CWE-347",
       "published": "2026-12-09T23:17:06.500",
       "kev": {
@@ -1482,7 +1524,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 26
     },
     {
       "cve_id": "CVE-2026-133968",
@@ -1493,7 +1535,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.7798,
-      "epss_pct": 0.99588,
+      "epss_pct": 0.99589,
       "cwe": "CWE-24",
       "published": null,
       "kev": {
@@ -1541,7 +1583,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 26
+      "rank": 27
     },
     {
       "cve_id": "CVE-2026-90817",
@@ -1552,7 +1594,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52501,
-      "epss_pct": 0.99019,
+      "epss_pct": 0.9902,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -1600,7 +1642,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 27
+      "rank": 28
     },
     {
       "cve_id": "CVE-2026-156441",
@@ -1611,7 +1653,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.03033,
-      "epss_pct": 0.88275,
+      "epss_pct": 0.88287,
       "cwe": "CWE-306",
       "published": null,
       "kev": {
@@ -1661,48 +1703,6 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 28
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
-      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.80107,
-      "epss_pct": 0.99627,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 46,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 29
     },
     {
@@ -1714,7 +1714,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.69528,
-      "epss_pct": 0.99391,
+      "epss_pct": 0.99392,
       "cwe": "CWE-639",
       "published": null,
       "kev": {
@@ -1773,7 +1773,7 @@
       "cvss": 7.8,
       "severity": "HIGH",
       "epss": 0.00668,
-      "epss_pct": 0.53469,
+      "epss_pct": 0.53476,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -1831,7 +1831,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.64275,
-      "epss_pct": 0.99269,
+      "epss_pct": 0.9927,
       "cwe": "CWE-338",
       "published": null,
       "kev": {
@@ -1885,7 +1885,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.65115,
-      "epss_pct": 0.99289,
+      "epss_pct": 0.9929,
       "cwe": "CWE-754",
       "published": null,
       "kev": {
@@ -1939,7 +1939,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52269,
-      "epss_pct": 0.99014,
+      "epss_pct": 0.99015,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -1985,6 +1985,48 @@
       "rank": 34
     },
     {
+      "cve_id": "CVE-2024-37152",
+      "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+      "vendor": "Argo Project",
+      "product": "Argo CD",
+      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.80107,
+      "epss_pct": 0.99627,
+      "cwe": "CWE-287",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-16",
+        "due_date": "2026-12-19",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 45,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 35
+    },
+    {
       "cve_id": "CVE-2026-145693",
       "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
       "vendor": "Microsoft",
@@ -1993,7 +2035,7 @@
       "cvss": 9.3,
       "severity": "CRITICAL",
       "epss": 0.37377,
-      "epss_pct": 0.98608,
+      "epss_pct": 0.9861,
       "cwe": "CWE-79",
       "published": null,
       "kev": {
@@ -2040,7 +2082,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 35
+      "rank": 36
     },
     {
       "cve_id": "CVE-2026-131914",
@@ -2051,7 +2093,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.25743,
-      "epss_pct": 0.98076,
+      "epss_pct": 0.98078,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -2098,59 +2140,6 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 36
-    },
-    {
-      "cve_id": "CVE-2026-154269",
-      "title": "Drupal Core Missing Authorization Vulnerability",
-      "vendor": "Drupal",
-      "product": "Core",
-      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "cvss": 5.3,
-      "severity": "MEDIUM",
-      "epss": 0.23955,
-      "epss_pct": 0.97954,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 44,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 10,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-154269",
-            "html_url": "https://github.com/dinosn/CVE-2026-154269",
-            "stars": 10
-          },
-          {
-            "full_name": "tkocon95/CVE-2026-154269",
-            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 37
     },
     {
@@ -2162,7 +2151,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.05016,
-      "epss_pct": 0.92709,
+      "epss_pct": 0.92718,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2210,7 +2199,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.18933,
-      "epss_pct": 0.97456,
+      "epss_pct": 0.97458,
       "cwe": "CWE-798",
       "published": null,
       "kev": {
@@ -2260,6 +2249,107 @@
       "rank": 39
     },
     {
+      "cve_id": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02955,
+      "epss_pct": 0.87987,
+      "cwe": "CWE-73",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 34,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "googlesky/CVE-2026-161211",
+            "html_url": "https://github.com/googlesky/CVE-2026-161211",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 40
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "vendor": "Drupal",
+      "product": "Core",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.23955,
+      "epss_pct": 0.97956,
+      "cwe": "CWE-863",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 10,
+        "top": [
+          {
+            "full_name": "dinosn/CVE-2026-154269",
+            "html_url": "https://github.com/dinosn/CVE-2026-154269",
+            "stars": 10
+          },
+          {
+            "full_name": "tkocon95/CVE-2026-154269",
+            "html_url": "https://github.com/tkocon95/CVE-2026-154269",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 41
+    },
+    {
       "cve_id": "CVE-2026-131524",
       "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
       "vendor": "Cisco",
@@ -2268,7 +2358,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.15465,
-      "epss_pct": 0.96991,
+      "epss_pct": 0.96993,
       "cwe": "CWE-122",
       "published": null,
       "kev": {
@@ -2315,7 +2405,89 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 40
+      "rank": 42
+    },
+    {
+      "cve_id": "CVE-2026-52728",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.00685,
+      "epss_pct": 0.54233,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 34,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 43
+    },
+    {
+      "cve_id": "CVE-2026-149358",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": null,
+      "epss_pct": null,
+      "cwe": null,
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 34,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 44
     },
     {
       "cve_id": "CVE-2026-152654",
@@ -2325,8 +2497,8 @@
       "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.01991,
-      "epss_pct": 0.81857,
+      "epss": 0.02665,
+      "epss_pct": 0.86638,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -2338,7 +2510,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -2363,7 +2535,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 41
+      "rank": 45
     },
     {
       "cve_id": "CVE-2026-142119",
@@ -2374,7 +2546,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.34091,
-      "epss_pct": 0.98484,
+      "epss_pct": 0.98485,
       "cwe": "CWE-345",
       "published": null,
       "kev": {
@@ -2416,7 +2588,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 42
+      "rank": 46
     },
     {
       "cve_id": "CVE-2026-145717",
@@ -2427,7 +2599,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.21494,
-      "epss_pct": 0.97744,
+      "epss_pct": 0.97746,
       "cwe": "CWE-95",
       "published": null,
       "kev": {
@@ -2474,7 +2646,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 43
+      "rank": 47
     },
     {
       "cve_id": "CVE-2024-10441",
@@ -2485,7 +2657,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.0327,
-      "epss_pct": 0.89128,
+      "epss_pct": 0.89139,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2516,7 +2688,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 44
+      "rank": 48
     },
     {
       "cve_id": "CVE-2026-155261",
@@ -2526,9 +2698,9 @@
       "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "cvss": 7.2,
       "severity": "HIGH",
-      "epss": 0.00584,
-      "epss_pct": 0.49252,
-      "cwe": "CWE-306",
+      "epss": 0.01396,
+      "epss_pct": 0.74061,
+      "cwe": "CWE-441",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -2539,7 +2711,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2557,7 +2729,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 45
+      "rank": 49
     },
     {
       "cve_id": "CVE-2026-144980",
@@ -2568,7 +2740,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.01298,
-      "epss_pct": 0.72103,
+      "epss_pct": 0.72126,
       "cwe": "CWE-203",
       "published": null,
       "kev": {
@@ -2605,7 +2777,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 46
+      "rank": 50
     },
     {
       "cve_id": "CVE-2026-146888",
@@ -2616,7 +2788,7 @@
       "cvss": 9,
       "severity": "CRITICAL",
       "epss": 0.03843,
-      "epss_pct": 0.90731,
+      "epss_pct": 0.9074,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -2653,7 +2825,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 51
     },
     {
       "cve_id": "CVE-2023-45648",
@@ -2664,7 +2836,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.36562,
-      "epss_pct": 0.98579,
+      "epss_pct": 0.9858,
       "cwe": "CWE-20",
       "published": null,
       "kev": {
@@ -2694,7 +2866,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 48
+      "rank": 52
     },
     {
       "cve_id": "CVE-2026-133323",
@@ -2705,7 +2877,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.14033,
-      "epss_pct": 0.96758,
+      "epss_pct": 0.96762,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -2747,7 +2919,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 49
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-115731",
@@ -2758,7 +2930,7 @@
       "cvss": 9.9,
       "severity": "CRITICAL",
       "epss": 0.12274,
-      "epss_pct": 0.96409,
+      "epss_pct": 0.96412,
       "cwe": "CWE-94",
       "published": null,
       "kev": {
@@ -2800,7 +2972,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 50
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-152079",
@@ -2811,7 +2983,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.03171,
-      "epss_pct": 0.88779,
+      "epss_pct": 0.88791,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -2848,108 +3020,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 51
-    },
-    {
-      "cve_id": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.02451,
-      "epss_pct": 0.85341,
-      "cwe": "CWE-434",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "foxcornlab/mitel-micollab-scanner",
-            "html_url": "https://github.com/foxcornlab/mitel-micollab-scanner",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 52
-    },
-    {
-      "cve_id": "CVE-2026-120017",
-      "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.01286,
-      "epss_pct": 0.71852,
-      "cwe": "CWE-347",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "foxcornlab/sap-patchday-scanner",
-            "html_url": "https://github.com/foxcornlab/sap-patchday-scanner",
-            "stars": 2
-          },
-          {
-            "full_name": "helixml/sap-saml-ebpf-shield",
-            "html_url": "https://github.com/helixml/sap-saml-ebpf-shield",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 53
+      "rank": 55
     },
     {
       "cve_id": "CVE-2025-54249",
@@ -2960,7 +3031,7 @@
       "cvss": 6.5,
       "severity": "MEDIUM",
       "epss": 0.28867,
-      "epss_pct": 0.9825,
+      "epss_pct": 0.98252,
       "cwe": "CWE-918",
       "published": null,
       "kev": {
@@ -2990,7 +3061,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 54
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-147577",
@@ -3001,7 +3072,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.12421,
-      "epss_pct": 0.96439,
+      "epss_pct": 0.96443,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -3048,7 +3119,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 55
+      "rank": 57
     },
     {
       "cve_id": "CVE-2023-25915",
@@ -3059,7 +3130,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.2908,
-      "epss_pct": 0.98261,
+      "epss_pct": 0.98263,
       "cwe": "CWE-20",
       "published": null,
       "kev": {
@@ -3089,7 +3160,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
+      "rank": 58
     },
     {
       "cve_id": "CVE-2026-152070",
@@ -3100,7 +3171,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.00916,
-      "epss_pct": 0.62059,
+      "epss_pct": 0.62082,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
@@ -3137,24 +3208,24 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 57
+      "rank": 59
     },
     {
-      "cve_id": "CVE-2026-58073",
-      "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "cvss": 9.8,
+      "cve_id": "CVE-2026-146868",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "cvss": 9.9,
       "severity": "CRITICAL",
-      "epss": 0.0163,
-      "epss_pct": 0.77681,
-      "cwe": "CWE-288",
+      "epss": 0.02451,
+      "epss_pct": 0.85355,
+      "cwe": "CWE-434",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
         "ransomware": false
       },
       "zero_day": false,
@@ -3163,12 +3234,12 @@
       "rising": 0,
       "repos": {
         "count": 1,
-        "stars": 2,
+        "stars": 1,
         "top": [
           {
-            "full_name": "BishopFox/CVE-2026-58073-check",
-            "html_url": "https://github.com/BishopFox/CVE-2026-58073-check",
-            "stars": 2
+            "full_name": "foxcornlab/mitel-micollab-scanner",
+            "html_url": "https://github.com/foxcornlab/mitel-micollab-scanner",
+            "stars": 1
           }
         ]
       },
@@ -3181,101 +3252,7 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 58
-    },
-    {
-      "cve_id": "CVE-2025-4388",
-      "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "cvss": 6.1,
-      "severity": "MEDIUM",
-      "epss": 0.17143,
-      "epss_pct": 0.97258,
-      "cwe": "CWE-79",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-19",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 59
-    },
-    {
-      "cve_id": "CVE-2026-131530",
-      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-      "vendor": "Cisco",
-      "product": "Secure Email Gateway",
-      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "epss": 0.11921,
-      "epss_pct": 0.96339,
-      "cwe": "CWE-95",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-09",
-        "due_date": "2026-12-12",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "slabbdev/cisco-esa-cve-2026-131530",
-            "html_url": "https://github.com/slabbdev/cisco-esa-cve-2026-131530",
-            "stars": 0
-          },
-          {
-            "full_name": "maxprog-svg/CVE-2026-131530",
-            "html_url": "https://github.com/maxprog-svg/CVE-2026-131530",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-09",
+          "date": "2026-12-18",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
