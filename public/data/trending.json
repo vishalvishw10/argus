@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:58:49.567Z",
+  "generated_at": "2026-12-30T16:13:32.260Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
-    "media_mentions": 2,
+    "media_mentions": 4,
     "reddit_upvotes": 0,
     "kev_count": 60,
-    "kev_total": 1874,
+    "kev_total": 1882,
     "sources_live": 9,
     "window_days": 30
   },
@@ -14,17 +14,17 @@
     {
       "name": "CISA KEV",
       "status": "ok",
-      "detail": "1874 entries"
+      "detail": "1882 entries"
     },
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "896 recent"
+      "detail": "1022 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "854 scored"
+      "detail": "1049 scored"
     },
     {
       "name": "BleepingComputer",
@@ -34,7 +34,7 @@
     {
       "name": "The Hacker News",
       "status": "ok",
-      "detail": "8 mentions"
+      "detail": "9 mentions"
     },
     {
       "name": "Dark Reading",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7197 mapped"
+      "detail": "7206 mapped"
     },
     {
       "name": "Reddit",
@@ -87,7 +87,7 @@
       "rising": 0,
       "repos": {
         "count": 288,
-        "stars": 1975,
+        "stars": 1981,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -97,7 +97,7 @@
           {
             "full_name": "dinosn/CVE-2026-142748",
             "html_url": "https://github.com/dinosn/CVE-2026-142748",
-            "stars": 262
+            "stars": 264
           },
           {
             "full_name": "ynsmroztas/IISniper",
@@ -132,7 +132,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.59478,
-      "epss_pct": 0.99169,
+      "epss_pct": 0.99171,
       "cwe": "CWE-116",
       "published": "2026-11-30T23:17:24.230",
       "kev": {
@@ -147,12 +147,12 @@
       "rising": 0,
       "repos": {
         "count": 9,
-        "stars": 39,
+        "stars": 40,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 21
+            "stars": 22
           },
           {
             "full_name": "radvansec/CVE-2026-140097",
@@ -194,8 +194,8 @@
       "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.69859,
-      "epss_pct": 0.99401,
+      "epss": 0.69753,
+      "epss_pct": 0.994,
       "cwe": "CWE-552",
       "published": null,
       "kev": {
@@ -207,7 +207,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 62,
-      "rising": 68,
+      "rising": 61,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -239,6 +239,77 @@
         }
       ],
       "rank": 3
+    },
+    {
+      "cve_id": "CVE-2026-19490",
+      "title": "Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Citrix",
+      "product": "NetScaler",
+      "description": "Citrix NetScaler ADC and NetScaler Gateway contain an authentication-bypass vulnerability involving an alternate path or channel. When the NetScaler appliance is configured as an AAA virtual server or as a Gateway (SSL VPN, ICA Proxy, CVPN, or RDP Proxy), an unauthenticated remote threat actor may be able to bypass authentication.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.74238,
+      "epss_pct": 0.99508,
+      "cwe": "CWE-288",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-09-09",
+        "due_date": "2026-09-12",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 62,
+      "rising": 39,
+      "repos": {
+        "count": 3,
+        "stars": 20,
+        "top": [
+          {
+            "full_name": "TarPeg007/CVE-2026-19490",
+            "html_url": "https://github.com/TarPeg007/CVE-2026-19490",
+            "stars": 19
+          },
+          {
+            "full_name": "BishopFox/CVE-2026-19490-check",
+            "html_url": "https://github.com/BishopFox/CVE-2026-19490-check",
+            "stars": 1
+          },
+          {
+            "full_name": "CompleteTech-Security/netscaler-cve-2026-19490-check",
+            "html_url": "https://github.com/CompleteTech-Security/netscaler-cve-2026-19490-check",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "date": "2026-12-30T15:18:58.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "high-epss",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-09",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Covered by The Hacker News"
+        }
+      ],
+      "rank": 4
     },
     {
       "cve_id": "CVE-2025-29927",
@@ -297,7 +368,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "cve_id": "CVE-2026-105519",
@@ -356,7 +427,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "cve_id": "CVE-2025-4123",
@@ -415,7 +486,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "cve_id": "CVE-2026-129243",
@@ -426,7 +497,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.39579,
-      "epss_pct": 0.98692,
+      "epss_pct": 0.98695,
       "cwe": "CWE-863",
       "published": "2026-11-30T18:18:30.483",
       "kev": {
@@ -441,12 +512,12 @@
       "rising": 0,
       "repos": {
         "count": 2,
-        "stars": 42,
+        "stars": 43,
         "top": [
           {
             "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
             "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-            "stars": 42
+            "stars": 43
           },
           {
             "full_name": "foxcornlab/geoserver-scanner",
@@ -473,7 +544,7 @@
           "label": "Published to NVD"
         }
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "cve_id": "CVE-2026-142383",
@@ -484,7 +555,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.78185,
-      "epss_pct": 0.99593,
+      "epss_pct": 0.99594,
       "cwe": "CWE-22",
       "published": null,
       "kev": {
@@ -499,12 +570,12 @@
       "rising": 0,
       "repos": {
         "count": 10,
-        "stars": 31,
+        "stars": 32,
         "top": [
           {
             "full_name": "pouyadarabi/CVE-2026-142383",
             "html_url": "https://github.com/pouyadarabi/CVE-2026-142383",
-            "stars": 25
+            "stars": 26
           },
           {
             "full_name": "I3IT/CVE-2026-142383_FG-IR-26-280",
@@ -532,7 +603,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "cve_id": "CVE-2026-145705",
@@ -591,7 +662,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 9
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-132165",
@@ -601,8 +672,8 @@
       "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.93866,
-      "epss_pct": 0.99846,
+      "epss": 0.94233,
+      "epss_pct": 0.99851,
       "cwe": "CWE-306",
       "published": null,
       "kev": {
@@ -650,7 +721,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "cve_id": "CVE-2026-123890",
@@ -661,7 +732,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.74637,
-      "epss_pct": 0.99517,
+      "epss_pct": 0.99518,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -709,7 +780,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "cve_id": "CVE-2026-90436",
@@ -719,8 +790,8 @@
       "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.99476,
-      "epss_pct": 0.99943,
+      "epss": 0.99685,
+      "epss_pct": 0.9995,
       "cwe": "CWE-470",
       "published": null,
       "kev": {
@@ -768,7 +839,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "cve_id": "CVE-2026-52728",
@@ -778,8 +849,8 @@
       "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
       "cvss": 7.2,
       "severity": "HIGH",
-      "epss": 0.00685,
-      "epss_pct": 0.54233,
+      "epss": 0.02113,
+      "epss_pct": 0.82953,
       "cwe": "CWE-78",
       "published": "2026-12-23T19:18:30.897",
       "kev": {
@@ -791,7 +862,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 55,
-      "rising": 29,
+      "rising": 27,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -813,7 +884,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "cve_id": "CVE-2026-138442",
@@ -824,7 +895,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.03327,
-      "epss_pct": 0.89325,
+      "epss_pct": 0.89343,
       "cwe": "CWE-470",
       "published": "2026-12-17T20:18:10.357",
       "kev": {
@@ -865,7 +936,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "cve_id": "CVE-2026-123903",
@@ -876,7 +947,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.83139,
-      "epss_pct": 0.99685,
+      "epss_pct": 0.99686,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -921,59 +992,6 @@
       "timeline": [
         {
           "date": "2026-12-15",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 15
-    },
-    {
-      "cve_id": "CVE-2026-156442",
-      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "epss": 0.02174,
-      "epss_pct": 0.83412,
-      "cwe": "CWE-89",
-      "published": "2026-12-21T15:38:27.427",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-23",
-        "due_date": "2026-12-26",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/catdv-scanner",
-            "html_url": "https://github.com/foxcornlab/catdv-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-21",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-23",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
@@ -1039,6 +1057,59 @@
       "rank": 17
     },
     {
+      "cve_id": "CVE-2026-156442",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.02174,
+      "epss_pct": 0.8344,
+      "cwe": "CWE-89",
+      "published": "2026-12-21T15:38:27.427",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-23",
+        "due_date": "2026-12-26",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 52,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/catdv-scanner",
+            "html_url": "https://github.com/foxcornlab/catdv-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-23",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 18
+    },
+    {
       "cve_id": "CVE-2026-120705",
       "title": "OSGeo GeoServer XML Injection Vulnerability",
       "vendor": "OSGeo",
@@ -1047,7 +1118,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.71814,
-      "epss_pct": 0.9945,
+      "epss_pct": 0.99451,
       "cwe": "CWE-91",
       "published": null,
       "kev": {
@@ -1062,12 +1133,12 @@
       "rising": 0,
       "repos": {
         "count": 3,
-        "stars": 43,
+        "stars": 44,
         "top": [
           {
             "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
             "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-            "stars": 42
+            "stars": 43
           },
           {
             "full_name": "googlesky/CVE-2026-120705",
@@ -1095,7 +1166,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-40217",
@@ -1106,7 +1177,7 @@
       "cvss": 8.8,
       "severity": "HIGH",
       "epss": 0.96992,
-      "epss_pct": 0.99889,
+      "epss_pct": 0.9989,
       "cwe": "CWE-420",
       "published": null,
       "kev": {
@@ -1154,52 +1225,6 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 19
-    },
-    {
-      "cve_id": "CVE-2026-155111",
-      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.01739,
-      "epss_pct": 0.79109,
-      "cwe": "CWE-1188",
-      "published": "2026-12-18T16:18:15.587",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 51,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
       "rank": 20
     },
     {
@@ -1211,7 +1236,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.07256,
-      "epss_pct": 0.94667,
+      "epss_pct": 0.94683,
       "cwe": "CWE-78",
       "published": "2026-12-16T21:22:07.210",
       "kev": {
@@ -1256,59 +1281,6 @@
       "rank": 21
     },
     {
-      "cve_id": "CVE-2026-133146",
-      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02874,
-      "epss_pct": 0.87644,
-      "cwe": "CWE-184",
-      "published": "2026-12-17T16:18:20.400",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-17",
-        "due_date": "2026-12-20",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 51,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/pingam-scanner",
-            "html_url": "https://github.com/foxcornlab/pingam-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 22
-    },
-    {
       "cve_id": "CVE-2026-129448",
       "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
       "vendor": "Apache",
@@ -1317,7 +1289,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.62182,
-      "epss_pct": 0.99224,
+      "epss_pct": 0.99226,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -1365,7 +1337,159 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 22
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01739,
+      "epss_pct": 0.79144,
+      "cwe": "CWE-1188",
+      "published": "2026-12-18T16:18:15.587",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-18",
+        "due_date": "2026-12-21",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 50,
+      "rising": 0,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-18",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 23
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02874,
+      "epss_pct": 0.87665,
+      "cwe": "CWE-184",
+      "published": "2026-12-17T16:18:20.400",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-17",
+        "due_date": "2026-12-20",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 50,
+      "rising": 0,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/pingam-scanner",
+            "html_url": "https://github.com/foxcornlab/pingam-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-17",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.00808,
+      "epss_pct": 0.58717,
+      "cwe": "CWE-290",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 49,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "date": "2026-12-24T09:24:16.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "label": "Covered by The Hacker News"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 25
     },
     {
       "cve_id": "CVE-2026-139968",
@@ -1375,8 +1499,8 @@
       "description": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.08812,
-      "epss_pct": 0.95464,
+      "epss": 0.09362,
+      "epss_pct": 0.95677,
       "cwe": "CWE-94",
       "published": null,
       "kev": {
@@ -1388,15 +1512,15 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 49,
-      "rising": 21,
+      "rising": 19,
       "repos": {
         "count": 3,
-        "stars": 23,
+        "stars": 24,
         "top": [
           {
             "full_name": "al4n4n/achilles-heel",
             "html_url": "https://github.com/al4n4n/achilles-heel",
-            "stars": 21
+            "stars": 22
           },
           {
             "full_name": "Christbowel/movabletype2shell",
@@ -1423,7 +1547,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "cve_id": "CVE-2022-0342",
@@ -1465,7 +1589,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "cve_id": "CVE-2026-0342",
@@ -1476,7 +1600,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.05104,
-      "epss_pct": 0.92833,
+      "epss_pct": 0.92848,
       "cwe": "CWE-347",
       "published": "2026-12-09T23:17:06.500",
       "kev": {
@@ -1523,7 +1647,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "cve_id": "CVE-2026-133968",
@@ -1534,7 +1658,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.7798,
-      "epss_pct": 0.99589,
+      "epss_pct": 0.9959,
       "cwe": "CWE-24",
       "published": null,
       "kev": {
@@ -1582,7 +1706,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "cve_id": "CVE-2026-90817",
@@ -1593,7 +1717,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52501,
-      "epss_pct": 0.9902,
+      "epss_pct": 0.99022,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -1641,7 +1765,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 28
+      "rank": 30
     },
     {
       "cve_id": "CVE-2026-145459",
@@ -1652,7 +1776,7 @@
       "cvss": 7,
       "severity": "HIGH",
       "epss": 0.01835,
-      "epss_pct": 0.80235,
+      "epss_pct": 0.80265,
       "cwe": "CWE-89",
       "published": null,
       "kev": {
@@ -1699,7 +1823,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 29
+      "rank": 31
     },
     {
       "cve_id": "CVE-2026-156441",
@@ -1710,7 +1834,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.03033,
-      "epss_pct": 0.88287,
+      "epss_pct": 0.88307,
       "cwe": "CWE-306",
       "published": null,
       "kev": {
@@ -1760,7 +1884,7 @@
           "label": "Covered by The Hacker News"
         }
       ],
-      "rank": 30
+      "rank": 32
     },
     {
       "cve_id": "CVE-2026-136858",
@@ -1771,7 +1895,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.69528,
-      "epss_pct": 0.99392,
+      "epss_pct": 0.99393,
       "cwe": "CWE-639",
       "published": null,
       "kev": {
@@ -1819,7 +1943,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 31
+      "rank": 33
     },
     {
       "cve_id": "CVE-2026-52910",
@@ -1830,7 +1954,7 @@
       "cvss": 7.8,
       "severity": "HIGH",
       "epss": 0.00668,
-      "epss_pct": 0.53476,
+      "epss_pct": 0.535,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -1877,7 +2001,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 32
+      "rank": 34
     },
     {
       "cve_id": "CVE-2026-61500",
@@ -1888,7 +2012,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.64275,
-      "epss_pct": 0.9927,
+      "epss_pct": 0.99272,
       "cwe": "CWE-338",
       "published": null,
       "kev": {
@@ -1931,7 +2055,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 33
+      "rank": 35
     },
     {
       "cve_id": "CVE-2026-136716",
@@ -1942,7 +2066,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.65115,
-      "epss_pct": 0.9929,
+      "epss_pct": 0.99291,
       "cwe": "CWE-754",
       "published": null,
       "kev": {
@@ -1985,7 +2109,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 34
+      "rank": 36
     },
     {
       "cve_id": "CVE-2026-133469",
@@ -1996,7 +2120,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52269,
-      "epss_pct": 0.99015,
+      "epss_pct": 0.99017,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2039,7 +2163,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 35
+      "rank": 37
     },
     {
       "cve_id": "CVE-2024-37152",
@@ -2050,7 +2174,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.80107,
-      "epss_pct": 0.99627,
+      "epss_pct": 0.99628,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2081,7 +2205,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 36
+      "rank": 38
     },
     {
       "cve_id": "CVE-2026-145693",
@@ -2092,7 +2216,7 @@
       "cvss": 9.3,
       "severity": "CRITICAL",
       "epss": 0.37377,
-      "epss_pct": 0.9861,
+      "epss_pct": 0.98613,
       "cwe": "CWE-79",
       "published": null,
       "kev": {
@@ -2139,7 +2263,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 37
+      "rank": 39
     },
     {
       "cve_id": "CVE-2026-131914",
@@ -2150,7 +2274,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.25743,
-      "epss_pct": 0.98078,
+      "epss_pct": 0.98082,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -2197,7 +2321,65 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 38
+      "rank": 40
+    },
+    {
+      "cve_id": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.0076,
+      "epss_pct": 0.5711,
+      "cwe": "CWE-1390",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 44,
+      "rising": 35,
+      "repos": {
+        "count": 3,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "hashgraph-online/cve-2026-94182-papercut-release-station-token",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token",
+            "stars": 0
+          },
+          {
+            "full_name": "safebyte-sbc/papercut-cve-2026-94182",
+            "html_url": "https://github.com/safebyte-sbc/papercut-cve-2026-94182",
+            "stars": 0
+          },
+          {
+            "full_name": "foxcornlab/papercut-scanner",
+            "html_url": "https://github.com/foxcornlab/papercut-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 41
     },
     {
       "cve_id": "CVE-2024-38474",
@@ -2208,7 +2390,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.05016,
-      "epss_pct": 0.92718,
+      "epss_pct": 0.92733,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2245,7 +2427,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 39
+      "rank": 42
     },
     {
       "cve_id": "CVE-2026-76466",
@@ -2256,7 +2438,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.18933,
-      "epss_pct": 0.97458,
+      "epss_pct": 0.97464,
       "cwe": "CWE-798",
       "published": null,
       "kev": {
@@ -2303,7 +2485,55 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 40
+      "rank": 43
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.06258,
+      "epss_pct": 0.9396,
+      "cwe": "CWE-73",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 27,
+      "repos": {
+        "count": 1,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "googlesky/CVE-2026-161211",
+            "html_url": "https://github.com/googlesky/CVE-2026-161211",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 44
     },
     {
       "cve_id": "CVE-2026-154269",
@@ -2314,7 +2544,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.23955,
-      "epss_pct": 0.97956,
+      "epss_pct": 0.9796,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
@@ -2356,7 +2586,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 41
+      "rank": 45
     },
     {
       "cve_id": "CVE-2026-131524",
@@ -2364,11 +2594,11 @@
       "vendor": "Cisco",
       "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "cvss": null,
-      "severity": "UNKNOWN",
+      "cvss": 10,
+      "severity": "CRITICAL",
       "epss": 0.15465,
-      "epss_pct": 0.96993,
-      "cwe": null,
+      "epss_pct": 0.97002,
+      "cwe": "CWE-122",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -2414,37 +2644,242 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 42
+      "rank": 46
     },
     {
-      "cve_id": "CVE-2026-161211",
-      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-      "vendor": "Validator",
-      "product": "Nu.Validator",
-      "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.02955,
-      "epss_pct": 0.87987,
-      "cwe": "CWE-73",
+      "cve_id": "CVE-2026-107105",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.00798,
+      "epss_pct": 0.58412,
+      "cwe": "CWE-288",
       "published": null,
       "kev": {
         "in_kev": true,
-        "date_added": "2026-12-29",
-        "due_date": "2027-01-01",
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
         "ransomware": false
       },
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 29,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 47
+    },
+    {
+      "cve_id": "CVE-2026-149566",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "epss": 0.01263,
+      "epss_pct": 0.71444,
+      "cwe": "CWE-78",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 48
+    },
+    {
+      "cve_id": "CVE-2026-13403",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.00679,
+      "epss_pct": 0.54019,
+      "cwe": "CWE-918",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 49
+    },
+    {
+      "cve_id": "CVE-2026-160616",
+      "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.0054,
+      "epss_pct": 0.46749,
+      "cwe": "CWE-1220",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-13",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 50
+    },
+    {
+      "cve_id": "CVE-2026-160618",
+      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.00613,
+      "epss_pct": 0.5077,
+      "cwe": "CWE-73",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-13",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 51
+    },
+    {
+      "cve_id": "CVE-2026-160619",
+      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.01479,
+      "epss_pct": 0.75516,
+      "cwe": "CWE-502",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 42,
+      "rising": 35,
       "repos": {
         "count": 1,
         "stars": 0,
         "top": [
           {
-            "full_name": "googlesky/CVE-2026-161211",
-            "html_url": "https://github.com/googlesky/CVE-2026-161211",
+            "full_name": "foxcornlab/papercut-scanner",
+            "html_url": "https://github.com/foxcornlab/papercut-scanner",
             "stars": 0
           }
         ]
@@ -2458,11 +2893,11 @@
       ],
       "timeline": [
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 43
+      "rank": 52
     },
     {
       "cve_id": "CVE-2026-152654",
@@ -2472,8 +2907,8 @@
       "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.02665,
-      "epss_pct": 0.86638,
+      "epss": 0.02702,
+      "epss_pct": 0.86853,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -2485,14 +2920,19 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 21,
+      "rising": 19,
       "repos": {
-        "count": 1,
+        "count": 2,
         "stars": 0,
         "top": [
           {
             "full_name": "0x45dd/CVE-2026-152654",
             "html_url": "https://github.com/0x45dd/CVE-2026-152654",
+            "stars": 0
+          },
+          {
+            "full_name": "Keller-EC/NullConsole",
+            "html_url": "https://github.com/Keller-EC/NullConsole",
             "stars": 0
           }
         ]
@@ -2510,7 +2950,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 44
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-142119",
@@ -2521,7 +2961,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.34091,
-      "epss_pct": 0.98485,
+      "epss_pct": 0.98489,
       "cwe": "CWE-345",
       "published": null,
       "kev": {
@@ -2563,7 +3003,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 45
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-145717",
@@ -2574,7 +3014,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.21494,
-      "epss_pct": 0.97746,
+      "epss_pct": 0.97751,
       "cwe": "CWE-95",
       "published": null,
       "kev": {
@@ -2621,7 +3061,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 46
+      "rank": 55
     },
     {
       "cve_id": "CVE-2024-10441",
@@ -2632,7 +3072,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.0327,
-      "epss_pct": 0.89139,
+      "epss_pct": 0.89159,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2663,7 +3103,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 47
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-149358",
@@ -2686,7 +3126,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 29,
+      "rising": 27,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2704,7 +3144,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 48
+      "rank": 57
     },
     {
       "cve_id": "CVE-2026-155261",
@@ -2714,8 +3154,8 @@
       "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "cvss": 7.2,
       "severity": "HIGH",
-      "epss": 0.01396,
-      "epss_pct": 0.74061,
+      "epss": 0.01601,
+      "epss_pct": 0.77337,
       "cwe": "CWE-441",
       "published": null,
       "kev": {
@@ -2727,7 +3167,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 21,
+      "rising": 19,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -2745,55 +3185,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 49
-    },
-    {
-      "cve_id": "CVE-2026-144980",
-      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.01298,
-      "epss_pct": 0.72126,
-      "cwe": "CWE-203",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-23",
-        "due_date": "2026-12-26",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 39,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/movabletype-scanner",
-            "html_url": "https://github.com/foxcornlab/movabletype-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-23",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 50
+      "rank": 58
     },
     {
       "cve_id": "CVE-2023-45648",
@@ -2804,7 +3196,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.36562,
-      "epss_pct": 0.9858,
+      "epss_pct": 0.98584,
       "cwe": "CWE-20",
       "published": null,
       "kev": {
@@ -2834,7 +3226,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 51
+      "rank": 59
     },
     {
       "cve_id": "CVE-2026-133323",
@@ -2845,7 +3237,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.14033,
-      "epss_pct": 0.96762,
+      "epss_pct": 0.96773,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -2884,391 +3276,6 @@
       "timeline": [
         {
           "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 52
-    },
-    {
-      "cve_id": "CVE-2026-115731",
-      "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-      "vendor": "Perforce",
-      "product": "Puppet Enterprise",
-      "description": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.12274,
-      "epss_pct": 0.96412,
-      "cwe": "CWE-94",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-17",
-        "due_date": "2026-12-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 39,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 3,
-        "top": [
-          {
-            "full_name": "foxcornlab/puppet-enterprise-scanner",
-            "html_url": "https://github.com/foxcornlab/puppet-enterprise-scanner",
-            "stars": 3
-          },
-          {
-            "full_name": "cveForge/CVE-2026-115731",
-            "html_url": "https://github.com/cveForge/CVE-2026-115731",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-17",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 53
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "cvss": null,
-      "severity": "UNKNOWN",
-      "epss": 0.03843,
-      "epss_pct": 0.9074,
-      "cwe": null,
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 3,
-        "top": [
-          {
-            "full_name": "dinosn/CVE-2026-146888",
-            "html_url": "https://github.com/dinosn/CVE-2026-146888",
-            "stars": 3
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 54
-    },
-    {
-      "cve_id": "CVE-2025-54249",
-      "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "epss": 0.28867,
-      "epss_pct": 0.98252,
-      "cwe": "CWE-918",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-16",
-        "due_date": "2026-12-30",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 55
-    },
-    {
-      "cve_id": "CVE-2026-147577",
-      "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.12421,
-      "epss_pct": 0.96443,
-      "cwe": "CWE-287",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-10",
-        "due_date": "2026-12-13",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 4,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
-            "html_url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
-            "stars": 0
-          },
-          {
-            "full_name": "hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-            "stars": 0
-          },
-          {
-            "full_name": "dexteon/CVE-2026-147577-poc",
-            "html_url": "https://github.com/dexteon/CVE-2026-147577-poc",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 56
-    },
-    {
-      "cve_id": "CVE-2023-25915",
-      "title": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.2908,
-      "epss_pct": 0.98263,
-      "cwe": "CWE-20",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-25",
-        "due_date": "2026-11-28",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 38,
-      "rising": 0,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-25",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 57
-    },
-    {
-      "cve_id": "CVE-2026-152070",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.00916,
-      "epss_pct": 0.62082,
-      "cwe": "CWE-863",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
-            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 58
-    },
-    {
-      "cve_id": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "epss": 0.03171,
-      "epss_pct": 0.88791,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "Christbowel/CVE-2026-152070-152079-POC",
-            "html_url": "https://github.com/Christbowel/CVE-2026-152070-152079-POC",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 59
-    },
-    {
-      "cve_id": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "epss": 0.02451,
-      "epss_pct": 0.85355,
-      "cwe": "CWE-434",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-18",
-        "due_date": "2026-12-21",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 37,
-      "rising": 0,
-      "repos": {
-        "count": 1,
-        "stars": 1,
-        "top": [
-          {
-            "full_name": "foxcornlab/mitel-micollab-scanner",
-            "html_url": "https://github.com/foxcornlab/mitel-micollab-scanner",
-            "stars": 1
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
