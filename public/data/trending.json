@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T11:09:08.271Z",
+  "generated_at": "2026-12-31T18:51:01.698Z",
   "window_days": 30,
   "stats": {
     "trending_count": 60,
     "media_mentions": 4,
     "reddit_upvotes": 0,
     "kev_count": 60,
-    "kev_total": 1882,
+    "kev_total": 1883,
     "sources_live": 9,
     "window_days": 30
   },
@@ -14,17 +14,17 @@
     {
       "name": "CISA KEV",
       "status": "ok",
-      "detail": "1882 entries"
+      "detail": "1883 entries"
     },
     {
       "name": "NVD API 2.0",
       "status": "ok",
-      "detail": "1061 recent"
+      "detail": "1137 recent"
     },
     {
       "name": "FIRST EPSS",
       "status": "ok",
-      "detail": "940 scored"
+      "detail": "1124 scored"
     },
     {
       "name": "BleepingComputer",
@@ -54,7 +54,7 @@
     {
       "name": "GitHub PoCs",
       "status": "ok",
-      "detail": "7219 mapped"
+      "detail": "7232 mapped"
     },
     {
       "name": "Reddit",
@@ -87,7 +87,7 @@
       "rising": 0,
       "repos": {
         "count": 290,
-        "stars": 1993,
+        "stars": 1995,
         "top": [
           {
             "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
@@ -102,7 +102,7 @@
           {
             "full_name": "ynsmroztas/IISniper",
             "html_url": "https://github.com/ynsmroztas/IISniper",
-            "stars": 211
+            "stars": 212
           }
         ]
       },
@@ -131,8 +131,8 @@
       "description": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
       "cvss": 10,
       "severity": "CRITICAL",
-      "epss": 0.00808,
-      "epss_pct": 0.58717,
+      "epss": 0.01346,
+      "epss_pct": 0.73158,
       "cwe": "CWE-290",
       "published": "2026-12-14T20:18:33.380",
       "kev": {
@@ -144,7 +144,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 67,
-      "rising": 67,
+      "rising": 60,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -201,7 +201,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 62,
-      "rising": 29,
+      "rising": 25,
       "repos": {
         "count": 3,
         "stars": 20,
@@ -252,60 +252,6 @@
       "rank": 3
     },
     {
-      "cve_id": "CVE-2020-15175",
-      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-      "vendor": "GLPI Project / Teclib",
-      "product": "GLPI",
-      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "epss": 0.69753,
-      "epss_pct": 0.994,
-      "cwe": "CWE-552",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-29",
-        "due_date": "2027-01-01",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 61,
-      "rising": 44,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [
-        {
-          "source": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "date": "2026-12-30T05:18:45.000Z"
-        }
-      ],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "in-the-news",
-        "high-epss"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-29",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        },
-        {
-          "date": "2026-12-30",
-          "label": "Covered by The Hacker News"
-        }
-      ],
-      "rank": 4
-    },
-    {
       "cve_id": "CVE-2026-160619",
       "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
       "vendor": "PaperCut",
@@ -313,8 +259,8 @@
       "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.01479,
-      "epss_pct": 0.75516,
+      "epss": 0.03891,
+      "epss_pct": 0.90877,
       "cwe": "CWE-502",
       "published": "2026-12-29T00:18:45.793",
       "kev": {
@@ -326,7 +272,7 @@
       "zero_day": true,
       "no_patch": true,
       "hype": 60,
-      "rising": 38,
+      "rising": 35,
       "repos": {
         "count": 2,
         "stars": 0,
@@ -359,6 +305,60 @@
         {
           "date": "2026-12-30",
           "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "cve_id": "CVE-2020-15175",
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.69753,
+      "epss_pct": 0.99401,
+      "cwe": "CWE-552",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-29",
+        "due_date": "2027-01-01",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 60,
+      "rising": 37,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [
+        {
+          "source": "The Hacker News",
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "date": "2026-12-30T05:18:45.000Z"
+        }
+      ],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "in-the-news",
+        "high-epss"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Covered by The Hacker News"
         }
       ],
       "rank": 5
@@ -541,68 +541,6 @@
       "rank": 8
     },
     {
-      "cve_id": "CVE-2026-94182",
-      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
-      "vendor": "PaperCut",
-      "product": "PaperCut NG/MF",
-      "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.0076,
-      "epss_pct": 0.5711,
-      "cwe": "CWE-1390",
-      "published": "2026-12-10T05:20:13.563",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-30",
-        "due_date": "2027-01-02",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 57,
-      "rising": 28,
-      "repos": {
-        "count": 3,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "hashgraph-online/cve-2026-94182-papercut-release-station-token",
-            "html_url": "https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token",
-            "stars": 0
-          },
-          {
-            "full_name": "safebyte-sbc/papercut-cve-2026-94182",
-            "html_url": "https://github.com/safebyte-sbc/papercut-cve-2026-94182",
-            "stars": 0
-          },
-          {
-            "full_name": "foxcornlab/papercut-scanner",
-            "html_url": "https://github.com/foxcornlab/papercut-scanner",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 9
-    },
-    {
       "cve_id": "CVE-2026-142383",
       "title": "Fortinet FortiWeb Path Traversal Vulnerability",
       "vendor": "Fortinet",
@@ -611,7 +549,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.78185,
-      "epss_pct": 0.99594,
+      "epss_pct": 0.99595,
       "cwe": "CWE-22",
       "published": null,
       "kev": {
@@ -659,7 +597,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "cve_id": "CVE-2026-145705",
@@ -670,7 +608,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.80786,
-      "epss_pct": 0.9964,
+      "epss_pct": 0.99641,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -718,7 +656,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "cve_id": "CVE-2026-13403",
@@ -728,8 +666,8 @@
       "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.00679,
-      "epss_pct": 0.54019,
+      "epss": 0.0167,
+      "epss_pct": 0.78287,
       "cwe": "CWE-918",
       "published": "2026-12-14T20:18:34.073",
       "kev": {
@@ -741,7 +679,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 56,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -756,6 +694,68 @@
       "timeline": [
         {
           "date": "2026-12-14",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "cve_id": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01693,
+      "epss_pct": 0.78588,
+      "cwe": "CWE-1390",
+      "published": "2026-12-10T05:20:13.563",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-02",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 56,
+      "rising": 26,
+      "repos": {
+        "count": 3,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "hashgraph-online/cve-2026-94182-papercut-release-station-token",
+            "html_url": "https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token",
+            "stars": 0
+          },
+          {
+            "full_name": "safebyte-sbc/papercut-cve-2026-94182",
+            "html_url": "https://github.com/safebyte-sbc/papercut-cve-2026-94182",
+            "stars": 0
+          },
+          {
+            "full_name": "foxcornlab/papercut-scanner",
+            "html_url": "https://github.com/foxcornlab/papercut-scanner",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
           "label": "Published to NVD"
         },
         {
@@ -833,7 +833,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.74637,
-      "epss_pct": 0.99518,
+      "epss_pct": 0.99519,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -950,8 +950,8 @@
       "description": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "epss": 0.00798,
-      "epss_pct": 0.58412,
+      "epss": 0.01399,
+      "epss_pct": 0.74177,
       "cwe": "CWE-288",
       "published": "2026-12-14T20:18:33.527",
       "kev": {
@@ -963,7 +963,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 55,
-      "rising": 28,
+      "rising": 26,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -995,8 +995,8 @@
       "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
       "cvss": 6.5,
       "severity": "MEDIUM",
-      "epss": 0.0054,
-      "epss_pct": 0.46749,
+      "epss": 0.00983,
+      "epss_pct": 0.6426,
       "cwe": "CWE-1220",
       "published": "2026-12-29T00:18:45.430",
       "kev": {
@@ -1007,8 +1007,8 @@
       },
       "zero_day": true,
       "no_patch": true,
-      "hype": 55,
-      "rising": 38,
+      "hype": 54,
+      "rising": 35,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1042,7 +1042,7 @@
       "cvss": 7.2,
       "severity": "HIGH",
       "epss": 0.02113,
-      "epss_pct": 0.82953,
+      "epss_pct": 0.82962,
       "cwe": "CWE-78",
       "published": "2026-12-23T19:18:30.897",
       "kev": {
@@ -1054,7 +1054,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 54,
-      "rising": 20,
+      "rising": 18,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1079,63 +1079,6 @@
       "rank": 18
     },
     {
-      "cve_id": "CVE-2026-138442",
-      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-      "cvss": 10,
-      "severity": "CRITICAL",
-      "epss": 0.03327,
-      "epss_pct": 0.89343,
-      "cwe": "CWE-470",
-      "published": "2026-12-17T20:18:10.357",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-22",
-        "due_date": "2026-12-25",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 54,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 0,
-        "top": [
-          {
-            "full_name": "foxcornlab/servicenow-scanner",
-            "html_url": "https://github.com/foxcornlab/servicenow-scanner",
-            "stars": 0
-          },
-          {
-            "full_name": "koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
-            "html_url": "https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-22",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 19
-    },
-    {
       "cve_id": "CVE-2026-123903",
       "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
       "vendor": "Broadcom",
@@ -1144,7 +1087,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.83139,
-      "epss_pct": 0.99686,
+      "epss_pct": 0.99687,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -1192,7 +1135,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "cve_id": "CVE-2026-140097",
@@ -1203,7 +1146,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.59478,
-      "epss_pct": 0.99171,
+      "epss_pct": 0.99172,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -1251,53 +1194,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 21
-    },
-    {
-      "cve_id": "CVE-2026-160618",
-      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
-      "vendor": "PaperCut",
-      "product": "NG/MF",
-      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
-      "cvss": 4.9,
-      "severity": "MEDIUM",
-      "epss": 0.00613,
-      "epss_pct": 0.5077,
-      "cwe": "CWE-73",
-      "published": "2026-12-29T00:18:45.673",
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-30",
-        "due_date": "2027-01-13",
-        "ransomware": false
-      },
-      "zero_day": true,
-      "no_patch": true,
-      "hype": 53,
-      "rising": 38,
-      "repos": {
-        "count": 0,
-        "stars": 0,
-        "top": []
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "zero-day"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-29",
-          "label": "Published to NVD"
-        },
-        {
-          "date": "2026-12-30",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 22
+      "rank": 20
     },
     {
       "cve_id": "CVE-2026-125615",
@@ -1308,7 +1205,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.8246,
-      "epss_pct": 0.99675,
+      "epss_pct": 0.99676,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -1356,7 +1253,64 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 23
+      "rank": 21
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "cvss": 10,
+      "severity": "CRITICAL",
+      "epss": 0.03327,
+      "epss_pct": 0.89353,
+      "cwe": "CWE-470",
+      "published": "2026-12-17T20:18:10.357",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 53,
+      "rising": 0,
+      "repos": {
+        "count": 2,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/servicenow-scanner",
+            "html_url": "https://github.com/foxcornlab/servicenow-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
+            "html_url": "https://github.com/koalstingkdelaney-gif/ghostcorp-servicenow-mitigation",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 22
     },
     {
       "cve_id": "CVE-2026-149566",
@@ -1366,8 +1320,8 @@
       "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
       "cvss": 7.2,
       "severity": "HIGH",
-      "epss": 0.01263,
-      "epss_pct": 0.71444,
+      "epss": 0.02206,
+      "epss_pct": 0.83692,
       "cwe": "CWE-78",
       "published": null,
       "kev": {
@@ -1379,7 +1333,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 52,
-      "rising": 68,
+      "rising": 61,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -1409,6 +1363,52 @@
           "label": "Covered by SecurityWeek"
         }
       ],
+      "rank": 23
+    },
+    {
+      "cve_id": "CVE-2026-160618",
+      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
+      "cvss": 4.9,
+      "severity": "MEDIUM",
+      "epss": 0.01024,
+      "epss_pct": 0.65452,
+      "cwe": "CWE-73",
+      "published": "2026-12-29T00:18:45.673",
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-30",
+        "due_date": "2027-01-13",
+        "ransomware": false
+      },
+      "zero_day": true,
+      "no_patch": true,
+      "hype": 52,
+      "rising": 35,
+      "repos": {
+        "count": 0,
+        "stars": 0,
+        "top": []
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "zero-day"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-29",
+          "label": "Published to NVD"
+        },
+        {
+          "date": "2026-12-30",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 24
     },
     {
@@ -1420,7 +1420,7 @@
       "cvss": 8.1,
       "severity": "HIGH",
       "epss": 0.02174,
-      "epss_pct": 0.8344,
+      "epss_pct": 0.8345,
       "cwe": "CWE-89",
       "published": "2026-12-21T15:38:27.427",
       "kev": {
@@ -1434,12 +1434,17 @@
       "hype": 52,
       "rising": 0,
       "repos": {
-        "count": 1,
+        "count": 2,
         "stars": 0,
         "top": [
           {
             "full_name": "foxcornlab/catdv-scanner",
             "html_url": "https://github.com/foxcornlab/catdv-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "nysmb801/cs50-cybersecurity-final-project",
+            "html_url": "https://github.com/nysmb801/cs50-cybersecurity-final-project",
             "stars": 0
           }
         ]
@@ -1473,7 +1478,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.71814,
-      "epss_pct": 0.99451,
+      "epss_pct": 0.99452,
       "cwe": "CWE-91",
       "published": null,
       "kev": {
@@ -1591,7 +1596,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.62182,
-      "epss_pct": 0.99226,
+      "epss_pct": 0.99227,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -1650,7 +1655,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.01739,
-      "epss_pct": 0.79144,
+      "epss_pct": 0.79157,
       "cwe": "CWE-1188",
       "published": "2026-12-18T16:18:15.587",
       "kev": {
@@ -1696,7 +1701,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.07256,
-      "epss_pct": 0.94683,
+      "epss_pct": 0.94689,
       "cwe": "CWE-78",
       "published": "2026-12-16T21:22:07.210",
       "kev": {
@@ -1749,7 +1754,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.02874,
-      "epss_pct": 0.87665,
+      "epss_pct": 0.87673,
       "cwe": "CWE-184",
       "published": "2026-12-17T16:18:20.400",
       "kev": {
@@ -1802,7 +1807,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.09362,
-      "epss_pct": 0.95677,
+      "epss_pct": 0.9568,
       "cwe": "CWE-94",
       "published": null,
       "kev": {
@@ -1814,7 +1819,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 49,
-      "rising": 12,
+      "rising": 10,
       "repos": {
         "count": 4,
         "stars": 24,
@@ -1902,7 +1907,7 @@
       "cvss": 7.5,
       "severity": "HIGH",
       "epss": 0.05104,
-      "epss_pct": 0.92848,
+      "epss_pct": 0.92854,
       "cwe": "CWE-347",
       "published": "2026-12-09T23:17:06.500",
       "kev": {
@@ -2019,7 +2024,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52501,
-      "epss_pct": 0.99022,
+      "epss_pct": 0.99023,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -2070,64 +2075,6 @@
       "rank": 36
     },
     {
-      "cve_id": "CVE-2026-145459",
-      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-      "cvss": 7,
-      "severity": "HIGH",
-      "epss": 0.01835,
-      "epss_pct": 0.80265,
-      "cwe": "CWE-89",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-12-22",
-        "due_date": "2026-12-25",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 47,
-      "rising": 0,
-      "repos": {
-        "count": 4,
-        "stars": 69,
-        "top": [
-          {
-            "full_name": "iCrazeiOS/MobileBackupFix",
-            "html_url": "https://github.com/iCrazeiOS/MobileBackupFix",
-            "stars": 43
-          },
-          {
-            "full_name": "acheong08/CVE-2026-145459",
-            "html_url": "https://github.com/acheong08/CVE-2026-145459",
-            "stars": 20
-          },
-          {
-            "full_name": "tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
-            "html_url": "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
-            "stars": 6
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-22",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 37
-    },
-    {
       "cve_id": "CVE-2026-129243",
       "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
       "vendor": "OSGeo",
@@ -2136,7 +2083,7 @@
       "cvss": 8.6,
       "severity": "HIGH",
       "epss": 0.39579,
-      "epss_pct": 0.98695,
+      "epss_pct": 0.98696,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
@@ -2178,6 +2125,64 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
+      "rank": 37
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "cvss": null,
+      "severity": "UNKNOWN",
+      "epss": 0.01835,
+      "epss_pct": 0.80275,
+      "cwe": null,
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-22",
+        "due_date": "2026-12-25",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 46,
+      "rising": 0,
+      "repos": {
+        "count": 4,
+        "stars": 69,
+        "top": [
+          {
+            "full_name": "iCrazeiOS/MobileBackupFix",
+            "html_url": "https://github.com/iCrazeiOS/MobileBackupFix",
+            "stars": 43
+          },
+          {
+            "full_name": "acheong08/CVE-2026-145459",
+            "html_url": "https://github.com/acheong08/CVE-2026-145459",
+            "stars": 20
+          },
+          {
+            "full_name": "tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
+            "html_url": "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
+            "stars": 6
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
       "rank": 38
     },
     {
@@ -2189,7 +2194,7 @@
       "cvss": 9.1,
       "severity": "CRITICAL",
       "epss": 0.69528,
-      "epss_pct": 0.99393,
+      "epss_pct": 0.99394,
       "cwe": "CWE-639",
       "published": null,
       "kev": {
@@ -2248,7 +2253,7 @@
       "cvss": 7.8,
       "severity": "HIGH",
       "epss": 0.00668,
-      "epss_pct": 0.535,
+      "epss_pct": 0.53495,
       "cwe": "CWE-125",
       "published": null,
       "kev": {
@@ -2306,7 +2311,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.64275,
-      "epss_pct": 0.99272,
+      "epss_pct": 0.99273,
       "cwe": "CWE-338",
       "published": null,
       "kev": {
@@ -2360,7 +2365,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.65115,
-      "epss_pct": 0.99291,
+      "epss_pct": 0.99292,
       "cwe": "CWE-754",
       "published": null,
       "kev": {
@@ -2414,7 +2419,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.52269,
-      "epss_pct": 0.99017,
+      "epss_pct": 0.99018,
       "cwe": "CWE-287",
       "published": null,
       "kev": {
@@ -2510,7 +2515,7 @@
       "cvss": 9.3,
       "severity": "CRITICAL",
       "epss": 0.37377,
-      "epss_pct": 0.98613,
+      "epss_pct": 0.98614,
       "cwe": "CWE-79",
       "published": null,
       "kev": {
@@ -2568,7 +2573,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.25743,
-      "epss_pct": 0.98082,
+      "epss_pct": 0.98084,
       "cwe": "CWE-502",
       "published": null,
       "kev": {
@@ -2626,7 +2631,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.05016,
-      "epss_pct": 0.92733,
+      "epss_pct": 0.92739,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -2674,7 +2679,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.18933,
-      "epss_pct": 0.97464,
+      "epss_pct": 0.97468,
       "cwe": "CWE-798",
       "published": null,
       "kev": {
@@ -2724,6 +2729,59 @@
       "rank": 48
     },
     {
+      "cve_id": "CVE-2026-160777",
+      "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01446,
+      "epss_pct": 0.74947,
+      "cwe": "CWE-288",
+      "published": null,
+      "kev": {
+        "in_kev": true,
+        "date_added": "2026-12-31",
+        "due_date": "2027-01-03",
+        "ransomware": false
+      },
+      "zero_day": false,
+      "no_patch": true,
+      "hype": 43,
+      "rising": 34,
+      "repos": {
+        "count": 2,
+        "stars": 0,
+        "top": [
+          {
+            "full_name": "foxcornlab/halopsa-scanner",
+            "html_url": "https://github.com/foxcornlab/halopsa-scanner",
+            "stars": 0
+          },
+          {
+            "full_name": "koalstingkdelaney-gif/ghostcorp-halopsa-mitigation",
+            "html_url": "https://github.com/koalstingkdelaney-gif/ghostcorp-halopsa-mitigation",
+            "stars": 0
+          }
+        ]
+      },
+      "media": [],
+      "reddit": null,
+      "tags": [
+        "kev",
+        "actively-exploited",
+        "poc-available"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "label": "Added to CISA KEV — confirmed exploitation"
+        }
+      ],
+      "rank": 49
+    },
+    {
       "cve_id": "CVE-2026-152654",
       "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "vendor": "SonicWall",
@@ -2731,8 +2789,8 @@
       "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
       "cvss": 9.8,
       "severity": "CRITICAL",
-      "epss": 0.02702,
-      "epss_pct": 0.86853,
+      "epss": 0.0739,
+      "epss_pct": 0.94767,
       "cwe": "CWE-288",
       "published": null,
       "kev": {
@@ -2744,7 +2802,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 43,
-      "rising": 12,
+      "rising": 10,
       "repos": {
         "count": 4,
         "stars": 0,
@@ -2779,7 +2837,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 49
+      "rank": 50
     },
     {
       "cve_id": "CVE-2026-154269",
@@ -2790,7 +2848,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.23955,
-      "epss_pct": 0.9796,
+      "epss_pct": 0.97963,
       "cwe": "CWE-863",
       "published": null,
       "kev": {
@@ -2832,7 +2890,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 50
+      "rank": 51
     },
     {
       "cve_id": "CVE-2026-131524",
@@ -2843,7 +2901,7 @@
       "cvss": 10,
       "severity": "CRITICAL",
       "epss": 0.15465,
-      "epss_pct": 0.97002,
+      "epss_pct": 0.97005,
       "cwe": "CWE-122",
       "published": null,
       "kev": {
@@ -2890,7 +2948,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 51
+      "rank": 52
     },
     {
       "cve_id": "CVE-2026-161211",
@@ -2901,7 +2959,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.06258,
-      "epss_pct": 0.9396,
+      "epss_pct": 0.93966,
       "cwe": "CWE-73",
       "published": null,
       "kev": {
@@ -2913,7 +2971,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 42,
-      "rising": 20,
+      "rising": 18,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -2938,7 +2996,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 52
+      "rank": 53
     },
     {
       "cve_id": "CVE-2026-142119",
@@ -2949,7 +3007,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.34091,
-      "epss_pct": 0.98489,
+      "epss_pct": 0.98491,
       "cwe": "CWE-345",
       "published": null,
       "kev": {
@@ -2991,7 +3049,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 53
+      "rank": 54
     },
     {
       "cve_id": "CVE-2026-145717",
@@ -3002,7 +3060,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.21494,
-      "epss_pct": 0.97751,
+      "epss_pct": 0.97753,
       "cwe": "CWE-95",
       "published": null,
       "kev": {
@@ -3049,7 +3107,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 54
+      "rank": 55
     },
     {
       "cve_id": "CVE-2024-10441",
@@ -3060,7 +3118,7 @@
       "cvss": 9.8,
       "severity": "CRITICAL",
       "epss": 0.0327,
-      "epss_pct": 0.89159,
+      "epss_pct": 0.89169,
       "cwe": "CWE-116",
       "published": null,
       "kev": {
@@ -3091,7 +3149,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 55
+      "rank": 56
     },
     {
       "cve_id": "CVE-2026-149358",
@@ -3114,7 +3172,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 41,
-      "rising": 20,
+      "rising": 18,
       "repos": {
         "count": 1,
         "stars": 0,
@@ -3139,7 +3197,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 56
+      "rank": 57
     },
     {
       "cve_id": "CVE-2026-155261",
@@ -3150,7 +3208,7 @@
       "cvss": 7.2,
       "severity": "HIGH",
       "epss": 0.01601,
-      "epss_pct": 0.77337,
+      "epss_pct": 0.7735,
       "cwe": "CWE-441",
       "published": null,
       "kev": {
@@ -3162,7 +3220,7 @@
       "zero_day": false,
       "no_patch": true,
       "hype": 40,
-      "rising": 12,
+      "rising": 10,
       "repos": {
         "count": 0,
         "stars": 0,
@@ -3180,19 +3238,19 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 57
+      "rank": 58
     },
     {
-      "cve_id": "CVE-2026-144980",
-      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "epss": 0.01298,
-      "epss_pct": 0.72168,
-      "cwe": "CWE-203",
+      "cve_id": "CVE-2026-156441",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.03033,
+      "epss_pct": 0.88316,
+      "cwe": "CWE-306",
       "published": null,
       "kev": {
         "in_kev": true,
@@ -3209,13 +3267,13 @@
         "stars": 0,
         "top": [
           {
-            "full_name": "foxcornlab/movabletype-scanner",
-            "html_url": "https://github.com/foxcornlab/movabletype-scanner",
+            "full_name": "foxcornlab/catdv-scanner",
+            "html_url": "https://github.com/foxcornlab/catdv-scanner",
             "stars": 0
           },
           {
-            "full_name": "koalstingkdelaney-gif/ghostcorp-movabletype-mitigation",
-            "html_url": "https://github.com/koalstingkdelaney-gif/ghostcorp-movabletype-mitigation",
+            "full_name": "nysmb801/cs50-cybersecurity-final-project",
+            "html_url": "https://github.com/nysmb801/cs50-cybersecurity-final-project",
             "stars": 0
           }
         ]
@@ -3233,7 +3291,7 @@
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
-      "rank": 58
+      "rank": 59
     },
     {
       "cve_id": "CVE-2023-45648",
@@ -3244,7 +3302,7 @@
       "cvss": 5.3,
       "severity": "MEDIUM",
       "epss": 0.36562,
-      "epss_pct": 0.98584,
+      "epss_pct": 0.98586,
       "cwe": "CWE-20",
       "published": null,
       "kev": {
@@ -3271,59 +3329,6 @@
       "timeline": [
         {
           "date": "2026-12-16",
-          "label": "Added to CISA KEV — confirmed exploitation"
-        }
-      ],
-      "rank": 59
-    },
-    {
-      "cve_id": "CVE-2026-133323",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "epss": 0.14033,
-      "epss_pct": 0.96773,
-      "cwe": "CWE-78",
-      "published": null,
-      "kev": {
-        "in_kev": true,
-        "date_added": "2026-11-25",
-        "due_date": "2026-11-28",
-        "ransomware": false
-      },
-      "zero_day": false,
-      "no_patch": true,
-      "hype": 39,
-      "rising": 0,
-      "repos": {
-        "count": 2,
-        "stars": 2,
-        "top": [
-          {
-            "full_name": "cveForge/CVE-2026-133323",
-            "html_url": "https://github.com/cveForge/CVE-2026-133323",
-            "stars": 2
-          },
-          {
-            "full_name": "mehmet-emir-eroglu/CVE-2026-133323",
-            "html_url": "https://github.com/mehmet-emir-eroglu/CVE-2026-133323",
-            "stars": 0
-          }
-        ]
-      },
-      "media": [],
-      "reddit": null,
-      "tags": [
-        "kev",
-        "actively-exploited",
-        "poc-available"
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-25",
           "label": "Added to CISA KEV — confirmed exploitation"
         }
       ],
